@@ -1,0 +1,1931 @@
+{
+ "format": "sle-print3d-v1",
+ "series": {
+  "key": "saarpfalz-9200",
+  "name_de": "Saarpfalz 1:9200",
+  "scale": 9200,
+  "tile_m": 2000,
+  "tile_mm": 217.3913043478261,
+  "vertices": 1001,
+  "cell_m": 2.0,
+  "cell_mm": 0.21739130434782608,
+  "exag": 2.0,
+  "datum_m": 180.0,
+  "datumMode": "series",
+  "datumMargin_m": null,
+  "base_mm": 4.0,
+  "origin": [
+   0,
+   0
+  ],
+  "rlpOffset_m": -0.07,
+  "role": "main",
+  "printer": "stock",
+  "placement_mm": [
+   19.3043,
+   19.3043
+  ],
+  "zFormula": "z_mm = base_mm + (max(h, datum_m) − datum_m) / scale · 1000 · exag (datum_m of the tile)",
+  "sampling": "area mean of the 1 m DGM (PixelIsArea) over a cell_m square centred on each vertex; vertices on the tile edges (shared edges bit-identical)",
+  "frame": "mm, X = east, Y = north, Z up, origin = tile lower-left corner at z = 0",
+  "maxError_mm": 0.03,
+  "maxTriangles": 900000,
+  "buildings": {
+   "default": true,
+   "source": "LoD2 CityGML (LVGL-SL 1 km, GeoBasis-RLP 2 km)",
+   "minFeature_mm": 0.8,
+   "minFeature_cells": 4,
+   "sampling": "vertex inside the top view of a LoD2 building (closed triangles of its non-vertical surfaces) → highest surface there; mask opened with a disk of minFeature_cells cells",
+   "zRule": "h = max(DGM sample, LoD2 surface) at kept vertices, then zFormula (same datum, scale, exag)"
+  },
+  "text": {
+   "engraved": true,
+   "depth_mm": 0.6,
+   "mirrored": true,
+   "note_de": "Unterseite: gespiegelt graviert, lesbar nach Wenden um die Nord-Süd-Achse"
+  },
+  "connectors": {
+   "enabled": true,
+   "type": "bowtie",
+   "positions": [
+    0.25,
+    0.75
+   ],
+   "depth_mm": 2.0,
+   "length_mm": 10.0,
+   "waist_mm": 8.0,
+   "end_mm": 14.0,
+   "clearance_mm": 0.15,
+   "keyThickness_mm": 1.85,
+   "key": "keys/bowtie_key.stl"
+  }
+ },
+ "crs": "EPSG:25832",
+ "heightDatum": "DHHN2016",
+ "units": "mm",
+ "printer": "Bambu Lab P1S 0.4 (Druckfläche 256 × 256 mm, Höhe max. 250 mm) mit Standarddruckerprofil „Bambu Lab P1S 0.4 nozzle“",
+ "printerProfile": {
+  "mode": "stock",
+  "name": "Bambu Lab P1S 0.4 nozzle",
+  "inherits": null,
+  "file": null,
+  "bambuProfilesVersion": "02.08.00.05",
+  "plate_mm": [
+   256.0,
+   256.0
+  ],
+  "printableHeight_mm": 250.0,
+  "placement_mm": [
+   19.3043,
+   19.3043
+  ],
+  "bedExcludeArea": [
+   "0x0",
+   "18x0",
+   "18x28",
+   "0x28"
+  ],
+  "loadLine": "G-code X 18–240, Y 1.0–1.5 plus a stroke to Y 11 at X 240; plate Y = G-code Y + 2 (≤ 13.5 mm incl. line width)",
+  "note_de": "Standardprofil „Bambu Lab P1S 0.4 nozzle“ – kein eigenes Druckerprofil nötig. 3MF einfach öffnen: Bambu Studio setzt die Kachel in die Plattenmitte (X und Y 19.3–236.7 mm), frei vom Sperrbereich vorne links (18 × 28 mm) und von der Ladelinie. Nicht nach vorne links verschieben."
+ },
+ "filament": {
+  "material": "PLA",
+  "density_g_cm3": 1.24,
+  "shell_mm": 0.9,
+  "infill": 0.155,
+  "formula": "solid = V·ρ; typical = ρ·(S + infill·(V − S)) with S = min(V, A·shell_mm) (A = mesh surface; shell_mm / infill fitted to Bambu Studio slices with the stock process); recommended = same with slicer.estimate shell_mm / infill; ±10 %"
+ },
+ "layout": "layout.png",
+ "sets": {
+  "explorer": [
+   "E378_N5460",
+   "E380_N5460",
+   "E382_N5460",
+   "E378_N5462",
+   "E380_N5462",
+   "E382_N5462",
+   "E378_N5464",
+   "E380_N5464",
+   "E382_N5464",
+   "E378_N5466",
+   "E380_N5466",
+   "E382_N5466"
+  ],
+  "extension-west": [
+   "E376_N5462"
+  ]
+ },
+ "keysNeeded": 36,
+ "attribution": "© GeoBasis-DE/LVGL-SL (2026), dl-de/by-2-0, Daten bearbeitet; © GeoBasis-DE/LVGL-SL (2026), dl-de/by-2-0, Daten bearbeitet (LoD2); © GeoBasis-DE/LVermGeoRP (2022), dl-de/by-2-0, www.lvermgeo.rlp.de, Daten bearbeitet; © GeoBasis-DE/LVermGeoRP (2026), dl-de/by-2-0, www.lvermgeo.rlp.de, Daten bearbeitet (LoD2)",
+ "disclaimer_de": "Geländemodell zum Anschauen (Hypothesen, keine Befunde). Schauen, nicht graben.",
+ "updated": "2026-11-02T22:38:29Z",
+ "tiles": [
+  {
+   "id": "E378_N5466",
+   "grid": {
+    "col": 189,
+    "row": 2733
+   },
+   "bboxUTM": [
+    378000,
+    5466000,
+    380000,
+    5468000
+   ],
+   "wgs84": [
+    7.3201008,
+    49.3345184,
+    7.3482302,
+    49.3528977
+   ],
+   "wgs84Corners": [
+    [
+     7.320713,
+     49.3345184
+    ],
+    [
+     7.3482302,
+     49.334915
+    ],
+    [
+     7.347628,
+     49.3528977
+    ],
+    [
+     7.3201008,
+     49.3525008
+    ]
+   ],
+   "files": {
+    "3mf": "E378_N5466.3mf",
+    "png": "E378_N5466.png"
+   },
+   "datum_m": 180.0,
+   "z_mm": {
+    "min": 15.457,
+    "max": 29.81,
+    "mean": 19.17
+   },
+   "h_m": {
+    "min": 232.7,
+    "max": 264.93,
+    "mean": 248.87
+   },
+   "clampedVertices": 0,
+   "buildings": {
+    "enabled": true,
+    "count": 4943,
+    "kept": 3398,
+    "dropped": 1545,
+    "vertices": 123920,
+    "raisedVertices": 123821,
+    "droppedVertices": 23531,
+    "loweredVertices": 49844,
+    "maxAboveGround_m": 44.16,
+    "minFeature_mm": 0.8,
+    "minFeature_cells": 4,
+    "sources": {
+     "sl": [
+      "377_5465",
+      "377_5466",
+      "377_5467",
+      "377_5468",
+      "378_5465",
+      "378_5466",
+      "378_5467",
+      "378_5468",
+      "379_5465",
+      "379_5466",
+      "379_5467",
+      "379_5468",
+      "380_5465",
+      "380_5466",
+      "380_5467",
+      "380_5468"
+     ],
+     "rlp": [
+      "380_5468"
+     ]
+    },
+    "usedSources": [
+     "sl"
+    ]
+   },
+   "baseAboveRecess_mm": 13.768,
+   "volume_cm3": 903.6,
+   "surface_cm2": 1276.2,
+   "filament_g": {
+    "solid": 1120,
+    "typical": 294,
+    "recommended": 216
+   },
+   "triangles": 468800,
+   "vertices": 234402,
+   "maxError_mm": 0.03,
+   "watertight": true,
+   "sources": {
+    "sl": [
+     "377_5465",
+     "377_5466",
+     "377_5467",
+     "377_5468",
+     "378_5465",
+     "378_5466",
+     "378_5467",
+     "378_5468",
+     "379_5465",
+     "379_5466",
+     "379_5467",
+     "379_5468",
+     "380_5465",
+     "380_5466",
+     "380_5467",
+     "380_5468"
+    ],
+    "rlp": [],
+    "rlpCells": 0,
+    "rlpBiasMeasured_m": null
+   },
+   "created": "2026-11-02T22:37:46Z",
+   "timings_s": {
+    "sample": 0.2,
+    "buildings": 0.1,
+    "simplify": 14.2,
+    "mesh": 0.5,
+    "write": 1.0
+   }
+  },
+  {
+   "id": "E380_N5466",
+   "grid": {
+    "col": 190,
+    "row": 2733
+   },
+   "bboxUTM": [
+    380000,
+    5466000,
+    382000,
+    5468000
+   ],
+   "wgs84": [
+    7.347628,
+    49.334915,
+    7.375748,
+    49.353288
+   ],
+   "wgs84Corners": [
+    [
+     7.3482302,
+     49.334915
+    ],
+    [
+     7.375748,
+     49.3353051
+    ],
+    [
+     7.3751558,
+     49.353288
+    ],
+    [
+     7.347628,
+     49.3528977
+    ]
+   ],
+   "files": {
+    "3mf": "E380_N5466.3mf",
+    "png": "E380_N5466.png"
+   },
+   "datum_m": 180.0,
+   "z_mm": {
+    "min": 15.396,
+    "max": 36.383,
+    "mean": 20.296
+   },
+   "h_m": {
+    "min": 232.42,
+    "max": 328.96,
+    "mean": 254.28
+   },
+   "clampedVertices": 0,
+   "buildings": {
+    "enabled": true,
+    "count": 2515,
+    "kept": 1708,
+    "dropped": 807,
+    "vertices": 88501,
+    "raisedVertices": 88438,
+    "droppedVertices": 12121,
+    "loweredVertices": 24324,
+    "maxAboveGround_m": 24.16,
+    "minFeature_mm": 0.8,
+    "minFeature_cells": 4,
+    "sources": {
+     "sl": [
+      "379_5465",
+      "379_5466",
+      "379_5467",
+      "379_5468",
+      "380_5465",
+      "380_5466",
+      "380_5467",
+      "380_5468",
+      "381_5465",
+      "381_5466",
+      "381_5467",
+      "381_5468",
+      "382_5465",
+      "382_5466",
+      "382_5467",
+      "382_5468"
+     ],
+     "rlp": [
+      "380_5468",
+      "382_5464",
+      "382_5466",
+      "382_5468"
+     ]
+    },
+    "usedSources": [
+     "sl"
+    ]
+   },
+   "baseAboveRecess_mm": 13.855,
+   "volume_cm3": 956.7,
+   "surface_cm2": 1244.6,
+   "filament_g": {
+    "solid": 1186,
+    "typical": 301,
+    "recommended": 213
+   },
+   "triangles": 419096,
+   "vertices": 209550,
+   "maxError_mm": 0.03,
+   "watertight": true,
+   "sources": {
+    "sl": [
+     "379_5465",
+     "379_5466",
+     "379_5467",
+     "379_5468",
+     "380_5465",
+     "380_5466",
+     "380_5467",
+     "380_5468",
+     "381_5465",
+     "381_5466",
+     "381_5467",
+     "381_5468",
+     "382_5465",
+     "382_5466",
+     "382_5467",
+     "382_5468"
+    ],
+    "rlp": [],
+    "rlpCells": 0,
+    "rlpBiasMeasured_m": null
+   },
+   "created": "2026-11-02T22:38:01Z",
+   "timings_s": {
+    "sample": 0.2,
+    "buildings": 0.0,
+    "simplify": 12.8,
+    "mesh": 0.4,
+    "write": 0.9
+   }
+  },
+  {
+   "id": "E382_N5466",
+   "grid": {
+    "col": 191,
+    "row": 2733
+   },
+   "bboxUTM": [
+    382000,
+    5466000,
+    384000,
+    5468000
+   ],
+   "wgs84": [
+    7.3751558,
+    49.3353051,
+    7.4032663,
+    49.3536717
+   ],
+   "wgs84Corners": [
+    [
+     7.375748,
+     49.3353051
+    ],
+    [
+     7.4032663,
+     49.3356886
+    ],
+    [
+     7.4026842,
+     49.3536717
+    ],
+    [
+     7.3751558,
+     49.353288
+    ]
+   ],
+   "files": {
+    "3mf": "E382_N5466.3mf",
+    "png": "E382_N5466.png"
+   },
+   "datum_m": 180.0,
+   "z_mm": {
+    "min": 18.141,
+    "max": 43.683,
+    "mean": 32.84
+   },
+   "h_m": {
+    "min": 245.05,
+    "max": 362.54,
+    "mean": 312.63
+   },
+   "clampedVertices": 0,
+   "buildings": {
+    "enabled": true,
+    "count": 459,
+    "kept": 319,
+    "dropped": 140,
+    "vertices": 5477,
+    "raisedVertices": 5473,
+    "droppedVertices": 1808,
+    "loweredVertices": 3944,
+    "maxAboveGround_m": 10.42,
+    "minFeature_mm": 0.8,
+    "minFeature_cells": 4,
+    "sources": {
+     "sl": [
+      "381_5465",
+      "381_5466",
+      "381_5467",
+      "381_5468",
+      "382_5465",
+      "382_5466",
+      "382_5467",
+      "382_5468",
+      "383_5465",
+      "383_5466",
+      "383_5467",
+      "383_5468",
+      "384_5466",
+      "384_5467",
+      "384_5468"
+     ],
+     "rlp": [
+      "380_5468",
+      "382_5464",
+      "382_5466",
+      "382_5468",
+      "384_5464",
+      "384_5466",
+      "384_5468"
+     ]
+    },
+    "usedSources": [
+     "rlp",
+     "sl"
+    ]
+   },
+   "baseAboveRecess_mm": 20.074,
+   "volume_cm3": 1550.0,
+   "surface_cm2": 1268.4,
+   "filament_g": {
+    "solid": 1922,
+    "typical": 418,
+    "recommended": 231
+   },
+   "triangles": 373730,
+   "vertices": 186867,
+   "maxError_mm": 0.03,
+   "watertight": true,
+   "sources": {
+    "sl": [
+     "381_5465",
+     "381_5466",
+     "381_5467",
+     "381_5468",
+     "382_5465",
+     "382_5466",
+     "382_5467",
+     "382_5468",
+     "383_5465",
+     "383_5466",
+     "383_5467",
+     "383_5468",
+     "384_5466",
+     "384_5467",
+     "384_5468"
+    ],
+    "rlp": [
+     "384_5465"
+    ],
+    "rlpCells": 1,
+    "rlpBiasMeasured_m": null
+   },
+   "created": "2026-11-02T22:38:16Z",
+   "timings_s": {
+    "sample": 0.2,
+    "buildings": 0.0,
+    "simplify": 12.1,
+    "mesh": 0.4,
+    "write": 0.9
+   }
+  },
+  {
+   "id": "E378_N5464",
+   "grid": {
+    "col": 189,
+    "row": 2732
+   },
+   "bboxUTM": [
+    378000,
+    5464000,
+    380000,
+    5466000
+   ],
+   "wgs84": [
+    7.320713,
+    49.3165359,
+    7.3488318,
+    49.334915
+   ],
+   "wgs84Corners": [
+    [
+     7.3213247,
+     49.3165359
+    ],
+    [
+     7.3488318,
+     49.3169323
+    ],
+    [
+     7.3482302,
+     49.334915
+    ],
+    [
+     7.320713,
+     49.3345184
+    ]
+   ],
+   "files": {
+    "3mf": "E378_N5464.3mf",
+    "png": "E378_N5464.png"
+   },
+   "datum_m": 180.0,
+   "z_mm": {
+    "min": 14.391,
+    "max": 41.743,
+    "mean": 18.268
+   },
+   "h_m": {
+    "min": 227.77,
+    "max": 331.38,
+    "mean": 243.92
+   },
+   "clampedVertices": 0,
+   "buildings": {
+    "enabled": true,
+    "count": 4395,
+    "kept": 3162,
+    "dropped": 1233,
+    "vertices": 194409,
+    "raisedVertices": 194188,
+    "droppedVertices": 19305,
+    "loweredVertices": 57620,
+    "maxAboveGround_m": 32.44,
+    "minFeature_mm": 0.8,
+    "minFeature_cells": 4,
+    "sources": {
+     "sl": [
+      "377_5463",
+      "377_5464",
+      "377_5465",
+      "377_5466",
+      "378_5463",
+      "378_5464",
+      "378_5465",
+      "378_5466",
+      "379_5463",
+      "379_5464",
+      "379_5465",
+      "379_5466",
+      "380_5463",
+      "380_5464",
+      "380_5465",
+      "380_5466"
+     ],
+     "rlp": []
+    },
+    "usedSources": [
+     "sl"
+    ]
+   },
+   "baseAboveRecess_mm": 13.043,
+   "volume_cm3": 861.0,
+   "surface_cm2": 1354.3,
+   "filament_g": {
+    "solid": 1068,
+    "typical": 293,
+    "recommended": 227
+   },
+   "triangles": 570944,
+   "vertices": 285474,
+   "maxError_mm": 0.03,
+   "watertight": true,
+   "sources": {
+    "sl": [
+     "377_5463",
+     "377_5464",
+     "377_5465",
+     "377_5466",
+     "378_5463",
+     "378_5464",
+     "378_5465",
+     "378_5466",
+     "379_5463",
+     "379_5464",
+     "379_5465",
+     "379_5466",
+     "380_5463",
+     "380_5464",
+     "380_5465",
+     "380_5466"
+    ],
+    "rlp": [],
+    "rlpCells": 0,
+    "rlpBiasMeasured_m": null
+   },
+   "created": "2026-11-02T22:36:57Z",
+   "timings_s": {
+    "sample": 0.2,
+    "buildings": 0.1,
+    "simplify": 18.6,
+    "mesh": 0.6,
+    "write": 1.0
+   }
+  },
+  {
+   "id": "E380_N5464",
+   "grid": {
+    "col": 190,
+    "row": 2732
+   },
+   "bboxUTM": [
+    380000,
+    5464000,
+    382000,
+    5466000
+   ],
+   "wgs84": [
+    7.3482302,
+    49.3169323,
+    7.3763396,
+    49.3353051
+   ],
+   "wgs84Corners": [
+    [
+     7.3488318,
+     49.3169323
+    ],
+    [
+     7.3763396,
+     49.3173221
+    ],
+    [
+     7.375748,
+     49.3353051
+    ],
+    [
+     7.3482302,
+     49.334915
+    ]
+   ],
+   "files": {
+    "3mf": "E380_N5464.3mf",
+    "png": "E380_N5464.png"
+   },
+   "datum_m": 180.0,
+   "z_mm": {
+    "min": 14.882,
+    "max": 39.371,
+    "mean": 23.467
+   },
+   "h_m": {
+    "min": 230.05,
+    "max": 342.71,
+    "mean": 269.49
+   },
+   "clampedVertices": 0,
+   "buildings": {
+    "enabled": true,
+    "count": 518,
+    "kept": 327,
+    "dropped": 191,
+    "vertices": 9610,
+    "raisedVertices": 9605,
+    "droppedVertices": 2712,
+    "loweredVertices": 5305,
+    "maxAboveGround_m": 15.26,
+    "minFeature_mm": 0.8,
+    "minFeature_cells": 4,
+    "sources": {
+     "sl": [
+      "379_5463",
+      "379_5464",
+      "379_5465",
+      "379_5466",
+      "380_5463",
+      "380_5464",
+      "380_5465",
+      "380_5466",
+      "381_5463",
+      "381_5464",
+      "381_5465",
+      "381_5466",
+      "382_5463",
+      "382_5464",
+      "382_5465",
+      "382_5466"
+     ],
+     "rlp": [
+      "382_5462",
+      "382_5464",
+      "382_5466"
+     ]
+    },
+    "usedSources": [
+     "sl"
+    ]
+   },
+   "baseAboveRecess_mm": 13.231,
+   "volume_cm3": 1106.8,
+   "surface_cm2": 1202.1,
+   "filament_g": {
+    "solid": 1372,
+    "typical": 326,
+    "recommended": 210
+   },
+   "triangles": 391640,
+   "vertices": 195822,
+   "maxError_mm": 0.03,
+   "watertight": true,
+   "sources": {
+    "sl": [
+     "379_5463",
+     "379_5464",
+     "379_5465",
+     "379_5466",
+     "380_5463",
+     "380_5464",
+     "380_5465",
+     "380_5466",
+     "381_5463",
+     "381_5464",
+     "381_5465",
+     "381_5466",
+     "382_5463",
+     "382_5464",
+     "382_5465",
+     "382_5466"
+    ],
+    "rlp": [],
+    "rlpCells": 0,
+    "rlpBiasMeasured_m": null
+   },
+   "created": "2026-11-02T22:37:13Z",
+   "timings_s": {
+    "sample": 0.2,
+    "buildings": 0.0,
+    "simplify": 12.9,
+    "mesh": 0.4,
+    "write": 0.8
+   }
+  },
+  {
+   "id": "E382_N5464",
+   "grid": {
+    "col": 191,
+    "row": 2732
+   },
+   "bboxUTM": [
+    382000,
+    5464000,
+    384000,
+    5466000
+   ],
+   "wgs84": [
+    7.375748,
+    49.3173221,
+    7.4038479,
+    49.3356886
+   ],
+   "wgs84Corners": [
+    [
+     7.3763396,
+     49.3173221
+    ],
+    [
+     7.4038479,
+     49.3177054
+    ],
+    [
+     7.4032663,
+     49.3356886
+    ],
+    [
+     7.375748,
+     49.3353051
+    ]
+   ],
+   "files": {
+    "3mf": "E382_N5464.3mf",
+    "png": "E382_N5464.png"
+   },
+   "datum_m": 180.0,
+   "z_mm": {
+    "min": 18.542,
+    "max": 44.61,
+    "mean": 30.852
+   },
+   "h_m": {
+    "min": 246.89,
+    "max": 366.8,
+    "mean": 303.52
+   },
+   "clampedVertices": 0,
+   "buildings": {
+    "enabled": true,
+    "count": 8,
+    "kept": 4,
+    "dropped": 4,
+    "vertices": 28,
+    "raisedVertices": 28,
+    "droppedVertices": 45,
+    "loweredVertices": 22,
+    "maxAboveGround_m": 3.06,
+    "minFeature_mm": 0.8,
+    "minFeature_cells": 4,
+    "sources": {
+     "sl": [
+      "381_5463",
+      "381_5464",
+      "381_5465",
+      "381_5466",
+      "382_5463",
+      "382_5464",
+      "382_5465",
+      "382_5466",
+      "383_5463",
+      "383_5464",
+      "383_5465",
+      "383_5466",
+      "384_5466"
+     ],
+     "rlp": [
+      "382_5462",
+      "382_5464",
+      "382_5466",
+      "384_5462",
+      "384_5464",
+      "384_5466"
+     ]
+    },
+    "usedSources": [
+     "rlp"
+    ]
+   },
+   "baseAboveRecess_mm": 16.587,
+   "volume_cm3": 1455.7,
+   "surface_cm2": 1286.8,
+   "filament_g": {
+    "solid": 1805,
+    "typical": 401,
+    "recommended": 232
+   },
+   "triangles": 409816,
+   "vertices": 204910,
+   "maxError_mm": 0.03,
+   "watertight": true,
+   "sources": {
+    "sl": [
+     "381_5463",
+     "381_5464",
+     "381_5465",
+     "381_5466",
+     "382_5463",
+     "382_5464",
+     "382_5465",
+     "382_5466",
+     "383_5463",
+     "383_5464",
+     "383_5465",
+     "383_5466",
+     "384_5466"
+    ],
+    "rlp": [
+     "384_5463",
+     "384_5464",
+     "384_5465"
+    ],
+    "rlpCells": 2001,
+    "rlpBiasMeasured_m": null
+   },
+   "created": "2026-11-02T22:37:28Z",
+   "timings_s": {
+    "sample": 0.2,
+    "buildings": 0.0,
+    "simplify": 12.5,
+    "mesh": 0.4,
+    "write": 0.8
+   }
+  },
+  {
+   "id": "E376_N5462",
+   "grid": {
+    "col": 188,
+    "row": 2731
+   },
+   "bboxUTM": [
+    376000,
+    5462000,
+    378000,
+    5464000
+   ],
+   "wgs84": [
+    7.2938181,
+    49.2981507,
+    7.3219357,
+    49.3165359
+   ],
+   "wgs84Corners": [
+    [
+     7.2944391,
+     49.2981507
+    ],
+    [
+     7.3219357,
+     49.2985533
+    ],
+    [
+     7.3213247,
+     49.3165359
+    ],
+    [
+     7.2938181,
+     49.316133
+    ]
+   ],
+   "files": {
+    "3mf": "E376_N5462.3mf",
+    "png": "E376_N5462.png"
+   },
+   "datum_m": 180.0,
+   "z_mm": {
+    "min": 13.042,
+    "max": 20.856,
+    "mean": 15.05
+   },
+   "h_m": {
+    "min": 221.6,
+    "max": 253.17,
+    "mean": 230.5
+   },
+   "clampedVertices": 0,
+   "buildings": {
+    "enabled": true,
+    "count": 2229,
+    "kept": 1455,
+    "dropped": 774,
+    "vertices": 46177,
+    "raisedVertices": 46141,
+    "droppedVertices": 10892,
+    "loweredVertices": 22739,
+    "maxAboveGround_m": 22.86,
+    "minFeature_mm": 0.8,
+    "minFeature_cells": 4,
+    "sources": {
+     "sl": [
+      "375_5461",
+      "375_5462",
+      "375_5463",
+      "375_5464",
+      "376_5461",
+      "376_5462",
+      "376_5463",
+      "376_5464",
+      "377_5461",
+      "377_5462",
+      "377_5463",
+      "377_5464",
+      "378_5461",
+      "378_5462",
+      "378_5463",
+      "378_5464"
+     ],
+     "rlp": [
+      "378_5460"
+     ]
+    },
+    "usedSources": [
+     "sl"
+    ]
+   },
+   "baseAboveRecess_mm": 11.206,
+   "volume_cm3": 708.9,
+   "surface_cm2": 1161.6,
+   "filament_g": {
+    "solid": 879,
+    "typical": 246,
+    "recommended": 194
+   },
+   "triangles": 310228,
+   "vertices": 155116,
+   "maxError_mm": 0.03,
+   "watertight": true,
+   "sources": {
+    "sl": [
+     "375_5461",
+     "375_5462",
+     "375_5463",
+     "375_5464",
+     "376_5461",
+     "376_5462",
+     "376_5463",
+     "376_5464",
+     "377_5461",
+     "377_5462",
+     "377_5463",
+     "377_5464",
+     "378_5461",
+     "378_5462",
+     "378_5463",
+     "378_5464"
+    ],
+    "rlp": [],
+    "rlpCells": 0,
+    "rlpBiasMeasured_m": null
+   },
+   "created": "2026-11-02T22:38:29Z",
+   "timings_s": {
+    "sample": 0.2,
+    "buildings": 0.0,
+    "simplify": 10.0,
+    "mesh": 0.3,
+    "write": 0.8
+   }
+  },
+  {
+   "id": "E378_N5462",
+   "grid": {
+    "col": 189,
+    "row": 2731
+   },
+   "bboxUTM": [
+    378000,
+    5462000,
+    380000,
+    5464000
+   ],
+   "wgs84": [
+    7.3213247,
+    49.2985533,
+    7.3494328,
+    49.3169323
+   ],
+   "wgs84Corners": [
+    [
+     7.3219357,
+     49.2985533
+    ],
+    [
+     7.3494328,
+     49.2989495
+    ],
+    [
+     7.3488318,
+     49.3169323
+    ],
+    [
+     7.3213247,
+     49.3165359
+    ]
+   ],
+   "files": {
+    "3mf": "E378_N5462.3mf",
+    "png": "E378_N5462.png"
+   },
+   "datum_m": 180.0,
+   "z_mm": {
+    "min": 13.255,
+    "max": 40.537,
+    "mean": 19.314
+   },
+   "h_m": {
+    "min": 222.57,
+    "max": 348.07,
+    "mean": 249.43
+   },
+   "clampedVertices": 0,
+   "buildings": {
+    "enabled": true,
+    "count": 2937,
+    "kept": 1997,
+    "dropped": 940,
+    "vertices": 107624,
+    "raisedVertices": 106937,
+    "droppedVertices": 15747,
+    "loweredVertices": 32710,
+    "maxAboveGround_m": 68.0,
+    "minFeature_mm": 0.8,
+    "minFeature_cells": 4,
+    "sources": {
+     "sl": [
+      "377_5461",
+      "377_5462",
+      "377_5463",
+      "377_5464",
+      "378_5461",
+      "378_5462",
+      "378_5463",
+      "378_5464",
+      "379_5461",
+      "379_5462",
+      "379_5463",
+      "379_5464",
+      "380_5461",
+      "380_5462",
+      "380_5463",
+      "380_5464"
+     ],
+     "rlp": [
+      "378_5460",
+      "380_5460"
+     ]
+    },
+    "usedSources": [
+     "sl"
+    ]
+   },
+   "baseAboveRecess_mm": 11.255,
+   "volume_cm3": 910.2,
+   "surface_cm2": 1304.3,
+   "filament_g": {
+    "solid": 1129,
+    "typical": 298,
+    "recommended": 221
+   },
+   "triangles": 481928,
+   "vertices": 240966,
+   "maxError_mm": 0.03,
+   "watertight": true,
+   "sources": {
+    "sl": [
+     "377_5461",
+     "377_5462",
+     "377_5463",
+     "377_5464",
+     "378_5461",
+     "378_5462",
+     "378_5463",
+     "378_5464",
+     "379_5461",
+     "379_5462",
+     "379_5463",
+     "379_5464",
+     "380_5461",
+     "380_5462",
+     "380_5463",
+     "380_5464"
+    ],
+    "rlp": [],
+    "rlpCells": 0,
+    "rlpBiasMeasured_m": null
+   },
+   "created": "2026-11-02T22:35:51Z",
+   "timings_s": {
+    "sample": 0.2,
+    "buildings": 0.1,
+    "simplify": 19.0,
+    "mesh": 0.6,
+    "write": 1.1
+   }
+  },
+  {
+   "id": "E380_N5462",
+   "grid": {
+    "col": 190,
+    "row": 2731
+   },
+   "bboxUTM": [
+    380000,
+    5462000,
+    382000,
+    5464000
+   ],
+   "wgs84": [
+    7.3488318,
+    49.2989495,
+    7.3769306,
+    49.3173221
+   ],
+   "wgs84Corners": [
+    [
+     7.3494328,
+     49.2989495
+    ],
+    [
+     7.3769306,
+     49.2993391
+    ],
+    [
+     7.3763396,
+     49.3173221
+    ],
+    [
+     7.3488318,
+     49.3169323
+    ]
+   ],
+   "files": {
+    "3mf": "E380_N5462.3mf",
+    "png": "E380_N5462.png"
+   },
+   "datum_m": 180.0,
+   "z_mm": {
+    "min": 16.257,
+    "max": 40.023,
+    "mean": 23.936
+   },
+   "h_m": {
+    "min": 236.38,
+    "max": 345.71,
+    "mean": 271.49
+   },
+   "clampedVertices": 0,
+   "buildings": {
+    "enabled": true,
+    "count": 1849,
+    "kept": 1245,
+    "dropped": 604,
+    "vertices": 34514,
+    "raisedVertices": 33998,
+    "droppedVertices": 9014,
+    "loweredVertices": 18705,
+    "maxAboveGround_m": 25.13,
+    "minFeature_mm": 0.8,
+    "minFeature_cells": 4,
+    "sources": {
+     "sl": [
+      "379_5461",
+      "379_5462",
+      "379_5463",
+      "379_5464",
+      "380_5461",
+      "380_5462",
+      "380_5463",
+      "380_5464",
+      "381_5461",
+      "381_5462",
+      "381_5463",
+      "381_5464",
+      "382_5461",
+      "382_5462",
+      "382_5463",
+      "382_5464"
+     ],
+     "rlp": [
+      "378_5460",
+      "380_5460",
+      "382_5460",
+      "382_5462",
+      "382_5464"
+     ]
+    },
+    "usedSources": [
+     "sl"
+    ]
+   },
+   "baseAboveRecess_mm": 14.264,
+   "volume_cm3": 1129.0,
+   "surface_cm2": 1249.3,
+   "filament_g": {
+    "solid": 1400,
+    "typical": 335,
+    "recommended": 218
+   },
+   "triangles": 512452,
+   "vertices": 256228,
+   "maxError_mm": 0.03,
+   "watertight": true,
+   "sources": {
+    "sl": [
+     "379_5461",
+     "379_5462",
+     "379_5463",
+     "379_5464",
+     "380_5461",
+     "380_5462",
+     "380_5463",
+     "380_5464",
+     "381_5461",
+     "381_5462",
+     "381_5463",
+     "381_5464",
+     "382_5461",
+     "382_5462",
+     "382_5463",
+     "382_5464"
+    ],
+    "rlp": [],
+    "rlpCells": 0,
+    "rlpBiasMeasured_m": null
+   },
+   "created": "2026-11-02T22:36:12Z",
+   "timings_s": {
+    "sample": 0.2,
+    "buildings": 0.0,
+    "simplify": 18.9,
+    "mesh": 0.6,
+    "write": 1.2
+   }
+  },
+  {
+   "id": "E382_N5462",
+   "grid": {
+    "col": 191,
+    "row": 2731
+   },
+   "bboxUTM": [
+    382000,
+    5462000,
+    384000,
+    5464000
+   ],
+   "wgs84": [
+    7.3763396,
+    49.2993391,
+    7.4044289,
+    49.3177054
+   ],
+   "wgs84Corners": [
+    [
+     7.3769306,
+     49.2993391
+    ],
+    [
+     7.4044289,
+     49.2997221
+    ],
+    [
+     7.4038479,
+     49.3177054
+    ],
+    [
+     7.3763396,
+     49.3173221
+    ]
+   ],
+   "files": {
+    "3mf": "E382_N5462.3mf",
+    "png": "E382_N5462.png"
+   },
+   "datum_m": 180.0,
+   "z_mm": {
+    "min": 18.04,
+    "max": 48.754,
+    "mean": 35.376
+   },
+   "h_m": {
+    "min": 244.58,
+    "max": 385.87,
+    "mean": 324.23
+   },
+   "clampedVertices": 0,
+   "buildings": {
+    "enabled": true,
+    "count": 1173,
+    "kept": 860,
+    "dropped": 313,
+    "vertices": 16576,
+    "raisedVertices": 16574,
+    "droppedVertices": 4927,
+    "loweredVertices": 11318,
+    "maxAboveGround_m": 11.96,
+    "minFeature_mm": 0.8,
+    "minFeature_cells": 4,
+    "sources": {
+     "sl": [
+      "381_5461",
+      "381_5462",
+      "381_5463",
+      "381_5464",
+      "382_5461",
+      "382_5462",
+      "382_5463",
+      "382_5464",
+      "383_5463",
+      "383_5464"
+     ],
+     "rlp": [
+      "380_5460",
+      "382_5460",
+      "382_5462",
+      "382_5464",
+      "384_5460",
+      "384_5462",
+      "384_5464"
+     ]
+    },
+    "usedSources": [
+     "rlp",
+     "sl"
+    ]
+   },
+   "baseAboveRecess_mm": 16.04,
+   "volume_cm3": 1669.9,
+   "surface_cm2": 1308.7,
+   "filament_g": {
+    "solid": 2071,
+    "typical": 444,
+    "recommended": 240
+   },
+   "triangles": 419702,
+   "vertices": 209853,
+   "maxError_mm": 0.03,
+   "watertight": true,
+   "sources": {
+    "sl": [
+     "381_5461",
+     "381_5462",
+     "381_5463",
+     "381_5464",
+     "382_5461",
+     "382_5462",
+     "382_5463",
+     "382_5464",
+     "383_5463",
+     "383_5464"
+    ],
+    "rlp": [
+     "383_5461",
+     "383_5462",
+     "384_5461",
+     "384_5462",
+     "384_5463",
+     "384_5464"
+    ],
+    "rlpCells": 1003002,
+    "rlpBiasMeasured_m": null
+   },
+   "created": "2026-11-02T22:36:31Z",
+   "timings_s": {
+    "sample": 0.3,
+    "buildings": 0.0,
+    "simplify": 16.0,
+    "mesh": 0.5,
+    "write": 1.1
+   }
+  },
+  {
+   "id": "E378_N5460",
+   "grid": {
+    "col": 189,
+    "row": 2730
+   },
+   "bboxUTM": [
+    378000,
+    5460000,
+    380000,
+    5462000
+   ],
+   "wgs84": [
+    7.3219357,
+    49.2805707,
+    7.3500332,
+    49.2989495
+   ],
+   "wgs84Corners": [
+    [
+     7.3225461,
+     49.2805707
+    ],
+    [
+     7.3500332,
+     49.2809666
+    ],
+    [
+     7.3494328,
+     49.2989495
+    ],
+    [
+     7.3219357,
+     49.2985533
+    ]
+   ],
+   "files": {
+    "3mf": "E378_N5460.3mf",
+    "png": "E378_N5460.png"
+   },
+   "datum_m": 180.0,
+   "z_mm": {
+    "min": 14.347,
+    "max": 43.804,
+    "mean": 27.832
+   },
+   "h_m": {
+    "min": 227.6,
+    "max": 358.86,
+    "mean": 289.56
+   },
+   "clampedVertices": 0,
+   "buildings": {
+    "enabled": true,
+    "count": 579,
+    "kept": 412,
+    "dropped": 167,
+    "vertices": 12956,
+    "raisedVertices": 12934,
+    "droppedVertices": 3184,
+    "loweredVertices": 7384,
+    "maxAboveGround_m": 12.0,
+    "minFeature_mm": 0.8,
+    "minFeature_cells": 4,
+    "sources": {
+     "sl": [
+      "377_5459",
+      "377_5460",
+      "377_5461",
+      "377_5462",
+      "378_5459",
+      "378_5460",
+      "378_5461",
+      "378_5462",
+      "379_5459",
+      "379_5460",
+      "379_5461",
+      "379_5462",
+      "380_5459",
+      "380_5460",
+      "380_5461",
+      "380_5462"
+     ],
+     "rlp": [
+      "378_5458",
+      "378_5460",
+      "380_5458",
+      "380_5460"
+     ]
+    },
+    "usedSources": [
+     "sl"
+    ]
+   },
+   "baseAboveRecess_mm": 17.338,
+   "volume_cm3": 1313.0,
+   "surface_cm2": 1285.5,
+   "filament_g": {
+    "solid": 1628,
+    "typical": 374,
+    "recommended": 228
+   },
+   "triangles": 430826,
+   "vertices": 215415,
+   "maxError_mm": 0.03,
+   "watertight": true,
+   "sources": {
+    "sl": [
+     "377_5459",
+     "377_5460",
+     "377_5461",
+     "377_5462",
+     "378_5459",
+     "378_5460",
+     "378_5461",
+     "378_5462",
+     "379_5459",
+     "379_5460",
+     "379_5461",
+     "379_5462",
+     "380_5459",
+     "380_5460",
+     "380_5461",
+     "380_5462"
+    ],
+    "rlp": [],
+    "rlpCells": 0,
+    "rlpBiasMeasured_m": null
+   },
+   "created": "2026-11-02T22:34:53Z",
+   "timings_s": {
+    "sample": 0.4,
+    "buildings": 0.0,
+    "simplify": 13.2,
+    "mesh": 0.5,
+    "write": 0.9
+   }
+  },
+  {
+   "id": "E380_N5460",
+   "grid": {
+    "col": 190,
+    "row": 2730
+   },
+   "bboxUTM": [
+    380000,
+    5460000,
+    382000,
+    5462000
+   ],
+   "wgs84": [
+    7.3494328,
+    49.2809666,
+    7.377521,
+    49.2993391
+   ],
+   "wgs84Corners": [
+    [
+     7.3500332,
+     49.2809666
+    ],
+    [
+     7.377521,
+     49.281356
+    ],
+    [
+     7.3769306,
+     49.2993391
+    ],
+    [
+     7.3494328,
+     49.2989495
+    ]
+   ],
+   "files": {
+    "3mf": "E380_N5460.3mf",
+    "png": "E380_N5460.png"
+   },
+   "datum_m": 180.0,
+   "z_mm": {
+    "min": 16.051,
+    "max": 47.694,
+    "mean": 33.433
+   },
+   "h_m": {
+    "min": 235.43,
+    "max": 380.99,
+    "mean": 315.35
+   },
+   "clampedVertices": 0,
+   "buildings": {
+    "enabled": true,
+    "count": 502,
+    "kept": 316,
+    "dropped": 186,
+    "vertices": 6349,
+    "raisedVertices": 6346,
+    "droppedVertices": 2550,
+    "loweredVertices": 4543,
+    "maxAboveGround_m": 11.74,
+    "minFeature_mm": 0.8,
+    "minFeature_cells": 4,
+    "sources": {
+     "sl": [
+      "379_5459",
+      "379_5460",
+      "379_5461",
+      "379_5462",
+      "380_5459",
+      "380_5460",
+      "380_5461",
+      "380_5462",
+      "381_5459",
+      "381_5460",
+      "381_5461",
+      "381_5462",
+      "382_5460",
+      "382_5461",
+      "382_5462"
+     ],
+     "rlp": [
+      "378_5458",
+      "378_5460",
+      "380_5458",
+      "380_5460",
+      "382_5458",
+      "382_5460",
+      "382_5462"
+     ]
+    },
+    "usedSources": [
+     "sl"
+    ]
+   },
+   "baseAboveRecess_mm": 14.248,
+   "volume_cm3": 1577.8,
+   "surface_cm2": 1303.9,
+   "filament_g": {
+    "solid": 1956,
+    "typical": 426,
+    "recommended": 237
+   },
+   "triangles": 360338,
+   "vertices": 180171,
+   "maxError_mm": 0.03,
+   "watertight": true,
+   "sources": {
+    "sl": [
+     "379_5459",
+     "379_5460",
+     "379_5461",
+     "379_5462",
+     "380_5459",
+     "380_5460",
+     "380_5461",
+     "380_5462",
+     "381_5459",
+     "381_5460",
+     "381_5461",
+     "381_5462",
+     "382_5460",
+     "382_5461",
+     "382_5462"
+    ],
+    "rlp": [
+     "382_5459"
+    ],
+    "rlpCells": 1,
+    "rlpBiasMeasured_m": null
+   },
+   "created": "2026-11-02T22:35:08Z",
+   "timings_s": {
+    "sample": 0.2,
+    "buildings": 0.0,
+    "simplify": 11.3,
+    "mesh": 0.4,
+    "write": 0.8
+   }
+  },
+  {
+   "id": "E382_N5460",
+   "grid": {
+    "col": 191,
+    "row": 2730
+   },
+   "bboxUTM": [
+    382000,
+    5460000,
+    384000,
+    5462000
+   ],
+   "wgs84": [
+    7.3769306,
+    49.281356,
+    7.4050094,
+    49.2997221
+   ],
+   "wgs84Corners": [
+    [
+     7.377521,
+     49.281356
+    ],
+    [
+     7.4050094,
+     49.2817387
+    ],
+    [
+     7.4044289,
+     49.2997221
+    ],
+    [
+     7.3769306,
+     49.2993391
+    ]
+   ],
+   "files": {
+    "3mf": "E382_N5460.3mf",
+    "png": "E382_N5460.png"
+   },
+   "datum_m": 180.0,
+   "z_mm": {
+    "min": 19.211,
+    "max": 47.362,
+    "mean": 36.66
+   },
+   "h_m": {
+    "min": 249.97,
+    "max": 379.46,
+    "mean": 330.19
+   },
+   "clampedVertices": 0,
+   "buildings": {
+    "enabled": true,
+    "count": 86,
+    "kept": 63,
+    "dropped": 23,
+    "vertices": 6207,
+    "raisedVertices": 6207,
+    "droppedVertices": 378,
+    "loweredVertices": 1771,
+    "maxAboveGround_m": 18.64,
+    "minFeature_mm": 0.8,
+    "minFeature_cells": 4,
+    "sources": {
+     "sl": [
+      "381_5459",
+      "381_5460",
+      "381_5461",
+      "381_5462",
+      "382_5460",
+      "382_5461",
+      "382_5462"
+     ],
+     "rlp": [
+      "380_5458",
+      "380_5460",
+      "382_5458",
+      "382_5460",
+      "382_5462",
+      "384_5458",
+      "384_5460",
+      "384_5462"
+     ]
+    },
+    "usedSources": [
+     "rlp"
+    ]
+   },
+   "baseAboveRecess_mm": 19.551,
+   "volume_cm3": 1730.4,
+   "surface_cm2": 1314.7,
+   "filament_g": {
+    "solid": 2146,
+    "typical": 457,
+    "recommended": 243
+   },
+   "triangles": 333802,
+   "vertices": 166903,
+   "maxError_mm": 0.03,
+   "watertight": true,
+   "sources": {
+    "sl": [
+     "381_5459",
+     "381_5460",
+     "381_5461",
+     "381_5462",
+     "382_5460",
+     "382_5461",
+     "382_5462"
+    ],
+    "rlp": [
+     "382_5459",
+     "383_5459",
+     "383_5460",
+     "383_5461",
+     "383_5462",
+     "384_5459",
+     "384_5460",
+     "384_5461",
+     "384_5462"
+    ],
+    "rlpCells": 2005002,
+    "rlpBiasMeasured_m": null
+   },
+   "created": "2026-11-02T22:35:22Z",
+   "timings_s": {
+    "sample": 0.3,
+    "buildings": 0.0,
+    "simplify": 10.7,
+    "mesh": 0.6,
+    "write": 0.9
+   }
+  }
+ ],
+ "slicer": {
+  "base": "0.20mm Standard @BBL X1C",
+  "settings": {
+   "sparse_infill_pattern": "lightning",
+   "sparse_infill_density": "10%",
+   "wall_loops": 3,
+   "top_shell_layers": 6,
+   "top_shell_thickness": 1.2
+  },
+  "savingPct": [
+   24,
+   55
+  ],
+  "timeSavingPct": [
+   -3,
+   22
+  ],
+  "estimate": {
+   "shell_mm": 1.25,
+   "infill": 0.02
+  },
+  "inFile": false,
+  "note_de": "Filament sparen: in Bambu Studio unter Prozess → Stärke Füllmuster „Blitz“, Fülldichte 10 %, Wandlinien 3, Obere Schalenschichten 6 (Dicke der oberen Schale 1,2 mm) – spart ≈ 24–55 % Filament (dicke Kacheln am meisten), Druckzeit etwa gleich bis ≈ 22 % kürzer als mit dem Standardprozess. Das Modell bleibt gleich; die 3MF kann diese Einstellungen nicht mitbringen – einmal als eigenes Prozessprofil speichern."
+ }
+}

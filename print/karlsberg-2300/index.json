@@ -1,0 +1,5529 @@
+{
+ "format": "sle-print3d-v1",
+ "series": {
+  "key": "karlsberg-2300",
+  "name_de": "Karlsberg 1789 1:2300",
+  "scale": 2300,
+  "tile_m": 500,
+  "tile_mm": 217.3913043478261,
+  "vertices": 1001,
+  "cell_m": 0.5,
+  "cell_mm": 0.21739130434782608,
+  "exag": 1.5,
+  "datum_m": null,
+  "datumMode": "set",
+  "datumMargin_m": 5.0,
+  "base_mm": 4.0,
+  "origin": [
+   0,
+   0
+  ],
+  "rlpOffset_m": -0.07,
+  "role": "detail",
+  "printer": "stock",
+  "placement_mm": [
+   19.3043,
+   19.3043
+  ],
+  "zFormula": "z_mm = base_mm + (max(h, datum_m) − datum_m) / scale · 1000 · exag (datum_m of the tile)",
+  "sampling": "area mean of the 1 m DGM (PixelIsArea) over a cell_m square centred on each vertex; vertices on the tile edges (shared edges bit-identical)",
+  "frame": "mm, X = east, Y = north, Z up, origin = tile lower-left corner at z = 0",
+  "maxError_mm": 0.03,
+  "maxTriangles": 900000,
+  "buildings": {
+   "default": false,
+   "source": "LoD2 CityGML (LVGL-SL 1 km, GeoBasis-RLP 2 km)",
+   "minFeature_mm": 0.8,
+   "minFeature_cells": 4,
+   "sampling": "vertex inside the top view of a LoD2 building (closed triangles of its non-vertical surfaces) → highest surface there; grey-scale opened with a disk of minFeature_cells cells (parts narrower than minFeature_mm removed or cut down at every height level)",
+   "zRule": "h = max(DGM sample, LoD2 surface) at kept vertices, then zFormula (same datum, scale, exag)"
+  },
+  "text": {
+   "engraved": true,
+   "depth_mm": 0.6,
+   "mirrored": true,
+   "title": null,
+   "note_de": "Unterseite: gespiegelt graviert, lesbar nach Wenden um die Nord-Süd-Achse"
+  },
+  "connectors": {
+   "enabled": true,
+   "type": "bowtie",
+   "positions": [
+    0.25,
+    0.75
+   ],
+   "depth_mm": 2.0,
+   "length_mm": 10.0,
+   "waist_mm": 8.0,
+   "end_mm": 14.0,
+   "clearance_mm": 0.15,
+   "keyThickness_mm": 1.85,
+   "key": "keys/bowtie_key.stl"
+  }
+ },
+ "crs": "EPSG:25832",
+ "heightDatum": "DHHN2016",
+ "units": "mm",
+ "printer": "Bambu Lab P1S 0.4 (Druckfläche 256 × 256 mm, Höhe max. 250 mm) mit Standarddruckerprofil „Bambu Lab P1S 0.4 nozzle“",
+ "printerProfile": {
+  "mode": "stock",
+  "name": "Bambu Lab P1S 0.4 nozzle",
+  "inherits": null,
+  "file": null,
+  "bambuProfilesVersion": "02.08.00.05",
+  "plate_mm": [
+   256.0,
+   256.0
+  ],
+  "printableHeight_mm": 250.0,
+  "placement_mm": [
+   19.3043,
+   19.3043
+  ],
+  "bedExcludeArea": [
+   "0x0",
+   "18x0",
+   "18x28",
+   "0x28"
+  ],
+  "loadLine": "G-code X 18–240, Y 1.0–1.5 plus a stroke to Y 11 at X 240; plate Y = G-code Y + 2 (≤ 13.5 mm incl. line width)",
+  "note_de": "Standardprofil „Bambu Lab P1S 0.4 nozzle“ – kein eigenes Druckerprofil nötig. 3MF einfach öffnen: Bambu Studio setzt die Kachel in die Plattenmitte (X und Y 19.3–236.7 mm), frei vom Sperrbereich vorne links (18 × 28 mm) und von der Ladelinie. Nicht nach vorne links verschieben."
+ },
+ "filament": {
+  "material": "PETG",
+  "density_g_cm3": 1.27,
+  "shell_mm": 0.9,
+  "infill": 0.155,
+  "formula": "solid = V·ρ; typical = ρ·(S + infill·(V − S)) with S = min(V, A·shell_mm) (A = mesh surface; shell_mm / infill fitted to Bambu Studio slices with the stock process); recommended = same with slicer.estimate shell_mm / infill; ±10 %",
+  "preset": "Bambu PETG Basic @BBL X1C",
+  "colour": "#FFFFFF"
+ },
+ "layout": "layout.png",
+ "sets": {
+  "karlsberg": [
+   "E381_N5464.5",
+   "E381.5_N5464.5",
+   "E382_N5464.5",
+   "E382.5_N5464.5",
+   "E383_N5464.5",
+   "E381_N5465",
+   "E381.5_N5465",
+   "E382_N5465",
+   "E382.5_N5465",
+   "E383_N5465",
+   "E381_N5465.5",
+   "E381.5_N5465.5",
+   "E382_N5465.5",
+   "E382.5_N5465.5",
+   "E383_N5465.5",
+   "E381_N5466",
+   "E381.5_N5466",
+   "E382_N5466",
+   "E382.5_N5466",
+   "E383_N5466",
+   "E381_N5466.5",
+   "E381.5_N5466.5",
+   "E382_N5466.5",
+   "E382.5_N5466.5",
+   "E383_N5466.5",
+   "E381_N5467",
+   "E381.5_N5467",
+   "E382_N5467",
+   "E382.5_N5467",
+   "E383_N5467"
+  ]
+ },
+ "keysNeeded": 98,
+ "attribution": "Rekonstruktion Schloss Karlsberg 1789 (Hypothese): Saar LiDAR Explorer, Zone schloss-karlsberg, Katalog v2; © OpenStreetMap-Mitwirkende (ODbL); © GeoBasis-DE/LVGL-SL (2026), dl-de/by-2-0, Daten bearbeitet",
+ "disclaimer_de": "Geländemodell zum Anschauen (Hypothesen, keine Befunde). Schauen, nicht graben.",
+ "updated": "2026-11-17T23:01:15Z",
+ "tiles": [
+  {
+   "id": "E381_N5467",
+   "label": "A1",
+   "col": 0,
+   "row": 0,
+   "grid": {
+    "col": 762,
+    "row": 10934
+   },
+   "bboxUTM": [
+    381000,
+    5467000,
+    381500,
+    5467500
+   ],
+   "wgs84": [
+    7.3615412,
+    49.3441023,
+    7.3685712,
+    49.3486953
+   ],
+   "wgs84Corners": [
+    [
+     7.3616905,
+     49.3441023
+    ],
+    [
+     7.3685712,
+     49.3441996
+    ],
+    [
+     7.3684225,
+     49.3486953
+    ],
+    [
+     7.3615412,
+     49.3485979
+    ]
+   ],
+   "files": {
+    "3mf": "E381_N5467.3mf",
+    "png": "E381_N5467.png",
+    "ready3mf": "E381_N5467_P1S_ready.3mf",
+    "preview": "preview/E381_N5467.glb"
+   },
+   "datum_m": 231.0,
+   "z_mm": {
+    "min": 13.003,
+    "max": 31.959,
+    "mean": 22.572
+   },
+   "h_m": {
+    "min": 244.81,
+    "max": 273.87,
+    "mean": 259.46
+   },
+   "clampedVertices": 0,
+   "baseAboveRecess_mm": 21.128,
+   "connectorSides": {
+    "S": true,
+    "E": true,
+    "N": false,
+    "W": false
+   },
+   "recesses": 4,
+   "volume_cm3": 1065.3,
+   "surface_cm2": 1176.1,
+   "filament_g": {
+    "solid": 1353,
+    "typical": 323,
+    "recommended": 210
+   },
+   "triangles": 294038,
+   "vertices": 147021,
+   "maxError_mm": 0.03,
+   "watertight": true,
+   "parts": [
+    {
+     "name": "Gelaende",
+     "triangles": 294038,
+     "slot": 1
+    }
+   ],
+   "osm": {
+    "roadVertices": 65293,
+    "waterVertices": 0
+   },
+   "buildings": [],
+   "print": {
+    "time_h": 8.82,
+    "filament_g": 198.16,
+    "layers": 159,
+    "keys": 2
+   },
+   "keys": 2,
+   "previewTriangles": 109996,
+   "sources": {
+    "sl": [
+     "380_5466",
+     "380_5467",
+     "381_5466",
+     "381_5467"
+    ],
+    "rlp": [],
+    "rlpCells": 0,
+    "rlpBiasMeasured_m": null
+   },
+   "created": "2026-11-17T22:38:18Z",
+   "timings_s": {
+    "masks": 0.1,
+    "terrain": 15.7,
+    "buildings": 0.0,
+    "write": 6.8
+   },
+   "slice": {
+    "warning": "",
+    "perFeature_g": {
+     "Custom": 0.41,
+     "Inner wall": 27.01,
+     "Outer wall": 14.35,
+     "Bottom surface": 10.06,
+     "Gap infill": 15.35,
+     "Internal solid infill": 70.63,
+     "Sparse infill": 65.86,
+     "Bridge": 30.38,
+     "Floating vertical shell": 3.21,
+     "Overhang wall": 0.01,
+     "Top surface": 19.66
+    },
+    "slice_s": 14,
+    "ready": {
+     "file": "E381_N5467_P1S_ready.3mf",
+     "changedFromStock": [
+      "enable_prime_tower",
+      "sparse_infill_density",
+      "sparse_infill_pattern",
+      "top_shell_layers",
+      "top_shell_thickness",
+      "wall_loops"
+     ],
+     "bed": "Textured PEI Plate",
+     "printer": "Bambu Lab P1S 0.4 nozzle",
+     "process": "0.20mm Standard @BBL X1C"
+    },
+    "filament": "Bambu PETG Basic @BBL X1C",
+    "sliced": "2026-11-17T22:50:29Z"
+   }
+  },
+  {
+   "id": "E381.5_N5467",
+   "label": "B1",
+   "col": 1,
+   "row": 0,
+   "grid": {
+    "col": 763,
+    "row": 10934
+   },
+   "bboxUTM": [
+    381500,
+    5467000,
+    382000,
+    5467500
+   ],
+   "wgs84": [
+    7.3684225,
+    49.3441996,
+    7.375452,
+    49.3487923
+   ],
+   "wgs84Corners": [
+    [
+     7.3685712,
+     49.3441996
+    ],
+    [
+     7.375452,
+     49.3442965
+    ],
+    [
+     7.3753039,
+     49.3487923
+    ],
+    [
+     7.3684225,
+     49.3486953
+    ]
+   ],
+   "files": {
+    "3mf": "E381.5_N5467.3mf",
+    "png": "E381.5_N5467.png",
+    "ready3mf": "E381.5_N5467_P1S_ready.3mf",
+    "preview": "preview/E381.5_N5467.glb"
+   },
+   "datum_m": 231.0,
+   "z_mm": {
+    "min": 22.655,
+    "max": 67.952,
+    "mean": 38.998
+   },
+   "h_m": {
+    "min": 259.6,
+    "max": 329.06,
+    "mean": 284.66
+   },
+   "clampedVertices": 0,
+   "baseAboveRecess_mm": 26.346,
+   "connectorSides": {
+    "S": true,
+    "E": true,
+    "N": false,
+    "W": true
+   },
+   "recesses": 6,
+   "volume_cm3": 1841.1,
+   "surface_cm2": 1325.6,
+   "filament_g": {
+    "solid": 2338,
+    "typical": 490,
+    "recommended": 253
+   },
+   "triangles": 336702,
+   "vertices": 168353,
+   "maxError_mm": 0.03,
+   "watertight": true,
+   "parts": [
+    {
+     "name": "Gelaende",
+     "triangles": 336702,
+     "slot": 1
+    }
+   ],
+   "osm": {
+    "roadVertices": 27835,
+    "waterVertices": 0
+   },
+   "buildings": [],
+   "print": {
+    "time_h": 10.98,
+    "filament_g": 241.34,
+    "layers": 339,
+    "keys": 2
+   },
+   "keys": 2,
+   "previewTriangles": 87384,
+   "sources": {
+    "sl": [
+     "381_5466",
+     "381_5467",
+     "382_5466",
+     "382_5467"
+    ],
+    "rlp": [],
+    "rlpCells": 0,
+    "rlpBiasMeasured_m": null
+   },
+   "created": "2026-11-17T22:38:36Z",
+   "timings_s": {
+    "masks": 0.1,
+    "terrain": 12.4,
+    "buildings": 0.0,
+    "write": 5.9
+   },
+   "slice": {
+    "warning": "",
+    "perFeature_g": {
+     "Custom": 0.41,
+     "Inner wall": 44.21,
+     "Outer wall": 22.31,
+     "Gap infill": 18.83,
+     "Bottom surface": 9.95,
+     "Internal solid infill": 60.8,
+     "Sparse infill": 85.37,
+     "Bridge": 34.85,
+     "Floating vertical shell": 20.14,
+     "Overhang wall": 0.01,
+     "Top surface": 19.8
+    },
+    "slice_s": 13,
+    "ready": {
+     "file": "E381.5_N5467_P1S_ready.3mf",
+     "changedFromStock": [
+      "enable_prime_tower",
+      "sparse_infill_density",
+      "sparse_infill_pattern",
+      "top_shell_layers",
+      "top_shell_thickness",
+      "wall_loops"
+     ],
+     "bed": "Textured PEI Plate",
+     "printer": "Bambu Lab P1S 0.4 nozzle",
+     "process": "0.20mm Standard @BBL X1C"
+    },
+    "filament": "Bambu PETG Basic @BBL X1C",
+    "sliced": "2026-11-17T22:50:45Z"
+   }
+  },
+  {
+   "id": "E382_N5467",
+   "label": "C1",
+   "col": 2,
+   "row": 0,
+   "grid": {
+    "col": 764,
+    "row": 10934
+   },
+   "bboxUTM": [
+    382000,
+    5467000,
+    382500,
+    5467500
+   ],
+   "wgs84": [
+    7.3753039,
+    49.3442965,
+    7.3823328,
+    49.3488888
+   ],
+   "wgs84Corners": [
+    [
+     7.375452,
+     49.3442965
+    ],
+    [
+     7.3823328,
+     49.3443931
+    ],
+    [
+     7.3821853,
+     49.3488888
+    ],
+    [
+     7.3753039,
+     49.3487923
+    ]
+   ],
+   "files": {
+    "3mf": "E382_N5467.3mf",
+    "png": "E382_N5467.png",
+    "ready3mf": "E382_N5467_P1S_ready.3mf",
+    "preview": "preview/E382_N5467.glb"
+   },
+   "datum_m": 231.0,
+   "z_mm": {
+    "min": 37.757,
+    "max": 82.809,
+    "mean": 57.532
+   },
+   "h_m": {
+    "min": 282.76,
+    "max": 351.84,
+    "mean": 313.08
+   },
+   "clampedVertices": 0,
+   "baseAboveRecess_mm": 35.851,
+   "connectorSides": {
+    "S": true,
+    "E": true,
+    "N": false,
+    "W": true
+   },
+   "recesses": 6,
+   "volume_cm3": 2718.7,
+   "surface_cm2": 1484.6,
+   "filament_g": {
+    "solid": 3453,
+    "typical": 679,
+    "recommended": 300
+   },
+   "triangles": 351982,
+   "vertices": 175995,
+   "maxError_mm": 0.03,
+   "watertight": true,
+   "parts": [
+    {
+     "name": "Gelaende",
+     "triangles": 323426,
+     "slot": 1
+    },
+    {
+     "name": "Gebaeude 1789",
+     "triangles": 28556,
+     "slot": 1
+    }
+   ],
+   "osm": {
+    "roadVertices": 19041,
+    "waterVertices": 0
+   },
+   "buildings": [
+    {
+     "id": "KB-B62",
+     "name_de": "Landwirtschaftlich genutztes Gebäude (LP06 27)",
+     "x_mm": 195.67,
+     "y_mm": 15.3,
+     "inPrint": true
+    }
+   ],
+   "print": {
+    "time_h": 12.7,
+    "filament_g": 272.85,
+    "layers": 414,
+    "keys": 2
+   },
+   "keys": 2,
+   "previewTriangles": 80266,
+   "sources": {
+    "sl": [
+     "381_5466",
+     "381_5467",
+     "382_5466",
+     "382_5467"
+    ],
+    "rlp": [],
+    "rlpCells": 0,
+    "rlpBiasMeasured_m": null
+   },
+   "created": "2026-11-17T22:38:56Z",
+   "timings_s": {
+    "masks": 0.1,
+    "terrain": 12.9,
+    "buildings": 0.1,
+    "write": 6.6
+   },
+   "slice": {
+    "warning": "",
+    "perFeature_g": {
+     "Custom": 0.41,
+     "Inner wall": 64.71,
+     "Outer wall": 30.94,
+     "Bottom surface": 9.99,
+     "Gap infill": 20.38,
+     "Internal solid infill": 44.39,
+     "Sparse infill": 92.81,
+     "Bridge": 31.94,
+     "Floating vertical shell": 47.39,
+     "Overhang wall": 0.01,
+     "Top surface": 18.25
+    },
+    "slice_s": 19,
+    "ready": {
+     "file": "E382_N5467_P1S_ready.3mf",
+     "changedFromStock": [
+      "enable_prime_tower",
+      "sparse_infill_density",
+      "sparse_infill_pattern",
+      "top_shell_layers",
+      "top_shell_thickness",
+      "wall_loops"
+     ],
+     "bed": "Textured PEI Plate",
+     "printer": "Bambu Lab P1S 0.4 nozzle",
+     "process": "0.20mm Standard @BBL X1C"
+    },
+    "filament": "Bambu PETG Basic @BBL X1C",
+    "sliced": "2026-11-17T22:51:07Z"
+   }
+  },
+  {
+   "id": "E382.5_N5467",
+   "label": "D1",
+   "col": 3,
+   "row": 0,
+   "grid": {
+    "col": 765,
+    "row": 10934
+   },
+   "bboxUTM": [
+    382500,
+    5467000,
+    383000,
+    5467500
+   ],
+   "wgs84": [
+    7.3821853,
+    49.3443931,
+    7.3892136,
+    49.3489849
+   ],
+   "wgs84Corners": [
+    [
+     7.3823328,
+     49.3443931
+    ],
+    [
+     7.3892136,
+     49.3444892
+    ],
+    [
+     7.3890668,
+     49.3489849
+    ],
+    [
+     7.3821853,
+     49.3488888
+    ]
+   ],
+   "files": {
+    "3mf": "E382.5_N5467.3mf",
+    "png": "E382.5_N5467.png",
+    "ready3mf": "E382.5_N5467_P1S_ready.3mf",
+    "preview": "preview/E382.5_N5467.glb"
+   },
+   "datum_m": 231.0,
+   "z_mm": {
+    "min": 41.833,
+    "max": 86.076,
+    "mean": 60.456
+   },
+   "h_m": {
+    "min": 289.01,
+    "max": 356.85,
+    "mean": 317.56
+   },
+   "clampedVertices": 0,
+   "baseAboveRecess_mm": 42.373,
+   "connectorSides": {
+    "S": true,
+    "E": true,
+    "N": false,
+    "W": true
+   },
+   "recesses": 6,
+   "volume_cm3": 2856.5,
+   "surface_cm2": 1458.8,
+   "filament_g": {
+    "solid": 3628,
+    "typical": 703,
+    "recommended": 300
+   },
+   "triangles": 316442,
+   "vertices": 158227,
+   "maxError_mm": 0.03,
+   "watertight": true,
+   "parts": [
+    {
+     "name": "Gelaende",
+     "triangles": 303234,
+     "slot": 1
+    },
+    {
+     "name": "Gebaeude 1789",
+     "triangles": 13208,
+     "slot": 1
+    }
+   ],
+   "osm": {
+    "roadVertices": 26177,
+    "waterVertices": 2559
+   },
+   "buildings": [
+    {
+     "id": "KB-B60a",
+     "name_de": "Schäferei (LP06 26, Bau 1)",
+     "x_mm": 39.22,
+     "y_mm": 16.75,
+     "inPrint": true
+    },
+    {
+     "id": "KB-B60b",
+     "name_de": "Schäferei (LP06 26, Bau 2)",
+     "x_mm": 15.8,
+     "y_mm": 20.5,
+     "inPrint": true
+    }
+   ],
+   "print": {
+    "time_h": 11.68,
+    "filament_g": 262.11,
+    "layers": 430,
+    "keys": 2
+   },
+   "keys": 2,
+   "previewTriangles": 80624,
+   "sources": {
+    "sl": [
+     "382_5466",
+     "382_5467",
+     "383_5466",
+     "383_5467"
+    ],
+    "rlp": [],
+    "rlpCells": 0,
+    "rlpBiasMeasured_m": null
+   },
+   "created": "2026-11-17T22:39:23Z",
+   "timings_s": {
+    "masks": 0.1,
+    "terrain": 16.1,
+    "buildings": 0.1,
+    "write": 10.6
+   },
+   "slice": {
+    "warning": "",
+    "perFeature_g": {
+     "Custom": 0.41,
+     "Inner wall": 61.19,
+     "Outer wall": 29.61,
+     "Gap infill": 18.68,
+     "Bottom surface": 9.96,
+     "Internal solid infill": 45.39,
+     "Sparse infill": 85.42,
+     "Bridge": 29.32,
+     "Floating vertical shell": 42.96,
+     "Overhang wall": 0.01,
+     "Top surface": 17.66
+    },
+    "slice_s": 17,
+    "ready": {
+     "file": "E382.5_N5467_P1S_ready.3mf",
+     "changedFromStock": [
+      "enable_prime_tower",
+      "sparse_infill_density",
+      "sparse_infill_pattern",
+      "top_shell_layers",
+      "top_shell_thickness",
+      "wall_loops"
+     ],
+     "bed": "Textured PEI Plate",
+     "printer": "Bambu Lab P1S 0.4 nozzle",
+     "process": "0.20mm Standard @BBL X1C"
+    },
+    "filament": "Bambu PETG Basic @BBL X1C",
+    "sliced": "2026-11-17T22:51:26Z"
+   }
+  },
+  {
+   "id": "E383_N5467",
+   "label": "E1",
+   "col": 4,
+   "row": 0,
+   "grid": {
+    "col": 766,
+    "row": 10934
+   },
+   "bboxUTM": [
+    383000,
+    5467000,
+    383500,
+    5467500
+   ],
+   "wgs84": [
+    7.3890668,
+    49.3444892,
+    7.3960944,
+    49.3490807
+   ],
+   "wgs84Corners": [
+    [
+     7.3892136,
+     49.3444892
+    ],
+    [
+     7.3960944,
+     49.3445849
+    ],
+    [
+     7.3959483,
+     49.3490807
+    ],
+    [
+     7.3890668,
+     49.3489849
+    ]
+   ],
+   "files": {
+    "3mf": "E383_N5467.3mf",
+    "png": "E383_N5467.png",
+    "ready3mf": "E383_N5467_P1S_ready.3mf",
+    "preview": "preview/E383_N5467.glb"
+   },
+   "datum_m": 231.0,
+   "z_mm": {
+    "min": 35.793,
+    "max": 71.938,
+    "mean": 48.498
+   },
+   "h_m": {
+    "min": 279.75,
+    "max": 334.86,
+    "mean": 299.22
+   },
+   "clampedVertices": 0,
+   "baseAboveRecess_mm": 41.548,
+   "connectorSides": {
+    "S": true,
+    "E": false,
+    "N": false,
+    "W": true
+   },
+   "recesses": 4,
+   "volume_cm3": 2290.1,
+   "surface_cm2": 1446.3,
+   "filament_g": {
+    "solid": 2908,
+    "typical": 590,
+    "recommended": 283
+   },
+   "triangles": 350622,
+   "vertices": 175313,
+   "maxError_mm": 0.03,
+   "watertight": true,
+   "parts": [
+    {
+     "name": "Gelaende",
+     "triangles": 350622,
+     "slot": 1
+    }
+   ],
+   "osm": {
+    "roadVertices": 17706,
+    "waterVertices": 0
+   },
+   "buildings": [],
+   "print": {
+    "time_h": 11.83,
+    "filament_g": 262.78,
+    "layers": 359,
+    "keys": 0
+   },
+   "keys": 0,
+   "previewTriangles": 81266,
+   "sources": {
+    "sl": [
+     "382_5466",
+     "382_5467",
+     "383_5466",
+     "383_5467"
+    ],
+    "rlp": [],
+    "rlpCells": 0,
+    "rlpBiasMeasured_m": null
+   },
+   "created": "2026-11-17T22:39:44Z",
+   "timings_s": {
+    "masks": 0.1,
+    "terrain": 15.3,
+    "buildings": 0.0,
+    "write": 5.5
+   },
+   "slice": {
+    "warning": "",
+    "perFeature_g": {
+     "Custom": 0.41,
+     "Inner wall": 58.18,
+     "Outer wall": 28.41,
+     "Gap infill": 20.34,
+     "Bottom surface": 10.04,
+     "Internal solid infill": 59.76,
+     "Sparse infill": 87.26,
+     "Bridge": 33.98,
+     "Floating vertical shell": 23.33,
+     "Overhang wall": 0.01,
+     "Top surface": 19.33
+    },
+    "slice_s": 16,
+    "ready": {
+     "file": "E383_N5467_P1S_ready.3mf",
+     "changedFromStock": [
+      "enable_prime_tower",
+      "sparse_infill_density",
+      "sparse_infill_pattern",
+      "top_shell_layers",
+      "top_shell_thickness",
+      "wall_loops"
+     ],
+     "bed": "Textured PEI Plate",
+     "printer": "Bambu Lab P1S 0.4 nozzle",
+     "process": "0.20mm Standard @BBL X1C"
+    },
+    "filament": "Bambu PETG Basic @BBL X1C",
+    "sliced": "2026-11-17T22:51:44Z"
+   }
+  },
+  {
+   "id": "E381_N5466.5",
+   "label": "A2",
+   "col": 0,
+   "row": 1,
+   "grid": {
+    "col": 762,
+    "row": 10933
+   },
+   "bboxUTM": [
+    381000,
+    5466500,
+    381500,
+    5467000
+   ],
+   "wgs84": [
+    7.3616905,
+    49.3396066,
+    7.3687199,
+    49.3441996
+   ],
+   "wgs84Corners": [
+    [
+     7.3618398,
+     49.3396066
+    ],
+    [
+     7.3687199,
+     49.3397039
+    ],
+    [
+     7.3685712,
+     49.3441996
+    ],
+    [
+     7.3616905,
+     49.3441023
+    ]
+   ],
+   "files": {
+    "3mf": "E381_N5466.5.3mf",
+    "png": "E381_N5466.5.png",
+    "ready3mf": "E381_N5466.5_P1S_ready.3mf",
+    "preview": "preview/E381_N5466.5.glb"
+   },
+   "datum_m": 231.0,
+   "z_mm": {
+    "min": 13.496,
+    "max": 31.763,
+    "mean": 21.852
+   },
+   "h_m": {
+    "min": 245.56,
+    "max": 273.57,
+    "mean": 258.36
+   },
+   "clampedVertices": 0,
+   "baseAboveRecess_mm": 13.159,
+   "connectorSides": {
+    "S": true,
+    "E": true,
+    "N": true,
+    "W": false
+   },
+   "recesses": 6,
+   "volume_cm3": 1031.1,
+   "surface_cm2": 1173.3,
+   "filament_g": {
+    "solid": 1309,
+    "typical": 316,
+    "recommended": 209
+   },
+   "triangles": 318764,
+   "vertices": 159388,
+   "maxError_mm": 0.03,
+   "watertight": true,
+   "parts": [
+    {
+     "name": "Gelaende",
+     "triangles": 310232,
+     "slot": 1
+    },
+    {
+     "name": "Gebaeude 1789",
+     "triangles": 8532,
+     "slot": 1
+    }
+   ],
+   "osm": {
+    "roadVertices": 50164,
+    "waterVertices": 0
+   },
+   "buildings": [
+    {
+     "id": "KB-B71",
+     "name_de": "Carlsdorf (Sanddorf), Haus 4",
+     "x_mm": 210.28,
+     "y_mm": 7.17,
+     "inPrint": true
+    },
+    {
+     "id": "KB-B72",
+     "name_de": "Carlsdorf (Sanddorf), Haus 5",
+     "x_mm": 208.24,
+     "y_mm": 17.39,
+     "inPrint": true
+    }
+   ],
+   "print": {
+    "time_h": 9.13,
+    "filament_g": 201.01,
+    "layers": 159,
+    "keys": 4
+   },
+   "keys": 4,
+   "previewTriangles": 102726,
+   "sources": {
+    "sl": [
+     "380_5466",
+     "380_5467",
+     "381_5466",
+     "381_5467"
+    ],
+    "rlp": [],
+    "rlpCells": 0,
+    "rlpBiasMeasured_m": null
+   },
+   "created": "2026-11-17T22:40:03Z",
+   "timings_s": {
+    "masks": 0.1,
+    "terrain": 12.6,
+    "buildings": 0.0,
+    "write": 6.4
+   },
+   "slice": {
+    "warning": "",
+    "perFeature_g": {
+     "Custom": 0.41,
+     "Inner wall": 27.52,
+     "Outer wall": 14.82,
+     "Gap infill": 17.17,
+     "Bottom surface": 9.92,
+     "Internal solid infill": 71.33,
+     "Sparse infill": 65.15,
+     "Bridge": 32.23,
+     "Floating vertical shell": 3.28,
+     "Overhang wall": 0.01,
+     "Top surface": 20.33
+    },
+    "slice_s": 12,
+    "ready": {
+     "file": "E381_N5466.5_P1S_ready.3mf",
+     "changedFromStock": [
+      "enable_prime_tower",
+      "sparse_infill_density",
+      "sparse_infill_pattern",
+      "top_shell_layers",
+      "top_shell_thickness",
+      "wall_loops"
+     ],
+     "bed": "Textured PEI Plate",
+     "printer": "Bambu Lab P1S 0.4 nozzle",
+     "process": "0.20mm Standard @BBL X1C"
+    },
+    "filament": "Bambu PETG Basic @BBL X1C",
+    "sliced": "2026-11-17T22:51:59Z"
+   }
+  },
+  {
+   "id": "E381.5_N5466.5",
+   "label": "B2",
+   "col": 1,
+   "row": 1,
+   "grid": {
+    "col": 763,
+    "row": 10933
+   },
+   "bboxUTM": [
+    381500,
+    5466500,
+    382000,
+    5467000
+   ],
+   "wgs84": [
+    7.3685712,
+    49.3397039,
+    7.3756,
+    49.3442965
+   ],
+   "wgs84Corners": [
+    [
+     7.3687199,
+     49.3397039
+    ],
+    [
+     7.3756,
+     49.3398008
+    ],
+    [
+     7.375452,
+     49.3442965
+    ],
+    [
+     7.3685712,
+     49.3441996
+    ]
+   ],
+   "files": {
+    "3mf": "E381.5_N5466.5.3mf",
+    "png": "E381.5_N5466.5.png",
+    "ready3mf": "E381.5_N5466.5_P1S_ready.3mf",
+    "preview": "preview/E381.5_N5466.5.glb"
+   },
+   "datum_m": 231.0,
+   "z_mm": {
+    "min": 24.413,
+    "max": 63.278,
+    "mean": 38.445
+   },
+   "h_m": {
+    "min": 262.3,
+    "max": 321.89,
+    "mean": 283.8
+   },
+   "clampedVertices": 0,
+   "baseAboveRecess_mm": 23.532,
+   "connectorSides": {
+    "S": true,
+    "E": true,
+    "N": true,
+    "W": true
+   },
+   "recesses": 8,
+   "volume_cm3": 1814.4,
+   "surface_cm2": 1334.6,
+   "filament_g": {
+    "solid": 2304,
+    "typical": 486,
+    "recommended": 254
+   },
+   "triangles": 350776,
+   "vertices": 175392,
+   "maxError_mm": 0.03,
+   "watertight": true,
+   "parts": [
+    {
+     "name": "Gelaende",
+     "triangles": 348340,
+     "slot": 1
+    },
+    {
+     "name": "Gebaeude 1789",
+     "triangles": 2436,
+     "slot": 1
+    }
+   ],
+   "osm": {
+    "roadVertices": 47806,
+    "waterVertices": 0
+   },
+   "buildings": [
+    {
+     "id": "KB-B70",
+     "name_de": "Carlsdorf (Sanddorf), Haus 3",
+     "x_mm": 4.13,
+     "y_mm": 1.07,
+     "inPrint": true
+    }
+   ],
+   "print": {
+    "time_h": 11.44,
+    "filament_g": 243.56,
+    "layers": 316,
+    "keys": 4
+   },
+   "keys": 4,
+   "previewTriangles": 107163,
+   "sources": {
+    "sl": [
+     "381_5466",
+     "381_5467",
+     "382_5466",
+     "382_5467"
+    ],
+    "rlp": [],
+    "rlpCells": 0,
+    "rlpBiasMeasured_m": null
+   },
+   "created": "2026-11-17T22:40:22Z",
+   "timings_s": {
+    "masks": 0.1,
+    "terrain": 12.0,
+    "buildings": 0.0,
+    "write": 7.1
+   },
+   "slice": {
+    "warning": "",
+    "perFeature_g": {
+     "Custom": 0.41,
+     "Inner wall": 46.13,
+     "Outer wall": 22.87,
+     "Gap infill": 21.75,
+     "Bottom surface": 9.83,
+     "Internal solid infill": 62.4,
+     "Sparse infill": 82.96,
+     "Bridge": 35.04,
+     "Floating vertical shell": 20.21,
+     "Overhang wall": 0.02,
+     "Top surface": 21.3
+    },
+    "slice_s": 16,
+    "ready": {
+     "file": "E381.5_N5466.5_P1S_ready.3mf",
+     "changedFromStock": [
+      "enable_prime_tower",
+      "sparse_infill_density",
+      "sparse_infill_pattern",
+      "top_shell_layers",
+      "top_shell_thickness",
+      "wall_loops"
+     ],
+     "bed": "Textured PEI Plate",
+     "printer": "Bambu Lab P1S 0.4 nozzle",
+     "process": "0.20mm Standard @BBL X1C"
+    },
+    "filament": "Bambu PETG Basic @BBL X1C",
+    "sliced": "2026-11-17T22:52:17Z"
+   }
+  },
+  {
+   "id": "E382_N5466.5",
+   "label": "C2",
+   "col": 2,
+   "row": 1,
+   "grid": {
+    "col": 764,
+    "row": 10933
+   },
+   "bboxUTM": [
+    382000,
+    5466500,
+    382500,
+    5467000
+   ],
+   "wgs84": [
+    7.375452,
+    49.3398008,
+    7.3824802,
+    49.3443931
+   ],
+   "wgs84Corners": [
+    [
+     7.3756,
+     49.3398008
+    ],
+    [
+     7.3824802,
+     49.3398973
+    ],
+    [
+     7.3823328,
+     49.3443931
+    ],
+    [
+     7.375452,
+     49.3442965
+    ]
+   ],
+   "files": {
+    "3mf": "E382_N5466.5.3mf",
+    "png": "E382_N5466.5.png",
+    "ready3mf": "E382_N5466.5_P1S_ready.3mf",
+    "preview": "preview/E382_N5466.5.glb"
+   },
+   "datum_m": 231.0,
+   "z_mm": {
+    "min": 44.601,
+    "max": 87.1,
+    "mean": 67.31
+   },
+   "h_m": {
+    "min": 293.26,
+    "max": 347.47,
+    "mean": 328.07
+   },
+   "clampedVertices": 0,
+   "baseAboveRecess_mm": 46.948,
+   "connectorSides": {
+    "S": true,
+    "E": true,
+    "N": true,
+    "W": true
+   },
+   "recesses": 8,
+   "volume_cm3": 3189.0,
+   "surface_cm2": 1529.1,
+   "filament_g": {
+    "solid": 4050,
+    "typical": 775,
+    "recommended": 319
+   },
+   "triangles": 529166,
+   "vertices": 264617,
+   "maxError_mm": 0.03,
+   "watertight": true,
+   "parts": [
+    {
+     "name": "Gelaende",
+     "triangles": 320094,
+     "slot": 1
+    },
+    {
+     "name": "Gebaeude 1789",
+     "triangles": 183628,
+     "slot": 1
+    },
+    {
+     "name": "Gebaeude 1789 (2)",
+     "triangles": 25444,
+     "slot": 1
+    }
+   ],
+   "osm": {
+    "roadVertices": 21883,
+    "waterVertices": 0
+   },
+   "buildings": [
+    {
+     "id": "KB-B21",
+     "name_de": "Marstall, Ostbau (Nordteil)",
+     "x_mm": 105.22,
+     "y_mm": 4.78,
+     "inPrint": true
+    },
+    {
+     "id": "KB-B23",
+     "name_de": "Hundezwinger",
+     "x_mm": 94.13,
+     "y_mm": 31.0,
+     "inPrint": false
+    },
+    {
+     "id": "KB-B24",
+     "name_de": "Jägerhaus, später Kaserne der Jäger und Scharfschützen",
+     "x_mm": 82.89,
+     "y_mm": 55.5,
+     "inPrint": true
+    },
+    {
+     "id": "KB-B25",
+     "name_de": "Lazarett",
+     "x_mm": 99.07,
+     "y_mm": 130.35,
+     "inPrint": true
+    },
+    {
+     "id": "KB-B26",
+     "name_de": "Brauerei und Wirtshaus",
+     "x_mm": 109.17,
+     "y_mm": 120.7,
+     "inPrint": true
+    },
+    {
+     "id": "KB-B32",
+     "name_de": "Marstall, Nordflügel",
+     "x_mm": 94.39,
+     "y_mm": 16.96,
+     "inPrint": true
+    },
+    {
+     "id": "KB-B35",
+     "name_de": "Zwingerhaus",
+     "x_mm": 94.2,
+     "y_mm": 32.7,
+     "inPrint": true
+    },
+    {
+     "id": "KB-B36",
+     "name_de": "Brauerei und Wirtshaus, Westflügel",
+     "x_mm": 104.26,
+     "y_mm": 115.59,
+     "inPrint": true
+    },
+    {
+     "id": "KB-B43",
+     "name_de": "Remisen",
+     "x_mm": 120.17,
+     "y_mm": 6.46,
+     "inPrint": true
+    },
+    {
+     "id": "KB-B44",
+     "name_de": "Torfschuppen (Süd)",
+     "x_mm": 120.07,
+     "y_mm": 40.66,
+     "inPrint": true
+    },
+    {
+     "id": "KB-B45",
+     "name_de": "Torfschuppen (Mitte)",
+     "x_mm": 120.41,
+     "y_mm": 54.84,
+     "inPrint": true
+    },
+    {
+     "id": "KB-B46",
+     "name_de": "Torfschuppen (Nord)",
+     "x_mm": 120.59,
+     "y_mm": 64.84,
+     "inPrint": true
+    },
+    {
+     "id": "KB-B47",
+     "name_de": "Jägerhof (Südflügel)",
+     "x_mm": 105.27,
+     "y_mm": 70.89,
+     "inPrint": true
+    },
+    {
+     "id": "KB-B48",
+     "name_de": "Jägerhof (Nordflügel)",
+     "x_mm": 105.56,
+     "y_mm": 79.73,
+     "inPrint": true
+    },
+    {
+     "id": "KB-B49",
+     "name_de": "Cavaliershaus",
+     "x_mm": 83.24,
+     "y_mm": 99.33,
+     "inPrint": true
+    },
+    {
+     "id": "KB-B50",
+     "name_de": "Kaserne mit Exerzierplatz (Südteil)",
+     "x_mm": 95.48,
+     "y_mm": 89.75,
+     "inPrint": true
+    },
+    {
+     "id": "KB-B51",
+     "name_de": "Kaserne mit Exerzierplatz (Nordteil)",
+     "x_mm": 97.54,
+     "y_mm": 106.29,
+     "inPrint": true
+    },
+    {
+     "id": "KB-B52",
+     "name_de": "Kaserne gegenüber dem Lazarett (West)",
+     "x_mm": 114.37,
+     "y_mm": 133.85,
+     "inPrint": true
+    },
+    {
+     "id": "KB-B53",
+     "name_de": "Kaserne gegenüber dem Lazarett (Ost)",
+     "x_mm": 126.52,
+     "y_mm": 133.63,
+     "inPrint": true
+    }
+   ],
+   "print": {
+    "time_h": 13.32,
+    "filament_g": 297.52,
+    "layers": 435,
+    "keys": 4
+   },
+   "keys": 4,
+   "previewTriangles": 94177,
+   "sources": {
+    "sl": [
+     "381_5466",
+     "381_5467",
+     "382_5466",
+     "382_5467"
+    ],
+    "rlp": [],
+    "rlpCells": 0,
+    "rlpBiasMeasured_m": null
+   },
+   "created": "2026-11-17T22:40:45Z",
+   "timings_s": {
+    "masks": 0.1,
+    "terrain": 16.0,
+    "buildings": 0.7,
+    "write": 6.6
+   },
+   "slice": {
+    "warning": "",
+    "perFeature_g": {
+     "Custom": 0.41,
+     "Inner wall": 69.98,
+     "Outer wall": 34.38,
+     "Gap infill": 22.57,
+     "Bottom surface": 9.86,
+     "Internal solid infill": 59.2,
+     "Sparse infill": 101.29,
+     "Bridge": 39.72,
+     "Floating vertical shell": 25.94,
+     "Overhang wall": 0.02,
+     "Top surface": 20.85
+    },
+    "slice_s": 17,
+    "ready": {
+     "file": "E382_N5466.5_P1S_ready.3mf",
+     "changedFromStock": [
+      "enable_prime_tower",
+      "sparse_infill_density",
+      "sparse_infill_pattern",
+      "top_shell_layers",
+      "top_shell_thickness",
+      "wall_loops"
+     ],
+     "bed": "Textured PEI Plate",
+     "printer": "Bambu Lab P1S 0.4 nozzle",
+     "process": "0.20mm Standard @BBL X1C"
+    },
+    "filament": "Bambu PETG Basic @BBL X1C",
+    "sliced": "2026-11-17T22:52:37Z"
+   }
+  },
+  {
+   "id": "E382.5_N5466.5",
+   "label": "D2",
+   "col": 3,
+   "row": 1,
+   "grid": {
+    "col": 765,
+    "row": 10933
+   },
+   "bboxUTM": [
+    382500,
+    5466500,
+    383000,
+    5467000
+   ],
+   "wgs84": [
+    7.3823328,
+    49.3398973,
+    7.3893604,
+    49.3444892
+   ],
+   "wgs84Corners": [
+    [
+     7.3824802,
+     49.3398973
+    ],
+    [
+     7.3893604,
+     49.3399934
+    ],
+    [
+     7.3892136,
+     49.3444892
+    ],
+    [
+     7.3823328,
+     49.3443931
+    ]
+   ],
+   "files": {
+    "3mf": "E382.5_N5466.5.3mf",
+    "png": "E382.5_N5466.5.png",
+    "ready3mf": "E382.5_N5466.5_P1S_ready.3mf",
+    "preview": "preview/E382.5_N5466.5.glb"
+   },
+   "datum_m": 231.0,
+   "z_mm": {
+    "min": 46.665,
+    "max": 89.798,
+    "mean": 67.694
+   },
+   "h_m": {
+    "min": 296.42,
+    "max": 362.55,
+    "mean": 328.66
+   },
+   "clampedVertices": 0,
+   "baseAboveRecess_mm": 44.665,
+   "connectorSides": {
+    "S": true,
+    "E": true,
+    "N": true,
+    "W": true
+   },
+   "recesses": 8,
+   "volume_cm3": 3198.4,
+   "surface_cm2": 1589.8,
+   "filament_g": {
+    "solid": 4062,
+    "typical": 783,
+    "recommended": 329
+   },
+   "triangles": 379848,
+   "vertices": 189932,
+   "maxError_mm": 0.03,
+   "watertight": true,
+   "parts": [
+    {
+     "name": "Gelaende",
+     "triangles": 338420,
+     "slot": 1
+    },
+    {
+     "name": "Gebaeude 1789",
+     "triangles": 41428,
+     "slot": 1
+    }
+   ],
+   "osm": {
+    "roadVertices": 4707,
+    "waterVertices": 0
+   },
+   "buildings": [
+    {
+     "id": "KB-B57a",
+     "name_de": "Schäferei (LP06 25, Bau 1)",
+     "x_mm": 13.18,
+     "y_mm": 180.78,
+     "inPrint": true
+    },
+    {
+     "id": "KB-B57b",
+     "name_de": "Schäferei (LP06 25, Bau 2)",
+     "x_mm": 11.78,
+     "y_mm": 172.48,
+     "inPrint": true
+    },
+    {
+     "id": "KB-B57c",
+     "name_de": "Schäferei (LP06 25, Bau 3)",
+     "x_mm": 10.52,
+     "y_mm": 164.8,
+     "inPrint": true
+    }
+   ],
+   "print": {
+    "time_h": 12.64,
+    "filament_g": 295.3,
+    "layers": 449,
+    "keys": 4
+   },
+   "keys": 4,
+   "previewTriangles": 70526,
+   "sources": {
+    "sl": [
+     "382_5466",
+     "382_5467",
+     "383_5466",
+     "383_5467"
+    ],
+    "rlp": [],
+    "rlpCells": 0,
+    "rlpBiasMeasured_m": null
+   },
+   "created": "2026-11-17T22:41:02Z",
+   "timings_s": {
+    "masks": 0.1,
+    "terrain": 12.2,
+    "buildings": 0.1,
+    "write": 4.8
+   },
+   "slice": {
+    "warning": "",
+    "perFeature_g": {
+     "Custom": 0.41,
+     "Inner wall": 72.69,
+     "Outer wall": 35.28,
+     "Gap infill": 21.39,
+     "Bottom surface": 9.84,
+     "Internal solid infill": 52.53,
+     "Sparse infill": 101.0,
+     "Bridge": 36.0,
+     "Floating vertical shell": 33.6,
+     "Overhang wall": 0.02,
+     "Top surface": 18.74
+    },
+    "slice_s": 16,
+    "ready": {
+     "file": "E382.5_N5466.5_P1S_ready.3mf",
+     "changedFromStock": [
+      "enable_prime_tower",
+      "sparse_infill_density",
+      "sparse_infill_pattern",
+      "top_shell_layers",
+      "top_shell_thickness",
+      "wall_loops"
+     ],
+     "bed": "Textured PEI Plate",
+     "printer": "Bambu Lab P1S 0.4 nozzle",
+     "process": "0.20mm Standard @BBL X1C"
+    },
+    "filament": "Bambu PETG Basic @BBL X1C",
+    "sliced": "2026-11-17T22:52:56Z"
+   }
+  },
+  {
+   "id": "E383_N5466.5",
+   "label": "E2",
+   "col": 4,
+   "row": 1,
+   "grid": {
+    "col": 766,
+    "row": 10933
+   },
+   "bboxUTM": [
+    383000,
+    5466500,
+    383500,
+    5467000
+   ],
+   "wgs84": [
+    7.3892136,
+    49.3399934,
+    7.3962406,
+    49.3445849
+   ],
+   "wgs84Corners": [
+    [
+     7.3893604,
+     49.3399934
+    ],
+    [
+     7.3962406,
+     49.3400891
+    ],
+    [
+     7.3960944,
+     49.3445849
+    ],
+    [
+     7.3892136,
+     49.3444892
+    ]
+   ],
+   "files": {
+    "3mf": "E383_N5466.5.3mf",
+    "png": "E383_N5466.5.png",
+    "ready3mf": "E383_N5466.5_P1S_ready.3mf",
+    "preview": "preview/E383_N5466.5.glb"
+   },
+   "datum_m": 231.0,
+   "z_mm": {
+    "min": 37.704,
+    "max": 88.887,
+    "mean": 63.557
+   },
+   "h_m": {
+    "min": 282.68,
+    "max": 361.16,
+    "mean": 322.32
+   },
+   "clampedVertices": 0,
+   "baseAboveRecess_mm": 46.292,
+   "connectorSides": {
+    "S": true,
+    "E": false,
+    "N": true,
+    "W": true
+   },
+   "recesses": 6,
+   "volume_cm3": 3001.5,
+   "surface_cm2": 1574.4,
+   "filament_g": {
+    "solid": 3812,
+    "typical": 743,
+    "recommended": 321
+   },
+   "triangles": 344096,
+   "vertices": 172050,
+   "maxError_mm": 0.03,
+   "watertight": true,
+   "parts": [
+    {
+     "name": "Gelaende",
+     "triangles": 344096,
+     "slot": 1
+    }
+   ],
+   "osm": {
+    "roadVertices": 5893,
+    "waterVertices": 0
+   },
+   "buildings": [],
+   "print": {
+    "time_h": 12.53,
+    "filament_g": 282.89,
+    "layers": 444,
+    "keys": 2
+   },
+   "keys": 2,
+   "previewTriangles": 75286,
+   "sources": {
+    "sl": [
+     "382_5466",
+     "382_5467",
+     "383_5466",
+     "383_5467"
+    ],
+    "rlp": [],
+    "rlpCells": 0,
+    "rlpBiasMeasured_m": null
+   },
+   "created": "2026-11-17T22:41:21Z",
+   "timings_s": {
+    "masks": 0.1,
+    "terrain": 13.1,
+    "buildings": 0.0,
+    "write": 4.9
+   },
+   "slice": {
+    "warning": "",
+    "perFeature_g": {
+     "Custom": 0.41,
+     "Inner wall": 73.66,
+     "Outer wall": 35.08,
+     "Gap infill": 16.72,
+     "Bottom surface": 9.92,
+     "Internal solid infill": 43.8,
+     "Sparse infill": 90.97,
+     "Bridge": 31.87,
+     "Floating vertical shell": 49.05,
+     "Overhang wall": 0.01,
+     "Top surface": 14.53
+    },
+    "slice_s": 17,
+    "ready": {
+     "file": "E383_N5466.5_P1S_ready.3mf",
+     "changedFromStock": [
+      "enable_prime_tower",
+      "sparse_infill_density",
+      "sparse_infill_pattern",
+      "top_shell_layers",
+      "top_shell_thickness",
+      "wall_loops"
+     ],
+     "bed": "Textured PEI Plate",
+     "printer": "Bambu Lab P1S 0.4 nozzle",
+     "process": "0.20mm Standard @BBL X1C"
+    },
+    "filament": "Bambu PETG Basic @BBL X1C",
+    "sliced": "2026-11-17T22:53:15Z"
+   }
+  },
+  {
+   "id": "E381_N5466",
+   "label": "A3",
+   "col": 0,
+   "row": 2,
+   "grid": {
+    "col": 762,
+    "row": 10932
+   },
+   "bboxUTM": [
+    381000,
+    5466000,
+    381500,
+    5466500
+   ],
+   "wgs84": [
+    7.3618398,
+    49.3351108,
+    7.3688685,
+    49.3397039
+   ],
+   "wgs84Corners": [
+    [
+     7.361989,
+     49.3351108
+    ],
+    [
+     7.3688685,
+     49.3352082
+    ],
+    [
+     7.3687199,
+     49.3397039
+    ],
+    [
+     7.3618398,
+     49.3396066
+    ]
+   ],
+   "files": {
+    "3mf": "E381_N5466.3mf",
+    "png": "E381_N5466.png",
+    "ready3mf": "E381_N5466_P1S_ready.3mf",
+    "preview": "preview/E381_N5466.glb"
+   },
+   "datum_m": 231.0,
+   "z_mm": {
+    "min": 7.848,
+    "max": 32.996,
+    "mean": 16.37
+   },
+   "h_m": {
+    "min": 236.9,
+    "max": 275.46,
+    "mean": 249.96
+   },
+   "clampedVertices": 0,
+   "baseAboveRecess_mm": 6.983,
+   "connectorSides": {
+    "S": true,
+    "E": true,
+    "N": true,
+    "W": false
+   },
+   "recesses": 6,
+   "volume_cm3": 772.7,
+   "surface_cm2": 1118.4,
+   "filament_g": {
+    "solid": 981,
+    "typical": 260,
+    "recommended": 194
+   },
+   "triangles": 298700,
+   "vertices": 149362,
+   "maxError_mm": 0.03,
+   "watertight": true,
+   "parts": [
+    {
+     "name": "Gelaende",
+     "triangles": 274132,
+     "slot": 1
+    },
+    {
+     "name": "Gebaeude 1789",
+     "triangles": 24568,
+     "slot": 1
+    }
+   ],
+   "osm": {
+    "roadVertices": 33619,
+    "waterVertices": 0
+   },
+   "buildings": [
+    {
+     "id": "KB-B73",
+     "name_de": "Neue Schäferei, Bau 1",
+     "x_mm": 129.66,
+     "y_mm": 128.33,
+     "inPrint": true
+    },
+    {
+     "id": "KB-B74",
+     "name_de": "Neue Schäferei, Bau 2",
+     "x_mm": 122.29,
+     "y_mm": 135.55,
+     "inPrint": true
+    },
+    {
+     "id": "KB-B75",
+     "name_de": "Neue Schäferei, Bau 3",
+     "x_mm": 114.72,
+     "y_mm": 143.8,
+     "inPrint": true
+    }
+   ],
+   "print": {
+    "time_h": 8.26,
+    "filament_g": 184.3,
+    "layers": 165,
+    "keys": 4
+   },
+   "keys": 4,
+   "previewTriangles": 79164,
+   "sources": {
+    "sl": [
+     "380_5465",
+     "380_5466",
+     "381_5465",
+     "381_5466"
+    ],
+    "rlp": [],
+    "rlpCells": 0,
+    "rlpBiasMeasured_m": null
+   },
+   "created": "2026-11-17T22:41:36Z",
+   "timings_s": {
+    "masks": 0.1,
+    "terrain": 10.5,
+    "buildings": 0.1,
+    "write": 4.9
+   },
+   "slice": {
+    "warning": "",
+    "perFeature_g": {
+     "Custom": 0.41,
+     "Inner wall": 21.61,
+     "Outer wall": 12.12,
+     "Gap infill": 14.28,
+     "Bottom surface": 9.95,
+     "Internal solid infill": 69.88,
+     "Sparse infill": 56.73,
+     "Bridge": 30.88,
+     "Floating vertical shell": 3.51,
+     "Overhang wall": 0.01,
+     "Top surface": 19.04
+    },
+    "slice_s": 9,
+    "ready": {
+     "file": "E381_N5466_P1S_ready.3mf",
+     "changedFromStock": [
+      "enable_prime_tower",
+      "sparse_infill_density",
+      "sparse_infill_pattern",
+      "top_shell_layers",
+      "top_shell_thickness",
+      "wall_loops"
+     ],
+     "bed": "Textured PEI Plate",
+     "printer": "Bambu Lab P1S 0.4 nozzle",
+     "process": "0.20mm Standard @BBL X1C"
+    },
+    "filament": "Bambu PETG Basic @BBL X1C",
+    "sliced": "2026-11-17T22:53:27Z"
+   }
+  },
+  {
+   "id": "E381.5_N5466",
+   "label": "B3",
+   "col": 1,
+   "row": 2,
+   "grid": {
+    "col": 763,
+    "row": 10932
+   },
+   "bboxUTM": [
+    381500,
+    5466000,
+    382000,
+    5466500
+   ],
+   "wgs84": [
+    7.3687199,
+    49.3352082,
+    7.375748,
+    49.3398008
+   ],
+   "wgs84Corners": [
+    [
+     7.3688685,
+     49.3352082
+    ],
+    [
+     7.375748,
+     49.3353051
+    ],
+    [
+     7.3756,
+     49.3398008
+    ],
+    [
+     7.3687199,
+     49.3397039
+    ]
+   ],
+   "files": {
+    "3mf": "E381.5_N5466.3mf",
+    "png": "E381.5_N5466.png",
+    "ready3mf": "E381.5_N5466_P1S_ready.3mf",
+    "preview": "preview/E381.5_N5466.glb"
+   },
+   "datum_m": 231.0,
+   "z_mm": {
+    "min": 19.385,
+    "max": 63.485,
+    "mean": 36.843
+   },
+   "h_m": {
+    "min": 254.59,
+    "max": 322.21,
+    "mean": 281.35
+   },
+   "clampedVertices": 0,
+   "baseAboveRecess_mm": 17.483,
+   "connectorSides": {
+    "S": true,
+    "E": true,
+    "N": true,
+    "W": true
+   },
+   "recesses": 8,
+   "volume_cm3": 1741.7,
+   "surface_cm2": 1325.7,
+   "filament_g": {
+    "solid": 2212,
+    "typical": 471,
+    "recommended": 250
+   },
+   "triangles": 433144,
+   "vertices": 216594,
+   "maxError_mm": 0.03,
+   "watertight": true,
+   "parts": [
+    {
+     "name": "Gelaende",
+     "triangles": 364540,
+     "slot": 1
+    },
+    {
+     "name": "Gebaeude 1789",
+     "triangles": 42960,
+     "slot": 1
+    },
+    {
+     "name": "Gebaeude 1789 (2)",
+     "triangles": 25644,
+     "slot": 1
+    }
+   ],
+   "osm": {
+    "roadVertices": 27224,
+    "waterVertices": 0
+   },
+   "buildings": [
+    {
+     "id": "KB-B30c",
+     "name_de": "Carlsberger Hof (Meierei), Wirtschaftsflügel 2",
+     "x_mm": 1.72,
+     "y_mm": 8.17,
+     "inPrint": true
+    },
+    {
+     "id": "KB-B30d",
+     "name_de": "Carlsberger Hof (Meierei), Wirtschaftsflügel 3",
+     "x_mm": 15.04,
+     "y_mm": 9.08,
+     "inPrint": true
+    },
+    {
+     "id": "KB-B65",
+     "name_de": "Scheune",
+     "x_mm": 2.96,
+     "y_mm": 30.67,
+     "inPrint": true
+    },
+    {
+     "id": "KB-B66",
+     "name_de": "Kelterei",
+     "x_mm": 5.87,
+     "y_mm": 44.35,
+     "inPrint": true
+    },
+    {
+     "id": "KB-B67",
+     "name_de": "Pastorshäuschen",
+     "x_mm": 40.89,
+     "y_mm": 49.09,
+     "inPrint": true
+    },
+    {
+     "id": "KB-B68",
+     "name_de": "Carlsdorf (Sanddorf), Haus 1",
+     "x_mm": 10.52,
+     "y_mm": 183.26,
+     "inPrint": true
+    },
+    {
+     "id": "KB-B69",
+     "name_de": "Carlsdorf (Sanddorf), Haus 2",
+     "x_mm": 5.83,
+     "y_mm": 209.43,
+     "inPrint": true
+    },
+    {
+     "id": "KB-B79",
+     "name_de": "Brunnenhaus (LP06 33)",
+     "x_mm": 140.87,
+     "y_mm": 42.44,
+     "inPrint": true
+    }
+   ],
+   "print": {
+    "time_h": 12.44,
+    "filament_g": 253.24,
+    "layers": 317,
+    "keys": 4
+   },
+   "keys": 4,
+   "previewTriangles": 102285,
+   "sources": {
+    "sl": [
+     "381_5465",
+     "381_5466",
+     "382_5465",
+     "382_5466"
+    ],
+    "rlp": [],
+    "rlpCells": 0,
+    "rlpBiasMeasured_m": null
+   },
+   "created": "2026-11-17T22:41:59Z",
+   "timings_s": {
+    "masks": 0.1,
+    "terrain": 16.2,
+    "buildings": 0.2,
+    "write": 6.7
+   },
+   "slice": {
+    "warning": "",
+    "perFeature_g": {
+     "Custom": 0.41,
+     "Inner wall": 47.62,
+     "Outer wall": 23.67,
+     "Bottom surface": 9.85,
+     "Gap infill": 25.1,
+     "Internal solid infill": 59.33,
+     "Sparse infill": 87.11,
+     "Bridge": 38.98,
+     "Floating vertical shell": 24.91,
+     "Overhang wall": 0.02,
+     "Top surface": 22.53
+    },
+    "slice_s": 16,
+    "ready": {
+     "file": "E381.5_N5466_P1S_ready.3mf",
+     "changedFromStock": [
+      "enable_prime_tower",
+      "sparse_infill_density",
+      "sparse_infill_pattern",
+      "top_shell_layers",
+      "top_shell_thickness",
+      "wall_loops"
+     ],
+     "bed": "Textured PEI Plate",
+     "printer": "Bambu Lab P1S 0.4 nozzle",
+     "process": "0.20mm Standard @BBL X1C"
+    },
+    "filament": "Bambu PETG Basic @BBL X1C",
+    "sliced": "2026-11-17T22:53:46Z"
+   }
+  },
+  {
+   "id": "E382_N5466",
+   "label": "C3",
+   "col": 2,
+   "row": 2,
+   "grid": {
+    "col": 764,
+    "row": 10932
+   },
+   "bboxUTM": [
+    382000,
+    5466000,
+    382500,
+    5466500
+   ],
+   "wgs84": [
+    7.3756,
+    49.3353051,
+    7.3826275,
+    49.3398973
+   ],
+   "wgs84Corners": [
+    [
+     7.375748,
+     49.3353051
+    ],
+    [
+     7.3826275,
+     49.3354016
+    ],
+    [
+     7.3824802,
+     49.3398973
+    ],
+    [
+     7.3756,
+     49.3398008
+    ]
+   ],
+   "files": {
+    "3mf": "E382_N5466.3mf",
+    "png": "E382_N5466.png",
+    "ready3mf": "E382_N5466_P1S_ready.3mf",
+    "preview": "preview/E382_N5466.glb"
+   },
+   "datum_m": 231.0,
+   "z_mm": {
+    "min": 52.854,
+    "max": 94.867,
+    "mean": 76.871
+   },
+   "h_m": {
+    "min": 305.91,
+    "max": 356.92,
+    "mean": 342.73
+   },
+   "clampedVertices": 0,
+   "baseAboveRecess_mm": 50.854,
+   "connectorSides": {
+    "S": true,
+    "E": true,
+    "N": true,
+    "W": true
+   },
+   "recesses": 8,
+   "volume_cm3": 3651.8,
+   "surface_cm2": 1608.5,
+   "filament_g": {
+    "solid": 4638,
+    "typical": 874,
+    "recommended": 343
+   },
+   "triangles": 654392,
+   "vertices": 327230,
+   "maxError_mm": 0.03,
+   "watertight": true,
+   "parts": [
+    {
+     "name": "Gelaende",
+     "triangles": 314888,
+     "slot": 1
+    },
+    {
+     "name": "Gebaeude 1789",
+     "triangles": 176676,
+     "slot": 1
+    },
+    {
+     "name": "Gebaeude 1789 (2)",
+     "triangles": 162828,
+     "slot": 1
+    }
+   ],
+   "osm": {
+    "roadVertices": 16554,
+    "waterVertices": 0
+   },
+   "buildings": [
+    {
+     "id": "KB-B01",
+     "name_de": "Corps de logis (Hauptpalais; Kern = Louisenhof-Herrenhaus 1760/61)",
+     "x_mm": 114.2,
+     "y_mm": 54.91,
+     "inPrint": true
+    },
+    {
+     "id": "KB-B02",
+     "name_de": "Südflügel – Flügel der Herzogin",
+     "x_mm": 100.97,
+     "y_mm": 39.93,
+     "inPrint": true
+    },
+    {
+     "id": "KB-B02a",
+     "name_de": "Altan am Südflügel (Gartenseite, Hypothese)",
+     "x_mm": 102.41,
+     "y_mm": 35.49,
+     "inPrint": true
+    },
+    {
+     "id": "KB-B03",
+     "name_de": "Nordflügel – Flügel des Herzogs",
+     "x_mm": 97.16,
+     "y_mm": 65.48,
+     "inPrint": true
+    },
+    {
+     "id": "KB-B04",
+     "name_de": "Westflügel / Sammlungsflügel (Bibliothek, Naturalienkabinett, Waffensammlung)",
+     "x_mm": 81.54,
+     "y_mm": 79.92,
+     "inPrint": true
+    },
+    {
+     "id": "KB-B05",
+     "name_de": "Ostflügel / Küchenbau (Küchenflügel)",
+     "x_mm": 105.43,
+     "y_mm": 81.39,
+     "inPrint": true
+    },
+    {
+     "id": "KB-B06",
+     "name_de": "Galerieflügel (Bildergalerie)",
+     "x_mm": 100.04,
+     "y_mm": 95.67,
+     "inPrint": true
+    },
+    {
+     "id": "KB-B06a",
+     "name_de": "Bibliothekspavillon an der Galerie (Kunstbibliothek)",
+     "x_mm": 92.87,
+     "y_mm": 97.45,
+     "inPrint": true
+    },
+    {
+     "id": "KB-B07",
+     "name_de": "Tempelzimmer / Rotunde am Gartenende der Galerie (Granitsaal)",
+     "x_mm": 121.57,
+     "y_mm": 99.27,
+     "inPrint": true
+    },
+    {
+     "id": "KB-B11",
+     "name_de": "Orangerie, Nordflügel",
+     "x_mm": 112.24,
+     "y_mm": 3.3,
+     "inPrint": true
+    },
+    {
+     "id": "KB-B20",
+     "name_de": "Marstall, Westbau",
+     "x_mm": 82.61,
+     "y_mm": 201.09,
+     "inPrint": true
+    },
+    {
+     "id": "KB-B22",
+     "name_de": "Reithalle (Reithaus)",
+     "x_mm": 106.52,
+     "y_mm": 195.22,
+     "inPrint": true
+    },
+    {
+     "id": "KB-B27",
+     "name_de": "Holländische Gärtnerei (Hofgärtnerei): ummauerter Garten mit Treibhäusern",
+     "x_mm": 96.26,
+     "y_mm": 129.08,
+     "inPrint": false
+    },
+    {
+     "id": "KB-B31",
+     "name_de": "Marstall, Ostbau (Südteil)",
+     "x_mm": 104.57,
+     "y_mm": 172.83,
+     "inPrint": true
+    },
+    {
+     "id": "KB-B33",
+     "name_de": "Marstall, Querbau (Mitte)",
+     "x_mm": 93.98,
+     "y_mm": 214.78,
+     "inPrint": true
+    },
+    {
+     "id": "KB-B34",
+     "name_de": "Marstall, Querbau (Süd)",
+     "x_mm": 93.35,
+     "y_mm": 176.09,
+     "inPrint": true
+    },
+    {
+     "id": "KB-B37",
+     "name_de": "Wachhaus Süd (an der Ehrenhofmündung)",
+     "x_mm": 76.43,
+     "y_mm": 43.93,
+     "inPrint": true
+    },
+    {
+     "id": "KB-B38",
+     "name_de": "Wachhaus Nord (an der Ehrenhofmündung)",
+     "x_mm": 74.46,
+     "y_mm": 53.35,
+     "inPrint": true
+    },
+    {
+     "id": "KB-B39",
+     "name_de": "Ehrenhofgitter mit Tor",
+     "x_mm": 83.67,
+     "y_mm": 49.8,
+     "inPrint": false
+    },
+    {
+     "id": "KB-B40",
+     "name_de": "Waffenschmiede",
+     "x_mm": 82.27,
+     "y_mm": 98.58,
+     "inPrint": true
+    },
+    {
+     "id": "KB-B54",
+     "name_de": "Treibhaus in der Holländischen Gärtnerei (Ost; Ananas, Kaffee, Papaya)",
+     "x_mm": 103.15,
+     "y_mm": 143.93,
+     "inPrint": true
+    },
+    {
+     "id": "KB-B55",
+     "name_de": "Gärtnerwohnung mit Durchgang zwischen den Treibhäusern (Logement?)",
+     "x_mm": 90.51,
+     "y_mm": 141.35,
+     "inPrint": true
+    },
+    {
+     "id": "KB-B56",
+     "name_de": "Treibhaus in der Holländischen Gärtnerei (West; Feigen, Pfirsiche, Melonen)",
+     "x_mm": 81.0,
+     "y_mm": 139.33,
+     "inPrint": true
+    },
+    {
+     "id": "KB-B77",
+     "name_de": "Gärtnerei Reichard mit Kegelbahn",
+     "x_mm": 207.85,
+     "y_mm": 22.39,
+     "inPrint": true
+    },
+    {
+     "id": "KB-B87",
+     "name_de": "Rundpavillon mit gestufter Kuppel (Herzogsgarten, später „Eremitage“)",
+     "x_mm": 132.3,
+     "y_mm": 33.18,
+     "inPrint": true
+    },
+    {
+     "id": "KB-B91",
+     "name_de": "Wassermaschine (Maschinenhaus, Hypothese)",
+     "x_mm": 40.0,
+     "y_mm": 138.26,
+     "inPrint": true
+    }
+   ],
+   "print": {
+    "time_h": 11.62,
+    "filament_g": 293.11,
+    "layers": 469,
+    "keys": 4
+   },
+   "keys": 4,
+   "previewTriangles": 103976,
+   "sources": {
+    "sl": [
+     "381_5465",
+     "381_5466",
+     "382_5465",
+     "382_5466"
+    ],
+    "rlp": [],
+    "rlpCells": 0,
+    "rlpBiasMeasured_m": null
+   },
+   "created": "2026-11-17T22:42:26Z",
+   "timings_s": {
+    "masks": 0.1,
+    "terrain": 18.4,
+    "buildings": 1.7,
+    "write": 6.4
+   },
+   "slice": {
+    "warning": "",
+    "perFeature_g": {
+     "Custom": 0.41,
+     "Inner wall": 76.59,
+     "Outer wall": 38.86,
+     "Gap infill": 16.47,
+     "Bottom surface": 9.88,
+     "Internal solid infill": 58.86,
+     "Sparse infill": 93.46,
+     "Bridge": 30.48,
+     "Floating vertical shell": 22.51,
+     "Overhang wall": 0.02,
+     "Top surface": 18.18
+    },
+    "slice_s": 24,
+    "ready": {
+     "file": "E382_N5466_P1S_ready.3mf",
+     "changedFromStock": [
+      "enable_prime_tower",
+      "sparse_infill_density",
+      "sparse_infill_pattern",
+      "top_shell_layers",
+      "top_shell_thickness",
+      "wall_loops"
+     ],
+     "bed": "Textured PEI Plate",
+     "printer": "Bambu Lab P1S 0.4 nozzle",
+     "process": "0.20mm Standard @BBL X1C"
+    },
+    "filament": "Bambu PETG Basic @BBL X1C",
+    "sliced": "2026-11-17T22:54:19Z"
+   }
+  },
+  {
+   "id": "E382.5_N5466",
+   "label": "D3",
+   "col": 3,
+   "row": 2,
+   "grid": {
+    "col": 765,
+    "row": 10932
+   },
+   "bboxUTM": [
+    382500,
+    5466000,
+    383000,
+    5466500
+   ],
+   "wgs84": [
+    7.3824802,
+    49.3354016,
+    7.3895071,
+    49.3399934
+   ],
+   "wgs84Corners": [
+    [
+     7.3826275,
+     49.3354016
+    ],
+    [
+     7.3895071,
+     49.3354976
+    ],
+    [
+     7.3893604,
+     49.3399934
+    ],
+    [
+     7.3824802,
+     49.3398973
+    ]
+   ],
+   "files": {
+    "3mf": "E382.5_N5466.3mf",
+    "png": "E382.5_N5466.png",
+    "ready3mf": "E382.5_N5466_P1S_ready.3mf",
+    "preview": "preview/E382.5_N5466.glb"
+   },
+   "datum_m": 231.0,
+   "z_mm": {
+    "min": 42.08,
+    "max": 92.737,
+    "mean": 77.032
+   },
+   "h_m": {
+    "min": 289.39,
+    "max": 361.17,
+    "mean": 342.98
+   },
+   "clampedVertices": 0,
+   "baseAboveRecess_mm": 40.08,
+   "connectorSides": {
+    "S": true,
+    "E": true,
+    "N": true,
+    "W": true
+   },
+   "recesses": 8,
+   "volume_cm3": 3638.5,
+   "surface_cm2": 1658.9,
+   "filament_g": {
+    "solid": 4621,
+    "typical": 876,
+    "recommended": 351
+   },
+   "triangles": 339050,
+   "vertices": 169535,
+   "maxError_mm": 0.03,
+   "watertight": true,
+   "parts": [
+    {
+     "name": "Gelaende",
+     "triangles": 328178,
+     "slot": 1
+    },
+    {
+     "name": "Gebaeude 1789",
+     "triangles": 10084,
+     "slot": 1
+    },
+    {
+     "name": "Gebaeude 1789 (2)",
+     "triangles": 788,
+     "slot": 1
+    }
+   ],
+   "osm": {
+    "roadVertices": 24512,
+    "waterVertices": 1618
+   },
+   "buildings": [
+    {
+     "id": "KB-B28",
+     "name_de": "Pavillon zu Carlsberg (Hypothese nach Schneider; alias: Eiskeller)",
+     "x_mm": 3.48,
+     "y_mm": 128.7,
+     "inPrint": true
+    },
+    {
+     "id": "KB-B28a",
+     "name_de": "Apsis des Pavillons zu Carlsberg (Hypothese)",
+     "x_mm": 5.65,
+     "y_mm": 128.7,
+     "inPrint": true
+    },
+    {
+     "id": "KB-B80",
+     "name_de": "Hirschwürzloch (Brunnenhaus / Hirschbrunnen)",
+     "x_mm": 94.72,
+     "y_mm": 13.44,
+     "inPrint": true
+    },
+    {
+     "id": "KB-B88",
+     "name_de": "Runder Pavillon über dem Hirschwürzloch (Prinzenlusthaus?)",
+     "x_mm": 84.01,
+     "y_mm": 57.95,
+     "inPrint": true
+    }
+   ],
+   "print": {
+    "time_h": 11.66,
+    "filament_g": 288.48,
+    "layers": 464,
+    "keys": 4
+   },
+   "keys": 4,
+   "previewTriangles": 84837,
+   "sources": {
+    "sl": [
+     "382_5465",
+     "382_5466",
+     "383_5465",
+     "383_5466"
+    ],
+    "rlp": [],
+    "rlpCells": 0,
+    "rlpBiasMeasured_m": null
+   },
+   "created": "2026-11-17T22:42:51Z",
+   "timings_s": {
+    "masks": 0.1,
+    "terrain": 15.3,
+    "buildings": 0.0,
+    "write": 9.0
+   },
+   "slice": {
+    "warning": "",
+    "perFeature_g": {
+     "Custom": 0.41,
+     "Inner wall": 76.91,
+     "Outer wall": 37.77,
+     "Gap infill": 16.44,
+     "Bottom surface": 9.86,
+     "Internal solid infill": 54.46,
+     "Sparse infill": 92.35,
+     "Bridge": 28.93,
+     "Floating vertical shell": 29.11,
+     "Overhang wall": 0.02,
+     "Top surface": 17.2
+    },
+    "slice_s": 23,
+    "ready": {
+     "file": "E382.5_N5466_P1S_ready.3mf",
+     "changedFromStock": [
+      "enable_prime_tower",
+      "sparse_infill_density",
+      "sparse_infill_pattern",
+      "top_shell_layers",
+      "top_shell_thickness",
+      "wall_loops"
+     ],
+     "bed": "Textured PEI Plate",
+     "printer": "Bambu Lab P1S 0.4 nozzle",
+     "process": "0.20mm Standard @BBL X1C"
+    },
+    "filament": "Bambu PETG Basic @BBL X1C",
+    "sliced": "2026-11-17T22:54:46Z"
+   }
+  },
+  {
+   "id": "E383_N5466",
+   "label": "E3",
+   "col": 4,
+   "row": 2,
+   "grid": {
+    "col": 766,
+    "row": 10932
+   },
+   "bboxUTM": [
+    383000,
+    5466000,
+    383500,
+    5466500
+   ],
+   "wgs84": [
+    7.3893604,
+    49.3354976,
+    7.3963867,
+    49.3400891
+   ],
+   "wgs84Corners": [
+    [
+     7.3895071,
+     49.3354976
+    ],
+    [
+     7.3963867,
+     49.3355933
+    ],
+    [
+     7.3962406,
+     49.3400891
+    ],
+    [
+     7.3893604,
+     49.3399934
+    ]
+   ],
+   "files": {
+    "3mf": "E383_N5466.3mf",
+    "png": "E383_N5466.png",
+    "ready3mf": "E383_N5466_P1S_ready.3mf",
+    "preview": "preview/E383_N5466.glb"
+   },
+   "datum_m": 231.0,
+   "z_mm": {
+    "min": 49.864,
+    "max": 89.35,
+    "mean": 81.388
+   },
+   "h_m": {
+    "min": 301.32,
+    "max": 361.87,
+    "mean": 349.66
+   },
+   "clampedVertices": 0,
+   "baseAboveRecess_mm": 69.986,
+   "connectorSides": {
+    "S": true,
+    "E": false,
+    "N": true,
+    "W": true
+   },
+   "recesses": 6,
+   "volume_cm3": 3845.2,
+   "surface_cm2": 1622.2,
+   "filament_g": {
+    "solid": 4883,
+    "typical": 914,
+    "recommended": 350
+   },
+   "triangles": 333888,
+   "vertices": 166946,
+   "maxError_mm": 0.03,
+   "watertight": true,
+   "parts": [
+    {
+     "name": "Gelaende",
+     "triangles": 333888,
+     "slot": 1
+    }
+   ],
+   "osm": {
+    "roadVertices": 14148,
+    "waterVertices": 0
+   },
+   "buildings": [],
+   "print": {
+    "time_h": 12.19,
+    "filament_g": 304.38,
+    "layers": 447,
+    "keys": 2
+   },
+   "keys": 2,
+   "previewTriangles": 76876,
+   "sources": {
+    "sl": [
+     "382_5465",
+     "382_5466",
+     "383_5465",
+     "383_5466"
+    ],
+    "rlp": [],
+    "rlpCells": 0,
+    "rlpBiasMeasured_m": null
+   },
+   "created": "2026-11-17T22:43:18Z",
+   "timings_s": {
+    "masks": 0.2,
+    "terrain": 18.5,
+    "buildings": 0.0,
+    "write": 8.9
+   },
+   "slice": {
+    "warning": "",
+    "perFeature_g": {
+     "Custom": 0.41,
+     "Inner wall": 72.98,
+     "Outer wall": 35.72,
+     "Gap infill": 16.32,
+     "Bottom surface": 9.94,
+     "Internal solid infill": 60.35,
+     "Sparse infill": 95.09,
+     "Bridge": 47.59,
+     "Floating vertical shell": 19.53,
+     "Overhang wall": 0.01,
+     "Top surface": 18.32
+    },
+    "slice_s": 14,
+    "ready": {
+     "file": "E383_N5466_P1S_ready.3mf",
+     "changedFromStock": [
+      "enable_prime_tower",
+      "sparse_infill_density",
+      "sparse_infill_pattern",
+      "top_shell_layers",
+      "top_shell_thickness",
+      "wall_loops"
+     ],
+     "bed": "Textured PEI Plate",
+     "printer": "Bambu Lab P1S 0.4 nozzle",
+     "process": "0.20mm Standard @BBL X1C"
+    },
+    "filament": "Bambu PETG Basic @BBL X1C",
+    "sliced": "2026-11-17T22:55:04Z"
+   }
+  },
+  {
+   "id": "E381_N5465.5",
+   "label": "A4",
+   "col": 0,
+   "row": 3,
+   "grid": {
+    "col": 762,
+    "row": 10931
+   },
+   "bboxUTM": [
+    381000,
+    5465500,
+    381500,
+    5466000
+   ],
+   "wgs84": [
+    7.361989,
+    49.3306151,
+    7.3690171,
+    49.3352082
+   ],
+   "wgs84Corners": [
+    [
+     7.3621382,
+     49.3306151
+    ],
+    [
+     7.3690171,
+     49.3307124
+    ],
+    [
+     7.3688685,
+     49.3352082
+    ],
+    [
+     7.361989,
+     49.3351108
+    ]
+   ],
+   "files": {
+    "3mf": "E381_N5465.5.3mf",
+    "png": "E381_N5465.5.png",
+    "ready3mf": "E381_N5465.5_P1S_ready.3mf",
+    "preview": "preview/E381_N5465.5.glb"
+   },
+   "datum_m": 231.0,
+   "z_mm": {
+    "min": 7.652,
+    "max": 32.391,
+    "mean": 13.963
+   },
+   "h_m": {
+    "min": 236.6,
+    "max": 262.38,
+    "mean": 246.27
+   },
+   "clampedVertices": 0,
+   "baseAboveRecess_mm": 6.872,
+   "connectorSides": {
+    "S": true,
+    "E": true,
+    "N": true,
+    "W": false
+   },
+   "recesses": 6,
+   "volume_cm3": 659.0,
+   "surface_cm2": 1093.6,
+   "filament_g": {
+    "solid": 837,
+    "typical": 235,
+    "recommended": 187
+   },
+   "triangles": 315802,
+   "vertices": 157911,
+   "maxError_mm": 0.03,
+   "watertight": true,
+   "parts": [
+    {
+     "name": "Gelaende",
+     "triangles": 294098,
+     "slot": 1
+    },
+    {
+     "name": "Gebaeude 1789",
+     "triangles": 21704,
+     "slot": 1
+    }
+   ],
+   "osm": {
+    "roadVertices": 28090,
+    "waterVertices": 5668
+   },
+   "buildings": [
+    {
+     "id": "KB-B63",
+     "name_de": "Wachhaus am Taleingang (Nord)",
+     "x_mm": 216.02,
+     "y_mm": 179.86,
+     "inPrint": true
+    },
+    {
+     "id": "KB-B64",
+     "name_de": "Wachhaus am Taleingang (Süd)",
+     "x_mm": 216.39,
+     "y_mm": 167.42,
+     "inPrint": true
+    }
+   ],
+   "print": {
+    "time_h": 7.65,
+    "filament_g": 172.99,
+    "layers": 159,
+    "keys": 4
+   },
+   "keys": 4,
+   "previewTriangles": 70761,
+   "sources": {
+    "sl": [
+     "380_5465",
+     "380_5466",
+     "381_5465",
+     "381_5466"
+    ],
+    "rlp": [],
+    "rlpCells": 0,
+    "rlpBiasMeasured_m": null
+   },
+   "created": "2026-11-17T22:43:46Z",
+   "timings_s": {
+    "masks": 0.3,
+    "terrain": 21.6,
+    "buildings": 0.1,
+    "write": 5.5
+   },
+   "slice": {
+    "warning": "",
+    "perFeature_g": {
+     "Custom": 0.41,
+     "Inner wall": 18.18,
+     "Outer wall": 10.83,
+     "Gap infill": 13.38,
+     "Bottom surface": 9.95,
+     "Internal solid infill": 70.61,
+     "Sparse infill": 50.31,
+     "Bridge": 28.34,
+     "Floating vertical shell": 1.13,
+     "Overhang wall": 0.01,
+     "Top surface": 18.83
+    },
+    "slice_s": 13,
+    "ready": {
+     "file": "E381_N5465.5_P1S_ready.3mf",
+     "changedFromStock": [
+      "enable_prime_tower",
+      "sparse_infill_density",
+      "sparse_infill_pattern",
+      "top_shell_layers",
+      "top_shell_thickness",
+      "wall_loops"
+     ],
+     "bed": "Textured PEI Plate",
+     "printer": "Bambu Lab P1S 0.4 nozzle",
+     "process": "0.20mm Standard @BBL X1C"
+    },
+    "filament": "Bambu PETG Basic @BBL X1C",
+    "sliced": "2026-11-17T22:55:21Z"
+   }
+  },
+  {
+   "id": "E381.5_N5465.5",
+   "label": "B4",
+   "col": 1,
+   "row": 3,
+   "grid": {
+    "col": 763,
+    "row": 10931
+   },
+   "bboxUTM": [
+    381500,
+    5465500,
+    382000,
+    5466000
+   ],
+   "wgs84": [
+    7.3688685,
+    49.3307124,
+    7.3758959,
+    49.3353051
+   ],
+   "wgs84Corners": [
+    [
+     7.3690171,
+     49.3307124
+    ],
+    [
+     7.3758959,
+     49.3308093
+    ],
+    [
+     7.375748,
+     49.3353051
+    ],
+    [
+     7.3688685,
+     49.3352082
+    ]
+   ],
+   "files": {
+    "3mf": "E381.5_N5465.5.3mf",
+    "png": "E381.5_N5465.5.png",
+    "ready3mf": "E381.5_N5465.5_P1S_ready.3mf",
+    "preview": "preview/E381.5_N5465.5.glb"
+   },
+   "datum_m": 231.0,
+   "z_mm": {
+    "min": 18.326,
+    "max": 64.871,
+    "mean": 35.691
+   },
+   "h_m": {
+    "min": 252.99,
+    "max": 324.34,
+    "mean": 279.59
+   },
+   "clampedVertices": 0,
+   "baseAboveRecess_mm": 16.987,
+   "connectorSides": {
+    "S": true,
+    "E": true,
+    "N": true,
+    "W": true
+   },
+   "recesses": 8,
+   "volume_cm3": 1688.2,
+   "surface_cm2": 1316.2,
+   "filament_g": {
+    "solid": 2144,
+    "typical": 459,
+    "recommended": 248
+   },
+   "triangles": 420896,
+   "vertices": 210466,
+   "maxError_mm": 0.03,
+   "watertight": true,
+   "parts": [
+    {
+     "name": "Gelaende",
+     "triangles": 343896,
+     "slot": 1
+    },
+    {
+     "name": "Gebaeude 1789",
+     "triangles": 77000,
+     "slot": 1
+    }
+   ],
+   "osm": {
+    "roadVertices": 18926,
+    "waterVertices": 5368
+   },
+   "buildings": [
+    {
+     "id": "KB-B29",
+     "name_de": "Baumagazin (heute Karlsberger Hof)",
+     "x_mm": 4.95,
+     "y_mm": 142.31,
+     "inPrint": true
+    },
+    {
+     "id": "KB-B30",
+     "name_de": "Carlsberger Hof (Meierei), Hauptbau",
+     "x_mm": 0.89,
+     "y_mm": 201.23,
+     "inPrint": true
+    },
+    {
+     "id": "KB-B30b",
+     "name_de": "Carlsberger Hof (Meierei), Wirtschaftsflügel 1",
+     "x_mm": 14.57,
+     "y_mm": 206.77,
+     "inPrint": true
+    },
+    {
+     "id": "KB-B76",
+     "name_de": "Gärtnerei (LP06 34)",
+     "x_mm": 85.67,
+     "y_mm": 170.41,
+     "inPrint": true
+    },
+    {
+     "id": "KB-B82",
+     "name_de": "Pavillon (LP06 35)",
+     "x_mm": 57.52,
+     "y_mm": 174.71,
+     "inPrint": true
+    },
+    {
+     "id": "KB-B89",
+     "name_de": "Monopteros am Westende des Karlsbergweihers (Hypothese)",
+     "x_mm": 144.35,
+     "y_mm": 180.0,
+     "inPrint": true
+    }
+   ],
+   "print": {
+    "time_h": 11.87,
+    "filament_g": 244.95,
+    "layers": 323,
+    "keys": 4
+   },
+   "keys": 4,
+   "previewTriangles": 98559,
+   "sources": {
+    "sl": [
+     "381_5465",
+     "381_5466",
+     "382_5465",
+     "382_5466"
+    ],
+    "rlp": [],
+    "rlpCells": 0,
+    "rlpBiasMeasured_m": null
+   },
+   "created": "2026-11-17T22:44:07Z",
+   "timings_s": {
+    "masks": 0.1,
+    "terrain": 15.1,
+    "buildings": 0.2,
+    "write": 6.1
+   },
+   "slice": {
+    "warning": "",
+    "perFeature_g": {
+     "Custom": 0.41,
+     "Inner wall": 46.95,
+     "Outer wall": 23.46,
+     "Gap infill": 20.52,
+     "Bottom surface": 9.85,
+     "Internal solid infill": 55.83,
+     "Sparse infill": 84.15,
+     "Bridge": 36.44,
+     "Floating vertical shell": 29.96,
+     "Overhang wall": 0.02,
+     "Top surface": 19.66
+    },
+    "slice_s": 25,
+    "ready": {
+     "file": "E381.5_N5465.5_P1S_ready.3mf",
+     "changedFromStock": [
+      "enable_prime_tower",
+      "sparse_infill_density",
+      "sparse_infill_pattern",
+      "top_shell_layers",
+      "top_shell_thickness",
+      "wall_loops"
+     ],
+     "bed": "Textured PEI Plate",
+     "printer": "Bambu Lab P1S 0.4 nozzle",
+     "process": "0.20mm Standard @BBL X1C"
+    },
+    "filament": "Bambu PETG Basic @BBL X1C",
+    "sliced": "2026-11-17T22:55:49Z"
+   }
+  },
+  {
+   "id": "E382_N5465.5",
+   "label": "C4",
+   "col": 2,
+   "row": 3,
+   "grid": {
+    "col": 764,
+    "row": 10931
+   },
+   "bboxUTM": [
+    382000,
+    5465500,
+    382500,
+    5466000
+   ],
+   "wgs84": [
+    7.375748,
+    49.3308093,
+    7.3827749,
+    49.3354016
+   ],
+   "wgs84Corners": [
+    [
+     7.3758959,
+     49.3308093
+    ],
+    [
+     7.3827749,
+     49.3309058
+    ],
+    [
+     7.3826275,
+     49.3354016
+    ],
+    [
+     7.375748,
+     49.3353051
+    ]
+   ],
+   "files": {
+    "3mf": "E382_N5465.5.3mf",
+    "png": "E382_N5465.5.png",
+    "ready3mf": "E382_N5465.5_P1S_ready.3mf",
+    "preview": "preview/E382_N5465.5.glb"
+   },
+   "datum_m": 231.0,
+   "z_mm": {
+    "min": 35.018,
+    "max": 92.335,
+    "mean": 75.603
+   },
+   "h_m": {
+    "min": 279.03,
+    "max": 366.14,
+    "mean": 340.79
+   },
+   "clampedVertices": 0,
+   "baseAboveRecess_mm": 33.018,
+   "connectorSides": {
+    "S": true,
+    "E": true,
+    "N": true,
+    "W": true
+   },
+   "recesses": 8,
+   "volume_cm3": 3575.7,
+   "surface_cm2": 1643.2,
+   "filament_g": {
+    "solid": 4541,
+    "typical": 863,
+    "recommended": 346
+   },
+   "triangles": 445806,
+   "vertices": 222915,
+   "maxError_mm": 0.03,
+   "watertight": true,
+   "parts": [
+    {
+     "name": "Gelaende",
+     "triangles": 354374,
+     "slot": 1
+    },
+    {
+     "name": "Gebaeude 1789",
+     "triangles": 91432,
+     "slot": 1
+    }
+   ],
+   "osm": {
+    "roadVertices": 16098,
+    "waterVertices": 766
+   },
+   "buildings": [
+    {
+     "id": "KB-B10",
+     "name_de": "Orangerie, Hauptflügel (aus der Schweizerei 1780)",
+     "x_mm": 105.17,
+     "y_mm": 203.07,
+     "inPrint": true
+    },
+    {
+     "id": "KB-B12",
+     "name_de": "Orangerie, Südflügel mit Komödienhaus (ab 1783)",
+     "x_mm": 123.05,
+     "y_mm": 190.94,
+     "inPrint": true
+    },
+    {
+     "id": "KB-B12a",
+     "name_de": "Komödienhaus (Anbau am Südflügel der Orangerie, ab 1783)",
+     "x_mm": 120.19,
+     "y_mm": 185.19,
+     "inPrint": true
+    },
+    {
+     "id": "KB-B41",
+     "name_de": "Taubenhaus mit Wohnungen",
+     "x_mm": 113.7,
+     "y_mm": 163.0,
+     "inPrint": true
+    },
+    {
+     "id": "KB-B42",
+     "name_de": "Chevau-leger-Kaserne",
+     "x_mm": 105.78,
+     "y_mm": 109.48,
+     "inPrint": true
+    },
+    {
+     "id": "KB-B81",
+     "name_de": "Pavillon (LP06 31)",
+     "x_mm": 60.59,
+     "y_mm": 192.56,
+     "inPrint": true
+    },
+    {
+     "id": "KB-B90",
+     "name_de": "Bienenhaus (Hypothese, Zone SO der Orangerie)",
+     "x_mm": 142.61,
+     "y_mm": 200.87,
+     "inPrint": true
+    }
+   ],
+   "print": {
+    "time_h": 12.48,
+    "filament_g": 300.27,
+    "layers": 461,
+    "keys": 4
+   },
+   "keys": 4,
+   "previewTriangles": 96236,
+   "sources": {
+    "sl": [
+     "381_5465",
+     "381_5466",
+     "382_5465",
+     "382_5466"
+    ],
+    "rlp": [],
+    "rlpCells": 0,
+    "rlpBiasMeasured_m": null
+   },
+   "created": "2026-11-17T22:44:26Z",
+   "timings_s": {
+    "masks": 0.1,
+    "terrain": 12.9,
+    "buildings": 0.3,
+    "write": 6.1
+   },
+   "slice": {
+    "warning": "",
+    "perFeature_g": {
+     "Custom": 0.41,
+     "Inner wall": 78.01,
+     "Outer wall": 38.12,
+     "Gap infill": 17.87,
+     "Bottom surface": 9.88,
+     "Internal solid infill": 55.64,
+     "Sparse infill": 100.34,
+     "Bridge": 32.97,
+     "Floating vertical shell": 30.23,
+     "Overhang wall": 0.02,
+     "Top surface": 17.95
+    },
+    "slice_s": 18,
+    "ready": {
+     "file": "E382_N5465.5_P1S_ready.3mf",
+     "changedFromStock": [
+      "enable_prime_tower",
+      "sparse_infill_density",
+      "sparse_infill_pattern",
+      "top_shell_layers",
+      "top_shell_thickness",
+      "wall_loops"
+     ],
+     "bed": "Textured PEI Plate",
+     "printer": "Bambu Lab P1S 0.4 nozzle",
+     "process": "0.20mm Standard @BBL X1C"
+    },
+    "filament": "Bambu PETG Basic @BBL X1C",
+    "sliced": "2026-11-17T22:56:10Z"
+   }
+  },
+  {
+   "id": "E382.5_N5465.5",
+   "label": "D4",
+   "col": 3,
+   "row": 3,
+   "grid": {
+    "col": 765,
+    "row": 10931
+   },
+   "bboxUTM": [
+    382500,
+    5465500,
+    383000,
+    5466000
+   ],
+   "wgs84": [
+    7.3826275,
+    49.3309058,
+    7.3896538,
+    49.3354976
+   ],
+   "wgs84Corners": [
+    [
+     7.3827749,
+     49.3309058
+    ],
+    [
+     7.3896538,
+     49.3310019
+    ],
+    [
+     7.3895071,
+     49.3354976
+    ],
+    [
+     7.3826275,
+     49.3354016
+    ]
+   ],
+   "files": {
+    "3mf": "E382.5_N5465.5.3mf",
+    "png": "E382.5_N5465.5.png",
+    "ready3mf": "E382.5_N5465.5_P1S_ready.3mf",
+    "preview": "preview/E382.5_N5465.5.glb"
+   },
+   "datum_m": 231.0,
+   "z_mm": {
+    "min": 37.601,
+    "max": 91.907,
+    "mean": 76.267
+   },
+   "h_m": {
+    "min": 282.94,
+    "max": 365.79,
+    "mean": 341.8
+   },
+   "clampedVertices": 0,
+   "baseAboveRecess_mm": 35.601,
+   "connectorSides": {
+    "S": true,
+    "E": true,
+    "N": true,
+    "W": true
+   },
+   "recesses": 8,
+   "volume_cm3": 3602.8,
+   "surface_cm2": 1617.2,
+   "filament_g": {
+    "solid": 4576,
+    "typical": 865,
+    "recommended": 343
+   },
+   "triangles": 351800,
+   "vertices": 175904,
+   "maxError_mm": 0.03,
+   "watertight": true,
+   "parts": [
+    {
+     "name": "Gelaende",
+     "triangles": 340964,
+     "slot": 1
+    },
+    {
+     "name": "Gebaeude 1789",
+     "triangles": 10836,
+     "slot": 1
+    }
+   ],
+   "osm": {
+    "roadVertices": 21665,
+    "waterVertices": 1060
+   },
+   "buildings": [
+    {
+     "id": "KB-B78",
+     "name_de": "Gärtnerei (LP06 47)",
+     "x_mm": 45.74,
+     "y_mm": 189.47,
+     "inPrint": true
+    }
+   ],
+   "print": {
+    "time_h": 11.62,
+    "filament_g": 284.93,
+    "layers": 459,
+    "keys": 4
+   },
+   "keys": 4,
+   "previewTriangles": 89638,
+   "sources": {
+    "sl": [
+     "382_5465",
+     "382_5466",
+     "383_5465",
+     "383_5466"
+    ],
+    "rlp": [],
+    "rlpCells": 0,
+    "rlpBiasMeasured_m": null
+   },
+   "created": "2026-11-17T22:44:48Z",
+   "timings_s": {
+    "masks": 0.1,
+    "terrain": 14.9,
+    "buildings": 0.0,
+    "write": 6.9
+   },
+   "slice": {
+    "warning": "",
+    "perFeature_g": {
+     "Custom": 0.41,
+     "Inner wall": 74.68,
+     "Outer wall": 36.5,
+     "Gap infill": 14.2,
+     "Bottom surface": 9.86,
+     "Internal solid infill": 50.95,
+     "Sparse infill": 90.7,
+     "Bridge": 31.33,
+     "Floating vertical shell": 36.04,
+     "Overhang wall": 0.02,
+     "Top surface": 14.88
+    },
+    "slice_s": 15,
+    "ready": {
+     "file": "E382.5_N5465.5_P1S_ready.3mf",
+     "changedFromStock": [
+      "enable_prime_tower",
+      "sparse_infill_density",
+      "sparse_infill_pattern",
+      "top_shell_layers",
+      "top_shell_thickness",
+      "wall_loops"
+     ],
+     "bed": "Textured PEI Plate",
+     "printer": "Bambu Lab P1S 0.4 nozzle",
+     "process": "0.20mm Standard @BBL X1C"
+    },
+    "filament": "Bambu PETG Basic @BBL X1C",
+    "sliced": "2026-11-17T22:56:29Z"
+   }
+  },
+  {
+   "id": "E383_N5465.5",
+   "label": "E4",
+   "col": 4,
+   "row": 3,
+   "grid": {
+    "col": 766,
+    "row": 10931
+   },
+   "bboxUTM": [
+    383000,
+    5465500,
+    383500,
+    5466000
+   ],
+   "wgs84": [
+    7.3895071,
+    49.3310019,
+    7.3965328,
+    49.3355933
+   ],
+   "wgs84Corners": [
+    [
+     7.3896538,
+     49.3310019
+    ],
+    [
+     7.3965328,
+     49.3310975
+    ],
+    [
+     7.3963867,
+     49.3355933
+    ],
+    [
+     7.3895071,
+     49.3354976
+    ]
+   ],
+   "files": {
+    "3mf": "E383_N5465.5.3mf",
+    "png": "E383_N5465.5.png",
+    "ready3mf": "E383_N5465.5_P1S_ready.3mf",
+    "preview": "preview/E383_N5465.5.glb"
+   },
+   "datum_m": 231.0,
+   "z_mm": {
+    "min": 29.226,
+    "max": 78.371,
+    "mean": 55.332
+   },
+   "h_m": {
+    "min": 269.68,
+    "max": 345.04,
+    "mean": 309.71
+   },
+   "clampedVertices": 0,
+   "baseAboveRecess_mm": 32.698,
+   "connectorSides": {
+    "S": true,
+    "E": false,
+    "N": true,
+    "W": true
+   },
+   "recesses": 6,
+   "volume_cm3": 2612.6,
+   "surface_cm2": 1547.1,
+   "filament_g": {
+    "solid": 3318,
+    "typical": 664,
+    "recommended": 307
+   },
+   "triangles": 380146,
+   "vertices": 190075,
+   "maxError_mm": 0.03,
+   "watertight": true,
+   "parts": [
+    {
+     "name": "Gelaende",
+     "triangles": 380146,
+     "slot": 1
+    }
+   ],
+   "osm": {
+    "roadVertices": 13593,
+    "waterVertices": 5739
+   },
+   "buildings": [],
+   "print": {
+    "time_h": 11.9,
+    "filament_g": 267.02,
+    "layers": 391,
+    "keys": 2
+   },
+   "keys": 2,
+   "previewTriangles": 100774,
+   "sources": {
+    "sl": [
+     "382_5465",
+     "382_5466",
+     "383_5465",
+     "383_5466"
+    ],
+    "rlp": [],
+    "rlpCells": 0,
+    "rlpBiasMeasured_m": null
+   },
+   "created": "2026-11-17T22:45:09Z",
+   "timings_s": {
+    "masks": 0.1,
+    "terrain": 14.0,
+    "buildings": 0.0,
+    "write": 6.2
+   },
+   "slice": {
+    "warning": "",
+    "perFeature_g": {
+     "Custom": 0.41,
+     "Inner wall": 72.17,
+     "Outer wall": 34.9,
+     "Bottom surface": 9.94,
+     "Gap infill": 14.65,
+     "Internal solid infill": 40.1,
+     "Sparse infill": 78.81,
+     "Bridge": 25.86,
+     "Floating vertical shell": 55.76,
+     "Overhang wall": 0.01,
+     "Top surface": 12.48
+    },
+    "slice_s": 34,
+    "ready": {
+     "file": "E383_N5465.5_P1S_ready.3mf",
+     "changedFromStock": [
+      "enable_prime_tower",
+      "sparse_infill_density",
+      "sparse_infill_pattern",
+      "top_shell_layers",
+      "top_shell_thickness",
+      "wall_loops"
+     ],
+     "bed": "Textured PEI Plate",
+     "printer": "Bambu Lab P1S 0.4 nozzle",
+     "process": "0.20mm Standard @BBL X1C"
+    },
+    "filament": "Bambu PETG Basic @BBL X1C",
+    "sliced": "2026-11-17T22:57:07Z"
+   }
+  },
+  {
+   "id": "E381_N5465",
+   "label": "A5",
+   "col": 0,
+   "row": 4,
+   "grid": {
+    "col": 762,
+    "row": 10930
+   },
+   "bboxUTM": [
+    381000,
+    5465000,
+    381500,
+    5465500
+   ],
+   "wgs84": [
+    7.3621382,
+    49.3261194,
+    7.3691656,
+    49.3307124
+   ],
+   "wgs84Corners": [
+    [
+     7.3622874,
+     49.3261194
+    ],
+    [
+     7.3691656,
+     49.3262167
+    ],
+    [
+     7.3690171,
+     49.3307124
+    ],
+    [
+     7.3621382,
+     49.3306151
+    ]
+   ],
+   "files": {
+    "3mf": "E381_N5465.3mf",
+    "png": "E381_N5465.png",
+    "ready3mf": "E381_N5465_P1S_ready.3mf",
+    "preview": "preview/E381_N5465.glb"
+   },
+   "datum_m": 231.0,
+   "z_mm": {
+    "min": 9.467,
+    "max": 55.89,
+    "mean": 25.466
+   },
+   "h_m": {
+    "min": 239.38,
+    "max": 310.56,
+    "mean": 263.9
+   },
+   "clampedVertices": 0,
+   "baseAboveRecess_mm": 9.513,
+   "connectorSides": {
+    "S": true,
+    "E": true,
+    "N": true,
+    "W": false
+   },
+   "recesses": 6,
+   "volume_cm3": 1201.5,
+   "surface_cm2": 1217.1,
+   "filament_g": {
+    "solid": 1526,
+    "typical": 354,
+    "recommended": 220
+   },
+   "triangles": 338538,
+   "vertices": 169271,
+   "maxError_mm": 0.03,
+   "watertight": true,
+   "parts": [
+    {
+     "name": "Gelaende",
+     "triangles": 338538,
+     "slot": 1
+    }
+   ],
+   "osm": {
+    "roadVertices": 31955,
+    "waterVertices": 0
+   },
+   "buildings": [],
+   "print": {
+    "time_h": 10.51,
+    "filament_g": 216.1,
+    "layers": 279,
+    "keys": 4
+   },
+   "keys": 4,
+   "previewTriangles": 84612,
+   "sources": {
+    "sl": [
+     "380_5464",
+     "380_5465",
+     "381_5464",
+     "381_5465"
+    ],
+    "rlp": [],
+    "rlpCells": 0,
+    "rlpBiasMeasured_m": null
+   },
+   "created": "2026-11-17T22:45:29Z",
+   "timings_s": {
+    "masks": 0.1,
+    "terrain": 14.4,
+    "buildings": 0.0,
+    "write": 6.0
+   },
+   "slice": {
+    "warning": "",
+    "perFeature_g": {
+     "Custom": 0.41,
+     "Inner wall": 35.0,
+     "Outer wall": 17.52,
+     "Bottom surface": 9.95,
+     "Gap infill": 20.0,
+     "Internal solid infill": 62.91,
+     "Sparse infill": 71.98,
+     "Bridge": 34.08,
+     "Floating vertical shell": 19.01,
+     "Overhang wall": 0.01,
+     "Top surface": 19.92
+    },
+    "slice_s": 14,
+    "ready": {
+     "file": "E381_N5465_P1S_ready.3mf",
+     "changedFromStock": [
+      "enable_prime_tower",
+      "sparse_infill_density",
+      "sparse_infill_pattern",
+      "top_shell_layers",
+      "top_shell_thickness",
+      "wall_loops"
+     ],
+     "bed": "Textured PEI Plate",
+     "printer": "Bambu Lab P1S 0.4 nozzle",
+     "process": "0.20mm Standard @BBL X1C"
+    },
+    "filament": "Bambu PETG Basic @BBL X1C",
+    "sliced": "2026-11-17T22:57:23Z"
+   }
+  },
+  {
+   "id": "E381.5_N5465",
+   "label": "B5",
+   "col": 1,
+   "row": 4,
+   "grid": {
+    "col": 763,
+    "row": 10930
+   },
+   "bboxUTM": [
+    381500,
+    5465000,
+    382000,
+    5465500
+   ],
+   "wgs84": [
+    7.3690171,
+    49.3262167,
+    7.3760439,
+    49.3308093
+   ],
+   "wgs84Corners": [
+    [
+     7.3691656,
+     49.3262167
+    ],
+    [
+     7.3760439,
+     49.3263136
+    ],
+    [
+     7.3758959,
+     49.3308093
+    ],
+    [
+     7.3690171,
+     49.3307124
+    ]
+   ],
+   "files": {
+    "3mf": "E381.5_N5465.3mf",
+    "png": "E381.5_N5465.png",
+    "ready3mf": "E381.5_N5465_P1S_ready.3mf",
+    "preview": "preview/E381.5_N5465.glb"
+   },
+   "datum_m": 231.0,
+   "z_mm": {
+    "min": 19.682,
+    "max": 61.368,
+    "mean": 40.66
+   },
+   "h_m": {
+    "min": 255.04,
+    "max": 318.96,
+    "mean": 287.2
+   },
+   "clampedVertices": 0,
+   "baseAboveRecess_mm": 19.726,
+   "connectorSides": {
+    "S": true,
+    "E": true,
+    "N": true,
+    "W": true
+   },
+   "recesses": 8,
+   "volume_cm3": 1918.9,
+   "surface_cm2": 1379.1,
+   "filament_g": {
+    "solid": 2437,
+    "typical": 511,
+    "recommended": 263
+   },
+   "triangles": 356332,
+   "vertices": 178168,
+   "maxError_mm": 0.03,
+   "watertight": true,
+   "parts": [
+    {
+     "name": "Gelaende",
+     "triangles": 356332,
+     "slot": 1
+    }
+   ],
+   "osm": {
+    "roadVertices": 27589,
+    "waterVertices": 0
+   },
+   "buildings": [],
+   "print": {
+    "time_h": 11.82,
+    "filament_g": 251.89,
+    "layers": 306,
+    "keys": 4
+   },
+   "keys": 4,
+   "previewTriangles": 93014,
+   "sources": {
+    "sl": [
+     "381_5464",
+     "381_5465",
+     "382_5464",
+     "382_5465"
+    ],
+    "rlp": [],
+    "rlpCells": 0,
+    "rlpBiasMeasured_m": null
+   },
+   "created": "2026-11-17T22:45:53Z",
+   "timings_s": {
+    "masks": 0.1,
+    "terrain": 17.3,
+    "buildings": 0.0,
+    "write": 6.2
+   },
+   "slice": {
+    "warning": "",
+    "perFeature_g": {
+     "Custom": 0.41,
+     "Inner wall": 50.91,
+     "Outer wall": 24.94,
+     "Gap infill": 20.31,
+     "Bottom surface": 9.85,
+     "Internal solid infill": 60.67,
+     "Sparse infill": 88.13,
+     "Bridge": 34.96,
+     "Floating vertical shell": 22.63,
+     "Overhang wall": 0.02,
+     "Top surface": 19.92
+    },
+    "slice_s": 15,
+    "ready": {
+     "file": "E381.5_N5465_P1S_ready.3mf",
+     "changedFromStock": [
+      "enable_prime_tower",
+      "sparse_infill_density",
+      "sparse_infill_pattern",
+      "top_shell_layers",
+      "top_shell_thickness",
+      "wall_loops"
+     ],
+     "bed": "Textured PEI Plate",
+     "printer": "Bambu Lab P1S 0.4 nozzle",
+     "process": "0.20mm Standard @BBL X1C"
+    },
+    "filament": "Bambu PETG Basic @BBL X1C",
+    "sliced": "2026-11-17T22:57:41Z"
+   }
+  },
+  {
+   "id": "E382_N5465",
+   "label": "C5",
+   "col": 2,
+   "row": 4,
+   "grid": {
+    "col": 764,
+    "row": 10930
+   },
+   "bboxUTM": [
+    382000,
+    5465000,
+    382500,
+    5465500
+   ],
+   "wgs84": [
+    7.3758959,
+    49.3263136,
+    7.3829221,
+    49.3309058
+   ],
+   "wgs84Corners": [
+    [
+     7.3760439,
+     49.3263136
+    ],
+    [
+     7.3829221,
+     49.32641
+    ],
+    [
+     7.3827749,
+     49.3309058
+    ],
+    [
+     7.3758959,
+     49.3308093
+    ]
+   ],
+   "files": {
+    "3mf": "E382_N5465.3mf",
+    "png": "E382_N5465.png",
+    "ready3mf": "E382_N5465_P1S_ready.3mf",
+    "preview": "preview/E382_N5465.glb"
+   },
+   "datum_m": 231.0,
+   "z_mm": {
+    "min": 38.615,
+    "max": 91.196,
+    "mean": 74.996
+   },
+   "h_m": {
+    "min": 283.77,
+    "max": 364.7,
+    "mean": 339.86
+   },
+   "clampedVertices": 0,
+   "baseAboveRecess_mm": 40.139,
+   "connectorSides": {
+    "S": true,
+    "E": true,
+    "N": true,
+    "W": true
+   },
+   "recesses": 8,
+   "volume_cm3": 3542.3,
+   "surface_cm2": 1614.1,
+   "filament_g": {
+    "solid": 4499,
+    "typical": 853,
+    "recommended": 341
+   },
+   "triangles": 336374,
+   "vertices": 168189,
+   "maxError_mm": 0.03,
+   "watertight": true,
+   "parts": [
+    {
+     "name": "Gelaende",
+     "triangles": 336374,
+     "slot": 1
+    }
+   ],
+   "osm": {
+    "roadVertices": 14039,
+    "waterVertices": 0
+   },
+   "buildings": [],
+   "print": {
+    "time_h": 12.26,
+    "filament_g": 286.8,
+    "layers": 456,
+    "keys": 4
+   },
+   "keys": 4,
+   "previewTriangles": 78474,
+   "sources": {
+    "sl": [
+     "381_5464",
+     "381_5465",
+     "382_5464",
+     "382_5465"
+    ],
+    "rlp": [],
+    "rlpCells": 0,
+    "rlpBiasMeasured_m": null
+   },
+   "created": "2026-11-17T22:46:14Z",
+   "timings_s": {
+    "masks": 0.1,
+    "terrain": 14.1,
+    "buildings": 0.0,
+    "write": 6.5
+   },
+   "slice": {
+    "warning": "",
+    "perFeature_g": {
+     "Custom": 0.41,
+     "Inner wall": 75.55,
+     "Outer wall": 36.29,
+     "Bottom surface": 9.89,
+     "Gap infill": 16.75,
+     "Internal solid infill": 44.94,
+     "Bridge": 30.61,
+     "Sparse infill": 92.57,
+     "Floating vertical shell": 44.13,
+     "Overhang wall": 0.02,
+     "Top surface": 15.99
+    },
+    "slice_s": 14,
+    "ready": {
+     "file": "E382_N5465_P1S_ready.3mf",
+     "changedFromStock": [
+      "enable_prime_tower",
+      "sparse_infill_density",
+      "sparse_infill_pattern",
+      "top_shell_layers",
+      "top_shell_thickness",
+      "wall_loops"
+     ],
+     "bed": "Textured PEI Plate",
+     "printer": "Bambu Lab P1S 0.4 nozzle",
+     "process": "0.20mm Standard @BBL X1C"
+    },
+    "filament": "Bambu PETG Basic @BBL X1C",
+    "sliced": "2026-11-17T22:57:58Z"
+   }
+  },
+  {
+   "id": "E382.5_N5465",
+   "label": "D5",
+   "col": 3,
+   "row": 4,
+   "grid": {
+    "col": 765,
+    "row": 10930
+   },
+   "bboxUTM": [
+    382500,
+    5465000,
+    383000,
+    5465500
+   ],
+   "wgs84": [
+    7.3827749,
+    49.32641,
+    7.3898005,
+    49.3310019
+   ],
+   "wgs84Corners": [
+    [
+     7.3829221,
+     49.32641
+    ],
+    [
+     7.3898005,
+     49.3265061
+    ],
+    [
+     7.3896538,
+     49.3310019
+    ],
+    [
+     7.3827749,
+     49.3309058
+    ]
+   ],
+   "files": {
+    "3mf": "E382.5_N5465.3mf",
+    "png": "E382.5_N5465.png",
+    "ready3mf": "E382.5_N5465_P1S_ready.3mf",
+    "preview": "preview/E382.5_N5465.glb"
+   },
+   "datum_m": 231.0,
+   "z_mm": {
+    "min": 41.536,
+    "max": 95.528,
+    "mean": 75.23
+   },
+   "h_m": {
+    "min": 288.55,
+    "max": 361.9,
+    "mean": 340.21
+   },
+   "clampedVertices": 0,
+   "baseAboveRecess_mm": 44.284,
+   "connectorSides": {
+    "S": true,
+    "E": true,
+    "N": true,
+    "W": true
+   },
+   "recesses": 8,
+   "volume_cm3": 3557.3,
+   "surface_cm2": 1592.9,
+   "filament_g": {
+    "solid": 4518,
+    "typical": 854,
+    "recommended": 338
+   },
+   "triangles": 415202,
+   "vertices": 207613,
+   "maxError_mm": 0.03,
+   "watertight": true,
+   "parts": [
+    {
+     "name": "Gelaende",
+     "triangles": 338406,
+     "slot": 1
+    },
+    {
+     "name": "Gebaeude 1789",
+     "triangles": 76796,
+     "slot": 1
+    }
+   ],
+   "osm": {
+    "roadVertices": 14800,
+    "waterVertices": 0
+   },
+   "buildings": [
+    {
+     "id": "KB-B83",
+     "name_de": "Pavillon (LP06 52)",
+     "x_mm": 128.78,
+     "y_mm": 131.16,
+     "inPrint": true
+    },
+    {
+     "id": "KB-B84",
+     "name_de": "Carlsluster Torhaus",
+     "x_mm": 62.25,
+     "y_mm": 184.92,
+     "inPrint": true
+    },
+    {
+     "id": "KB-B85",
+     "name_de": "Fasanerie",
+     "x_mm": 101.46,
+     "y_mm": 145.63,
+     "inPrint": true
+    },
+    {
+     "id": "KB-B86",
+     "name_de": "Gebäude Nr. 67 (nicht in der Legende)",
+     "x_mm": 24.3,
+     "y_mm": 147.5,
+     "inPrint": true
+    }
+   ],
+   "print": {
+    "time_h": 12.01,
+    "filament_g": 288.08,
+    "layers": 475,
+    "keys": 4
+   },
+   "keys": 4,
+   "previewTriangles": 88135,
+   "sources": {
+    "sl": [
+     "382_5464",
+     "382_5465",
+     "383_5464",
+     "383_5465"
+    ],
+    "rlp": [],
+    "rlpCells": 0,
+    "rlpBiasMeasured_m": null
+   },
+   "created": "2026-11-17T22:46:37Z",
+   "timings_s": {
+    "masks": 0.1,
+    "terrain": 14.5,
+    "buildings": 0.3,
+    "write": 8.3
+   },
+   "slice": {
+    "warning": "",
+    "perFeature_g": {
+     "Custom": 0.41,
+     "Inner wall": 72.55,
+     "Outer wall": 35.73,
+     "Gap infill": 16.81,
+     "Bottom surface": 9.86,
+     "Internal solid infill": 51.15,
+     "Sparse infill": 92.66,
+     "Bridge": 33.37,
+     "Floating vertical shell": 34.52,
+     "Overhang wall": 0.02,
+     "Top surface": 17.17
+    },
+    "slice_s": 15,
+    "ready": {
+     "file": "E382.5_N5465_P1S_ready.3mf",
+     "changedFromStock": [
+      "enable_prime_tower",
+      "sparse_infill_density",
+      "sparse_infill_pattern",
+      "top_shell_layers",
+      "top_shell_thickness",
+      "wall_loops"
+     ],
+     "bed": "Textured PEI Plate",
+     "printer": "Bambu Lab P1S 0.4 nozzle",
+     "process": "0.20mm Standard @BBL X1C"
+    },
+    "filament": "Bambu PETG Basic @BBL X1C",
+    "sliced": "2026-11-17T22:58:16Z"
+   }
+  },
+  {
+   "id": "E383_N5465",
+   "label": "E5",
+   "col": 4,
+   "row": 4,
+   "grid": {
+    "col": 766,
+    "row": 10930
+   },
+   "bboxUTM": [
+    383000,
+    5465000,
+    383500,
+    5465500
+   ],
+   "wgs84": [
+    7.3896538,
+    49.3265061,
+    7.3966788,
+    49.3310975
+   ],
+   "wgs84Corners": [
+    [
+     7.3898005,
+     49.3265061
+    ],
+    [
+     7.3966788,
+     49.3266018
+    ],
+    [
+     7.3965328,
+     49.3310975
+    ],
+    [
+     7.3896538,
+     49.3310019
+    ]
+   ],
+   "files": {
+    "3mf": "E383_N5465.3mf",
+    "png": "E383_N5465.png",
+    "ready3mf": "E383_N5465_P1S_ready.3mf",
+    "preview": "preview/E383_N5465.glb"
+   },
+   "datum_m": 231.0,
+   "z_mm": {
+    "min": 24.567,
+    "max": 79.333,
+    "mean": 49.524
+   },
+   "h_m": {
+    "min": 263.15,
+    "max": 346.51,
+    "mean": 300.8
+   },
+   "clampedVertices": 0,
+   "baseAboveRecess_mm": 29.678,
+   "connectorSides": {
+    "S": true,
+    "E": false,
+    "N": true,
+    "W": true
+   },
+   "recesses": 6,
+   "volume_cm3": 2338.8,
+   "surface_cm2": 1414.3,
+   "filament_g": {
+    "solid": 2970,
+    "typical": 597,
+    "recommended": 279
+   },
+   "triangles": 369600,
+   "vertices": 184802,
+   "maxError_mm": 0.03,
+   "watertight": true,
+   "parts": [
+    {
+     "name": "Gelaende",
+     "triangles": 369600,
+     "slot": 1
+    }
+   ],
+   "osm": {
+    "roadVertices": 17630,
+    "waterVertices": 3023
+   },
+   "buildings": [],
+   "print": {
+    "time_h": 12.23,
+    "filament_g": 257.58,
+    "layers": 397,
+    "keys": 2
+   },
+   "keys": 2,
+   "previewTriangles": 93456,
+   "sources": {
+    "sl": [
+     "382_5464",
+     "382_5465",
+     "383_5464",
+     "383_5465"
+    ],
+    "rlp": [],
+    "rlpCells": 0,
+    "rlpBiasMeasured_m": null
+   },
+   "created": "2026-11-17T22:47:12Z",
+   "timings_s": {
+    "masks": 0.1,
+    "terrain": 28.5,
+    "buildings": 0.0,
+    "write": 6.8
+   },
+   "slice": {
+    "warning": "",
+    "perFeature_g": {
+     "Custom": 0.41,
+     "Inner wall": 57.82,
+     "Outer wall": 27.94,
+     "Gap infill": 19.97,
+     "Bottom surface": 9.94,
+     "Internal solid infill": 45.85,
+     "Sparse infill": 84.0,
+     "Bridge": 33.18,
+     "Floating vertical shell": 44.95,
+     "Overhang wall": 0.01,
+     "Top surface": 17.1
+    },
+    "slice_s": 18,
+    "ready": {
+     "file": "E383_N5465_P1S_ready.3mf",
+     "changedFromStock": [
+      "enable_prime_tower",
+      "sparse_infill_density",
+      "sparse_infill_pattern",
+      "top_shell_layers",
+      "top_shell_thickness",
+      "wall_loops"
+     ],
+     "bed": "Textured PEI Plate",
+     "printer": "Bambu Lab P1S 0.4 nozzle",
+     "process": "0.20mm Standard @BBL X1C"
+    },
+    "filament": "Bambu PETG Basic @BBL X1C",
+    "sliced": "2026-11-17T22:58:36Z"
+   }
+  },
+  {
+   "id": "E381_N5464.5",
+   "label": "A6",
+   "col": 0,
+   "row": 5,
+   "grid": {
+    "col": 762,
+    "row": 10929
+   },
+   "bboxUTM": [
+    381000,
+    5464500,
+    381500,
+    5465000
+   ],
+   "wgs84": [
+    7.3622874,
+    49.3216237,
+    7.3693141,
+    49.3262167
+   ],
+   "wgs84Corners": [
+    [
+     7.3624365,
+     49.3216237
+    ],
+    [
+     7.3693141,
+     49.321721
+    ],
+    [
+     7.3691656,
+     49.3262167
+    ],
+    [
+     7.3622874,
+     49.3261194
+    ]
+   ],
+   "files": {
+    "3mf": "E381_N5464.5.3mf",
+    "png": "E381_N5464.5.png",
+    "ready3mf": "E381_N5464.5_P1S_ready.3mf",
+    "preview": "preview/E381_N5464.5.glb"
+   },
+   "datum_m": 231.0,
+   "z_mm": {
+    "min": 20.601,
+    "max": 72.136,
+    "mean": 48.142
+   },
+   "h_m": {
+    "min": 256.46,
+    "max": 335.47,
+    "mean": 298.68
+   },
+   "clampedVertices": 0,
+   "baseAboveRecess_mm": 20.985,
+   "connectorSides": {
+    "S": false,
+    "E": true,
+    "N": true,
+    "W": false
+   },
+   "recesses": 4,
+   "volume_cm3": 2273.7,
+   "surface_cm2": 1404.3,
+   "filament_g": {
+    "solid": 2888,
+    "typical": 583,
+    "recommended": 276
+   },
+   "triangles": 365494,
+   "vertices": 182749,
+   "maxError_mm": 0.03,
+   "watertight": true,
+   "parts": [
+    {
+     "name": "Gelaende",
+     "triangles": 365494,
+     "slot": 1
+    }
+   ],
+   "osm": {
+    "roadVertices": 16674,
+    "waterVertices": 0
+   },
+   "buildings": [],
+   "print": {
+    "time_h": 11.1,
+    "filament_g": 249.46,
+    "layers": 360,
+    "keys": 4
+   },
+   "keys": 4,
+   "previewTriangles": 85224,
+   "sources": {
+    "sl": [
+     "380_5464",
+     "380_5465",
+     "381_5464",
+     "381_5465"
+    ],
+    "rlp": [],
+    "rlpCells": 0,
+    "rlpBiasMeasured_m": null
+   },
+   "created": "2026-11-17T22:47:51Z",
+   "timings_s": {
+    "masks": 0.1,
+    "terrain": 28.8,
+    "buildings": 0.0,
+    "write": 9.4
+   },
+   "slice": {
+    "warning": "",
+    "perFeature_g": {
+     "Custom": 0.41,
+     "Inner wall": 53.53,
+     "Outer wall": 26.39,
+     "Gap infill": 18.03,
+     "Bottom surface": 9.99,
+     "Internal solid infill": 60.63,
+     "Sparse infill": 83.75,
+     "Bridge": 29.57,
+     "Floating vertical shell": 22.91,
+     "Overhang wall": 0.01,
+     "Top surface": 18.35
+    },
+    "slice_s": 18,
+    "ready": {
+     "file": "E381_N5464.5_P1S_ready.3mf",
+     "changedFromStock": [
+      "enable_prime_tower",
+      "sparse_infill_density",
+      "sparse_infill_pattern",
+      "top_shell_layers",
+      "top_shell_thickness",
+      "wall_loops"
+     ],
+     "bed": "Textured PEI Plate",
+     "printer": "Bambu Lab P1S 0.4 nozzle",
+     "process": "0.20mm Standard @BBL X1C"
+    },
+    "filament": "Bambu PETG Basic @BBL X1C",
+    "sliced": "2026-11-17T22:59:00Z"
+   }
+  },
+  {
+   "id": "E381.5_N5464.5",
+   "label": "B6",
+   "col": 1,
+   "row": 5,
+   "grid": {
+    "col": 763,
+    "row": 10929
+   },
+   "bboxUTM": [
+    381500,
+    5464500,
+    382000,
+    5465000
+   ],
+   "wgs84": [
+    7.3691656,
+    49.321721,
+    7.3761917,
+    49.3263136
+   ],
+   "wgs84Corners": [
+    [
+     7.3693141,
+     49.321721
+    ],
+    [
+     7.3761917,
+     49.3218178
+    ],
+    [
+     7.3760439,
+     49.3263136
+    ],
+    [
+     7.3691656,
+     49.3262167
+    ]
+   ],
+   "files": {
+    "3mf": "E381.5_N5464.5.3mf",
+    "png": "E381.5_N5464.5.png",
+    "ready3mf": "E381.5_N5464.5_P1S_ready.3mf",
+    "preview": "preview/E381.5_N5464.5.glb"
+   },
+   "datum_m": 231.0,
+   "z_mm": {
+    "min": 26.683,
+    "max": 76.965,
+    "mean": 46.927
+   },
+   "h_m": {
+    "min": 265.78,
+    "max": 342.88,
+    "mean": 296.81
+   },
+   "clampedVertices": 0,
+   "baseAboveRecess_mm": 31.061,
+   "connectorSides": {
+    "S": false,
+    "E": true,
+    "N": true,
+    "W": true
+   },
+   "recesses": 6,
+   "volume_cm3": 2216.1,
+   "surface_cm2": 1367.4,
+   "filament_g": {
+    "solid": 2814,
+    "typical": 568,
+    "recommended": 269
+   },
+   "triangles": 373238,
+   "vertices": 186621,
+   "maxError_mm": 0.03,
+   "watertight": true,
+   "parts": [
+    {
+     "name": "Gelaende",
+     "triangles": 373238,
+     "slot": 1
+    }
+   ],
+   "osm": {
+    "roadVertices": 39640,
+    "waterVertices": 0
+   },
+   "buildings": [],
+   "print": {
+    "time_h": 12.41,
+    "filament_g": 259.32,
+    "layers": 384,
+    "keys": 4
+   },
+   "keys": 4,
+   "previewTriangles": 93622,
+   "sources": {
+    "sl": [
+     "381_5464",
+     "381_5465",
+     "382_5464",
+     "382_5465"
+    ],
+    "rlp": [],
+    "rlpCells": 0,
+    "rlpBiasMeasured_m": null
+   },
+   "created": "2026-11-17T22:48:43Z",
+   "timings_s": {
+    "masks": 0.2,
+    "terrain": 42.0,
+    "buildings": 0.0,
+    "write": 10.1
+   },
+   "slice": {
+    "warning": "",
+    "perFeature_g": {
+     "Custom": 0.41,
+     "Inner wall": 51.5,
+     "Outer wall": 24.9,
+     "Bottom surface": 9.89,
+     "Gap infill": 22.06,
+     "Internal solid infill": 57.33,
+     "Sparse infill": 89.25,
+     "Bridge": 40.45,
+     "Floating vertical shell": 27.42,
+     "Overhang wall": 0.01,
+     "Top surface": 20.07
+    },
+    "slice_s": 29,
+    "ready": {
+     "file": "E381.5_N5464.5_P1S_ready.3mf",
+     "changedFromStock": [
+      "enable_prime_tower",
+      "sparse_infill_density",
+      "sparse_infill_pattern",
+      "top_shell_layers",
+      "top_shell_thickness",
+      "wall_loops"
+     ],
+     "bed": "Textured PEI Plate",
+     "printer": "Bambu Lab P1S 0.4 nozzle",
+     "process": "0.20mm Standard @BBL X1C"
+    },
+    "filament": "Bambu PETG Basic @BBL X1C",
+    "sliced": "2026-11-17T22:59:31Z"
+   }
+  },
+  {
+   "id": "E382_N5464.5",
+   "label": "C6",
+   "col": 2,
+   "row": 5,
+   "grid": {
+    "col": 764,
+    "row": 10929
+   },
+   "bboxUTM": [
+    382000,
+    5464500,
+    382500,
+    5465000
+   ],
+   "wgs84": [
+    7.3760439,
+    49.3218178,
+    7.3830694,
+    49.32641
+   ],
+   "wgs84Corners": [
+    [
+     7.3761917,
+     49.3218178
+    ],
+    [
+     7.3830694,
+     49.3219143
+    ],
+    [
+     7.3829221,
+     49.32641
+    ],
+    [
+     7.3760439,
+     49.3263136
+    ]
+   ],
+   "files": {
+    "3mf": "E382_N5464.5.3mf",
+    "png": "E382_N5464.5.png",
+    "ready3mf": "E382_N5464.5_P1S_ready.3mf",
+    "preview": "preview/E382_N5464.5.glb"
+   },
+   "datum_m": 231.0,
+   "z_mm": {
+    "min": 22.378,
+    "max": 84.628,
+    "mean": 56.867
+   },
+   "h_m": {
+    "min": 259.18,
+    "max": 354.63,
+    "mean": 312.05
+   },
+   "clampedVertices": 0,
+   "baseAboveRecess_mm": 33.066,
+   "connectorSides": {
+    "S": false,
+    "E": true,
+    "N": true,
+    "W": true
+   },
+   "recesses": 6,
+   "volume_cm3": 2686.2,
+   "surface_cm2": 1442.4,
+   "filament_g": {
+    "solid": 3411,
+    "typical": 668,
+    "recommended": 293
+   },
+   "triangles": 332312,
+   "vertices": 166158,
+   "maxError_mm": 0.03,
+   "watertight": true,
+   "parts": [
+    {
+     "name": "Gelaende",
+     "triangles": 332312,
+     "slot": 1
+    }
+   ],
+   "osm": {
+    "roadVertices": 23986,
+    "waterVertices": 0
+   },
+   "buildings": [],
+   "print": {
+    "time_h": 11.1,
+    "filament_g": 254.12,
+    "layers": 423,
+    "keys": 4
+   },
+   "keys": 4,
+   "previewTriangles": 78668,
+   "sources": {
+    "sl": [
+     "381_5464",
+     "381_5465",
+     "382_5464",
+     "382_5465"
+    ],
+    "rlp": [],
+    "rlpCells": 0,
+    "rlpBiasMeasured_m": null
+   },
+   "created": "2026-11-17T22:49:02Z",
+   "timings_s": {
+    "masks": 0.1,
+    "terrain": 12.7,
+    "buildings": 0.0,
+    "write": 5.6
+   },
+   "slice": {
+    "warning": "",
+    "perFeature_g": {
+     "Custom": 0.41,
+     "Inner wall": 61.19,
+     "Outer wall": 29.49,
+     "Gap infill": 13.21,
+     "Bottom surface": 9.92,
+     "Internal solid infill": 40.68,
+     "Bridge": 27.4,
+     "Sparse infill": 79.26,
+     "Floating vertical shell": 50.04,
+     "Overhang wall": 0.01,
+     "Top surface": 12.46
+    },
+    "slice_s": 15,
+    "ready": {
+     "file": "E382_N5464.5_P1S_ready.3mf",
+     "changedFromStock": [
+      "enable_prime_tower",
+      "sparse_infill_density",
+      "sparse_infill_pattern",
+      "top_shell_layers",
+      "top_shell_thickness",
+      "wall_loops"
+     ],
+     "bed": "Textured PEI Plate",
+     "printer": "Bambu Lab P1S 0.4 nozzle",
+     "process": "0.20mm Standard @BBL X1C"
+    },
+    "filament": "Bambu PETG Basic @BBL X1C",
+    "sliced": "2026-11-17T22:59:49Z"
+   }
+  },
+  {
+   "id": "E382.5_N5464.5",
+   "label": "D6",
+   "col": 3,
+   "row": 5,
+   "grid": {
+    "col": 765,
+    "row": 10929
+   },
+   "bboxUTM": [
+    382500,
+    5464500,
+    383000,
+    5465000
+   ],
+   "wgs84": [
+    7.3829221,
+    49.3219143,
+    7.3899471,
+    49.3265061
+   ],
+   "wgs84Corners": [
+    [
+     7.3830694,
+     49.3219143
+    ],
+    [
+     7.3899471,
+     49.3220103
+    ],
+    [
+     7.3898005,
+     49.3265061
+    ],
+    [
+     7.3829221,
+     49.32641
+    ]
+   ],
+   "files": {
+    "3mf": "E382.5_N5464.5.3mf",
+    "png": "E382.5_N5464.5.png",
+    "ready3mf": "E382.5_N5464.5_P1S_ready.3mf",
+    "preview": "preview/E382.5_N5464.5.glb"
+   },
+   "datum_m": 231.0,
+   "z_mm": {
+    "min": 19.646,
+    "max": 79.053,
+    "mean": 44.853
+   },
+   "h_m": {
+    "min": 254.92,
+    "max": 345.93,
+    "mean": 293.64
+   },
+   "clampedVertices": 0,
+   "baseAboveRecess_mm": 20.88,
+   "connectorSides": {
+    "S": false,
+    "E": true,
+    "N": true,
+    "W": true
+   },
+   "recesses": 6,
+   "volume_cm3": 2120.0,
+   "surface_cm2": 1412.4,
+   "filament_g": {
+    "solid": 2692,
+    "typical": 554,
+    "recommended": 274
+   },
+   "triangles": 445306,
+   "vertices": 222735,
+   "maxError_mm": 0.03,
+   "watertight": true,
+   "parts": [
+    {
+     "name": "Gelaende",
+     "triangles": 374710,
+     "slot": 1
+    },
+    {
+     "name": "Gebaeude 1789",
+     "triangles": 70596,
+     "slot": 1
+    }
+   ],
+   "osm": {
+    "roadVertices": 17930,
+    "waterVertices": 559
+   },
+   "buildings": [
+    {
+     "id": "KL-B40",
+     "name_de": "Amphitheater (Menagerie-Rund mit 19 schiefergedeckten Tierhäusern und Loge, „Bärenzwinger“)",
+     "x_mm": 189.13,
+     "y_mm": 179.57,
+     "inPrint": true
+    },
+    {
+     "id": "KL-B41",
+     "name_de": "Insel im Amphitheater mit den Fundamenten des Inselpavillons und Wendeltreppe",
+     "x_mm": 189.13,
+     "y_mm": 179.57,
+     "inPrint": true
+    },
+    {
+     "id": "KL-B41a",
+     "name_de": "Inselpavillon der Menagerie – Aufbau (Hypothese)",
+     "x_mm": 189.13,
+     "y_mm": 179.57,
+     "inPrint": true
+    },
+    {
+     "id": "KL-B42",
+     "name_de": "sog. Tschifflik-Pavillon (Ruine „Tschifflik“/„Kapelle“)",
+     "x_mm": 51.3,
+     "y_mm": 117.39,
+     "inPrint": true
+    },
+    {
+     "id": "KL-B45",
+     "name_de": "Altertum (künstliche Ruine mit Muschelnische)",
+     "x_mm": 186.96,
+     "y_mm": 93.48,
+     "inPrint": false
+    },
+    {
+     "id": "KL-B46",
+     "name_de": "Tschifflik-Pavillon (auf der Terrasse gegenüber der Kaskade)",
+     "x_mm": 139.94,
+     "y_mm": 196.07,
+     "inPrint": true
+    },
+    {
+     "id": "KL-B47",
+     "name_de": "Gebäude an der Terrasse (LP06 62)",
+     "x_mm": 124.0,
+     "y_mm": 214.59,
+     "inPrint": true
+    },
+    {
+     "id": "KL-B48",
+     "name_de": "Treillagenpavillon",
+     "x_mm": 112.42,
+     "y_mm": 199.68,
+     "inPrint": true
+    },
+    {
+     "id": "KL-B50",
+     "name_de": "Chinesischer Pavillon („Chinoise“, Hypothese)",
+     "x_mm": 193.48,
+     "y_mm": 64.35,
+     "inPrint": true
+    },
+    {
+     "id": "KL-B51",
+     "name_de": "Türkisches Zelt (Hypothese)",
+     "x_mm": 172.61,
+     "y_mm": 198.7,
+     "inPrint": true
+    },
+    {
+     "id": "KL-B52",
+     "name_de": "Heuwagen (Staffage, Hypothese)",
+     "x_mm": 151.3,
+     "y_mm": 211.3,
+     "inPrint": true
+    },
+    {
+     "id": "KL-B53",
+     "name_de": "Volierenpavillon (Hypothese)",
+     "x_mm": 161.74,
+     "y_mm": 186.52,
+     "inPrint": true
+    }
+   ],
+   "print": {
+    "time_h": 12.54,
+    "filament_g": 259.67,
+    "layers": 395,
+    "keys": 4
+   },
+   "keys": 4,
+   "previewTriangles": 103904,
+   "sources": {
+    "sl": [
+     "382_5464",
+     "382_5465",
+     "383_5464",
+     "383_5465"
+    ],
+    "rlp": [],
+    "rlpCells": 0,
+    "rlpBiasMeasured_m": null
+   },
+   "created": "2026-11-17T22:49:32Z",
+   "timings_s": {
+    "masks": 0.1,
+    "terrain": 16.3,
+    "buildings": 0.2,
+    "write": 13.3
+   },
+   "slice": {
+    "warning": "",
+    "perFeature_g": {
+     "Custom": 0.41,
+     "Inner wall": 59.09,
+     "Outer wall": 29.31,
+     "Bottom surface": 9.9,
+     "Gap infill": 19.39,
+     "Internal solid infill": 40.81,
+     "Sparse infill": 82.17,
+     "Bridge": 35.9,
+     "Floating vertical shell": 54.04,
+     "Overhang wall": 0.01,
+     "Top surface": 15.61
+    },
+    "slice_s": 25,
+    "ready": {
+     "file": "E382.5_N5464.5_P1S_ready.3mf",
+     "changedFromStock": [
+      "enable_prime_tower",
+      "sparse_infill_density",
+      "sparse_infill_pattern",
+      "top_shell_layers",
+      "top_shell_thickness",
+      "wall_loops"
+     ],
+     "bed": "Textured PEI Plate",
+     "printer": "Bambu Lab P1S 0.4 nozzle",
+     "process": "0.20mm Standard @BBL X1C"
+    },
+    "filament": "Bambu PETG Basic @BBL X1C",
+    "sliced": "2026-11-17T23:00:20Z"
+   }
+  },
+  {
+   "id": "E383_N5464.5",
+   "label": "E6",
+   "col": 4,
+   "row": 5,
+   "grid": {
+    "col": 766,
+    "row": 10929
+   },
+   "bboxUTM": [
+    383000,
+    5464500,
+    383500,
+    5465000
+   ],
+   "wgs84": [
+    7.3898005,
+    49.3220103,
+    7.3968248,
+    49.3266018
+   ],
+   "wgs84Corners": [
+    [
+     7.3899471,
+     49.3220103
+    ],
+    [
+     7.3968248,
+     49.322106
+    ],
+    [
+     7.3966788,
+     49.3266018
+    ],
+    [
+     7.3898005,
+     49.3265061
+    ]
+   ],
+   "files": {
+    "3mf": "E383_N5464.5.3mf",
+    "png": "E383_N5464.5.png",
+    "ready3mf": "E383_N5464.5_P1S_ready.3mf",
+    "preview": "preview/E383_N5464.5.glb"
+   },
+   "datum_m": 231.0,
+   "z_mm": {
+    "min": 17.113,
+    "max": 57.054,
+    "mean": 32.476
+   },
+   "h_m": {
+    "min": 251.71,
+    "max": 312.35,
+    "mean": 274.66
+   },
+   "clampedVertices": 0,
+   "baseAboveRecess_mm": 21.083,
+   "connectorSides": {
+    "S": false,
+    "E": false,
+    "N": true,
+    "W": true
+   },
+   "recesses": 4,
+   "volume_cm3": 1533.6,
+   "surface_cm2": 1293.5,
+   "filament_g": {
+    "solid": 1948,
+    "typical": 427,
+    "recommended": 240
+   },
+   "triangles": 394330,
+   "vertices": 197321,
+   "maxError_mm": 0.03,
+   "watertight": true,
+   "parts": [
+    {
+     "name": "Gelaende",
+     "triangles": 360914,
+     "slot": 1
+    },
+    {
+     "name": "Gebaeude 1789",
+     "triangles": 33416,
+     "slot": 1
+    }
+   ],
+   "osm": {
+    "roadVertices": 25377,
+    "waterVertices": 4771
+   },
+   "buildings": [
+    {
+     "id": "KL-B43",
+     "name_de": "Menagerie (Herzogsterrassen mit Reihen von Tierhäusern)",
+     "x_mm": 14.67,
+     "y_mm": 141.97,
+     "inPrint": true
+    },
+    {
+     "id": "KL-B44",
+     "name_de": "Point de Vue",
+     "x_mm": 67.39,
+     "y_mm": 68.7,
+     "inPrint": true
+    }
+   ],
+   "print": {
+    "time_h": 11.04,
+    "filament_g": 231.93,
+    "layers": 285,
+    "keys": 2
+   },
+   "keys": 2,
+   "previewTriangles": 98847,
+   "sources": {
+    "sl": [
+     "382_5464",
+     "382_5465",
+     "383_5464",
+     "383_5465"
+    ],
+    "rlp": [],
+    "rlpCells": 0,
+    "rlpBiasMeasured_m": null
+   },
+   "created": "2026-11-17T22:50:06Z",
+   "timings_s": {
+    "masks": 0.3,
+    "terrain": 27.3,
+    "buildings": 0.1,
+    "write": 6.6
+   },
+   "slice": {
+    "warning": "",
+    "perFeature_g": {
+     "Custom": 0.41,
+     "Inner wall": 43.54,
+     "Outer wall": 22.87,
+     "Gap infill": 19.14,
+     "Bottom surface": 9.98,
+     "Internal solid infill": 58.71,
+     "Sparse infill": 75.39,
+     "Bridge": 34.61,
+     "Floating vertical shell": 24.4,
+     "Overhang wall": 0.01,
+     "Top surface": 18.11
+    },
+    "slice_s": 50,
+    "ready": {
+     "file": "E383_N5464.5_P1S_ready.3mf",
+     "changedFromStock": [
+      "enable_prime_tower",
+      "sparse_infill_density",
+      "sparse_infill_pattern",
+      "top_shell_layers",
+      "top_shell_thickness",
+      "wall_loops"
+     ],
+     "bed": "Textured PEI Plate",
+     "printer": "Bambu Lab P1S 0.4 nozzle",
+     "process": "0.20mm Standard @BBL X1C"
+    },
+    "filament": "Bambu PETG Basic @BBL X1C",
+    "sliced": "2026-11-17T23:01:15Z"
+   }
+  }
+ ],
+ "slicer": {
+  "base": "0.20mm Standard @BBL X1C",
+  "settings": {
+   "sparse_infill_pattern": "lightning",
+   "sparse_infill_density": "10%",
+   "wall_loops": 3,
+   "top_shell_layers": 6,
+   "top_shell_thickness": 1.2
+  },
+  "savingPct": [
+   24,
+   55
+  ],
+  "timeSavingPct": [
+   -3,
+   22
+  ],
+  "estimate": {
+   "shell_mm": 1.25,
+   "infill": 0.02
+  },
+  "inFile": false,
+  "note_de": "Filament sparen: in Bambu Studio unter Prozess → Stärke Füllmuster „Blitz“, Fülldichte 10 %, Wandlinien 3, Obere Schalenschichten 6 (Dicke der oberen Schale 1,2 mm) – spart ≈ 24–55 % Filament (dicke Kacheln am meisten), Druckzeit etwa gleich bis ≈ 22 % kürzer als mit dem Standardprozess. Das Modell bleibt gleich; die 3MF kann diese Einstellungen nicht mitbringen – einmal als eigenes Prozessprofil speichern."
+ },
+ "setDatum_m": {
+  "karlsberg": 231.0
+ },
+ "totals": {
+  "tiles": 30,
+  "sliced": 30,
+  "time_h": 343.78,
+  "filament_g": 7706.1,
+  "keys": 98,
+  "note": "sums of the real Bambu Studio CLI slices (null until every tile is sliced)"
+ },
+ "layoutUTM": {
+  "origin": [
+   381000,
+   5464500
+  ],
+  "bbox": [
+   381000,
+   5464500,
+   383500,
+   5467500
+  ],
+  "cols": 5,
+  "rows": 6,
+  "tile_m": 500,
+  "rule": "origin = south-west corner of the block; tile (col, row) lower-left = origin + (col·tile_m, (rows − 1 − row)·tile_m); col 0 = west (A), row 0 = north (1)"
+ },
+ "model_mm": [
+  1086.96,
+  1304.35
+ ],
+ "previewFrame": {
+  "units": "mm",
+  "tileFrame": "X = east, Y = north, Z = up; origin = the tile's lower-left (south-west) corner at z = 0 (the 3MF frame)",
+  "gltf": "glTF is Y-up: glTF x = X (east), glTF y = Z (up), glTF z = −Y (north is −z)",
+  "nodes": {
+   "terrain": "terrain incl. road ridges / water grooves (closed, simplified)",
+   "buildings": "1789 reconstruction, bottom faces dropped (may be absent)"
+  },
+  "normals": "none — compute them (flat shading recommended for buildings)"
+ },
+ "bambu": {
+  "printer": "Bambu Lab P1S 0.4 nozzle",
+  "process": "0.20mm Standard @BBL X1C",
+  "filament": "Bambu PETG Basic @BBL X1C",
+  "colour": "#FFFFFF",
+  "bed": "Textured PEI Plate",
+  "overrides": {
+   "sparse_infill_pattern": "lightning",
+   "sparse_infill_density": "10%",
+   "wall_loops": "3",
+   "top_shell_layers": "6",
+   "top_shell_thickness": "1.2",
+   "enable_prime_tower": "0",
+   "enable_support": "0",
+   "brim_type": "no_brim"
+  },
+  "file": "<id>_P1S_ready.3mf (Bambu Studio project, every setting inside)"
+ },
+ "recon": {
+  "source": "Rekonstruktion Schloss Karlsberg 1789 (Hypothese): Saar LiDAR Explorer, Zone schloss-karlsberg, Katalog v2",
+  "kinds": [
+   "building"
+  ],
+  "cell_m": 0.4,
+  "previewCell_m": 1.0,
+  "minFeature_mm": 0.8,
+  "nodes": 103,
+  "kept": 99,
+  "dropped": [
+   "KB-B23",
+   "KB-B27",
+   "KB-B39",
+   "KL-B45"
+  ],
+  "droppedReason": "thinner than minFeature_mm in the print (opening rule of print_showpiece.castle_cells)",
+  "withoutPrintGeometry": [],
+  "clusters": 31,
+  "turnedGrids": 54
+ }
+}

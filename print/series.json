@@ -1,0 +1,70 @@
+{
+ "format": "sle-print3d-series-v1",
+ "series": [
+  {
+   "key": "saarpfalz-9200",
+   "name_de": "Saarpfalz 1:9200",
+   "role": "main",
+   "scale": 9200,
+   "tile_m": 2000,
+   "tile_mm": 217.3913043478261,
+   "exag": 2.0,
+   "datum_m": 180.0,
+   "datumMode": "series",
+   "printer": "stock",
+   "index": "saarpfalz-9200/index.json",
+   "tiles": 13,
+   "configured": true,
+   "updated": "2026-11-02T22:38:29Z"
+  },
+  {
+   "key": "detail-2300",
+   "name_de": "Detail 1:2300",
+   "role": "detail",
+   "scale": 2300,
+   "tile_m": 500,
+   "tile_mm": 217.3913043478261,
+   "exag": 1.5,
+   "datum_m": null,
+   "datumMode": "set",
+   "printer": "stock",
+   "index": "detail-2300/index.json",
+   "tiles": 6,
+   "configured": true,
+   "updated": "2026-11-02T22:39:40Z"
+  },
+  {
+   "key": "karlsberg-2300",
+   "name_de": "Karlsberg 1789 1:2300",
+   "role": "detail",
+   "scale": 2300,
+   "tile_m": 500,
+   "tile_mm": 217.3913043478261,
+   "exag": 1.5,
+   "datum_m": null,
+   "datumMode": "set",
+   "printer": "stock",
+   "index": "karlsberg-2300/index.json",
+   "tiles": 30,
+   "configured": true,
+   "updated": "2026-11-17T22:50:06Z"
+  },
+  {
+   "key": "kirrberg-11050",
+   "name_de": "Kirrberg 1:11050",
+   "role": "single",
+   "scale": 11050,
+   "tile_m": 2400,
+   "tile_mm": 217.1945701357466,
+   "exag": 1.5,
+   "datum_m": null,
+   "datumMode": "set",
+   "printer": "stock",
+   "index": "kirrberg-11050/index.json",
+   "tiles": 1,
+   "configured": true,
+   "updated": "2026-11-02T23:09:58Z"
+  }
+ ],
+ "updated": "2026-11-17T22:50:07Z"
+}

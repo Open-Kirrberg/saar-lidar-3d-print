@@ -1,0 +1,807 @@
+{
+ "format": "sle-print3d-v1",
+ "series": {
+  "key": "detail-2300",
+  "name_de": "Detail 1:2300",
+  "scale": 2300,
+  "tile_m": 500,
+  "tile_mm": 217.3913043478261,
+  "vertices": 1001,
+  "cell_m": 0.5,
+  "cell_mm": 0.21739130434782608,
+  "exag": 1.5,
+  "datum_m": null,
+  "datumMode": "set",
+  "datumMargin_m": 5.0,
+  "base_mm": 4.0,
+  "origin": [
+   0,
+   0
+  ],
+  "rlpOffset_m": -0.07,
+  "role": "detail",
+  "printer": "stock",
+  "placement_mm": [
+   19.3043,
+   19.3043
+  ],
+  "zFormula": "z_mm = base_mm + (max(h, datum_m) − datum_m) / scale · 1000 · exag (datum_m of the tile)",
+  "sampling": "area mean of the 1 m DGM (PixelIsArea) over a cell_m square centred on each vertex; vertices on the tile edges (shared edges bit-identical)",
+  "frame": "mm, X = east, Y = north, Z up, origin = tile lower-left corner at z = 0",
+  "maxError_mm": 0.03,
+  "maxTriangles": 900000,
+  "buildings": {
+   "default": true,
+   "source": "LoD2 CityGML (LVGL-SL 1 km, GeoBasis-RLP 2 km)",
+   "minFeature_mm": 0.8,
+   "minFeature_cells": 4,
+   "sampling": "vertex inside the top view of a LoD2 building (closed triangles of its non-vertical surfaces) → highest surface there; grey-scale opened with a disk of minFeature_cells cells (parts narrower than minFeature_mm removed or cut down at every height level)",
+   "zRule": "h = max(DGM sample, LoD2 surface) at kept vertices, then zFormula (same datum, scale, exag)"
+  },
+  "text": {
+   "engraved": true,
+   "depth_mm": 0.6,
+   "mirrored": true,
+   "note_de": "Unterseite: gespiegelt graviert, lesbar nach Wenden um die Nord-Süd-Achse"
+  },
+  "connectors": {
+   "enabled": true,
+   "type": "bowtie",
+   "positions": [
+    0.25,
+    0.75
+   ],
+   "depth_mm": 2.0,
+   "length_mm": 10.0,
+   "waist_mm": 8.0,
+   "end_mm": 14.0,
+   "clearance_mm": 0.15,
+   "keyThickness_mm": 1.85,
+   "key": "keys/bowtie_key.stl"
+  }
+ },
+ "crs": "EPSG:25832",
+ "heightDatum": "DHHN2016",
+ "units": "mm",
+ "printer": "Bambu Lab P1S 0.4 (Druckfläche 256 × 256 mm, Höhe max. 250 mm) mit Standarddruckerprofil „Bambu Lab P1S 0.4 nozzle“",
+ "printerProfile": {
+  "mode": "stock",
+  "name": "Bambu Lab P1S 0.4 nozzle",
+  "inherits": null,
+  "file": null,
+  "bambuProfilesVersion": "02.08.00.05",
+  "plate_mm": [
+   256.0,
+   256.0
+  ],
+  "printableHeight_mm": 250.0,
+  "placement_mm": [
+   19.3043,
+   19.3043
+  ],
+  "bedExcludeArea": [
+   "0x0",
+   "18x0",
+   "18x28",
+   "0x28"
+  ],
+  "loadLine": "G-code X 18–240, Y 1.0–1.5 plus a stroke to Y 11 at X 240; plate Y = G-code Y + 2 (≤ 13.5 mm incl. line width)",
+  "note_de": "Standardprofil „Bambu Lab P1S 0.4 nozzle“ – kein eigenes Druckerprofil nötig. 3MF einfach öffnen: Bambu Studio setzt die Kachel in die Plattenmitte (X und Y 19.3–236.7 mm), frei vom Sperrbereich vorne links (18 × 28 mm) und von der Ladelinie. Nicht nach vorne links verschieben."
+ },
+ "filament": {
+  "material": "PLA",
+  "density_g_cm3": 1.24,
+  "shell_mm": 0.9,
+  "infill": 0.155,
+  "formula": "solid = V·ρ; typical = ρ·(S + infill·(V − S)) with S = min(V, A·shell_mm) (A = mesh surface; shell_mm / infill fitted to Bambu Studio slices with the stock process); recommended = same with slicer.estimate shell_mm / infill; ±10 %"
+ },
+ "layout": "layout.png",
+ "sets": {
+  "karlsberg": [
+   "E382_N5465.5",
+   "E382_N5466"
+  ],
+  "merburg": [
+   "E381.5_N5463",
+   "E382_N5463",
+   "E381.5_N5463.5",
+   "E382_N5463.5"
+  ]
+ },
+ "keysNeeded": 10,
+ "attribution": "© GeoBasis-DE/LVGL-SL (2026), dl-de/by-2-0, Daten bearbeitet; © GeoBasis-DE/LVGL-SL (2026), dl-de/by-2-0, Daten bearbeitet (LoD2)",
+ "disclaimer_de": "Geländemodell zum Anschauen (Hypothesen, keine Befunde). Schauen, nicht graben.",
+ "updated": "2026-11-02T22:39:40Z",
+ "tiles": [
+  {
+   "id": "E382_N5466",
+   "grid": {
+    "col": 764,
+    "row": 10932
+   },
+   "bboxUTM": [
+    382000,
+    5466000,
+    382500,
+    5466500
+   ],
+   "wgs84": [
+    7.3756,
+    49.3353051,
+    7.3826275,
+    49.3398973
+   ],
+   "wgs84Corners": [
+    [
+     7.375748,
+     49.3353051
+    ],
+    [
+     7.3826275,
+     49.3354016
+    ],
+    [
+     7.3824802,
+     49.3398973
+    ],
+    [
+     7.3756,
+     49.3398008
+    ]
+   ],
+   "files": {
+    "3mf": "E382_N5466.3mf",
+    "png": "E382_N5466.png"
+   },
+   "datum_m": 274.0,
+   "z_mm": {
+    "min": 24.811,
+    "max": 58.078,
+    "mean": 48.824
+   },
+   "h_m": {
+    "min": 305.91,
+    "max": 356.92,
+    "mean": 342.73
+   },
+   "clampedVertices": 0,
+   "buildings": {
+    "enabled": true,
+    "count": 0,
+    "kept": 0,
+    "dropped": 0,
+    "vertices": 0,
+    "raisedVertices": 0,
+    "droppedVertices": 0,
+    "loweredVertices": 0,
+    "maxAboveGround_m": 0.0,
+    "minFeature_mm": 0.8,
+    "minFeature_cells": 4,
+    "sources": {
+     "sl": [
+      "381_5465",
+      "381_5466",
+      "382_5465",
+      "382_5466"
+     ],
+     "rlp": [
+      "382_5464",
+      "382_5466"
+     ]
+    },
+    "usedSources": []
+   },
+   "baseAboveRecess_mm": 22.811,
+   "volume_cm3": 2305.5,
+   "surface_cm2": 1363.2,
+   "filament_g": {
+    "solid": 2859,
+    "typical": 572,
+    "recommended": 264
+   },
+   "triangles": 298166,
+   "vertices": 149085,
+   "maxError_mm": 0.03,
+   "watertight": true,
+   "sources": {
+    "sl": [
+     "381_5465",
+     "381_5466",
+     "382_5465",
+     "382_5466"
+    ],
+    "rlp": [],
+    "rlpCells": 0,
+    "rlpBiasMeasured_m": null
+   },
+   "created": "2026-11-02T22:38:50Z",
+   "timings_s": {
+    "sample": 0.0,
+    "buildings": 0.0,
+    "simplify": 7.5,
+    "mesh": 0.3,
+    "write": 0.6
+   }
+  },
+  {
+   "id": "E382_N5465.5",
+   "grid": {
+    "col": 764,
+    "row": 10931
+   },
+   "bboxUTM": [
+    382000,
+    5465500,
+    382500,
+    5466000
+   ],
+   "wgs84": [
+    7.375748,
+    49.3308093,
+    7.3827749,
+    49.3354016
+   ],
+   "wgs84Corners": [
+    [
+     7.3758959,
+     49.3308093
+    ],
+    [
+     7.3827749,
+     49.3309058
+    ],
+    [
+     7.3826275,
+     49.3354016
+    ],
+    [
+     7.375748,
+     49.3353051
+    ]
+   ],
+   "files": {
+    "3mf": "E382_N5465.5.3mf",
+    "png": "E382_N5465.5.png"
+   },
+   "datum_m": 274.0,
+   "z_mm": {
+    "min": 7.284,
+    "max": 64.091,
+    "mean": 47.557
+   },
+   "h_m": {
+    "min": 279.03,
+    "max": 366.14,
+    "mean": 340.79
+   },
+   "clampedVertices": 0,
+   "buildings": {
+    "enabled": true,
+    "count": 0,
+    "kept": 0,
+    "dropped": 0,
+    "vertices": 0,
+    "raisedVertices": 0,
+    "droppedVertices": 0,
+    "loweredVertices": 0,
+    "maxAboveGround_m": 0.0,
+    "minFeature_mm": 0.8,
+    "minFeature_cells": 4,
+    "sources": {
+     "sl": [
+      "381_5465",
+      "381_5466",
+      "382_5465",
+      "382_5466"
+     ],
+     "rlp": [
+      "382_5464",
+      "382_5466"
+     ]
+    },
+    "usedSources": []
+   },
+   "baseAboveRecess_mm": 5.375,
+   "volume_cm3": 2245.2,
+   "surface_cm2": 1397.9,
+   "filament_g": {
+    "solid": 2784,
+    "typical": 563,
+    "recommended": 268
+   },
+   "triangles": 337472,
+   "vertices": 168738,
+   "maxError_mm": 0.03,
+   "watertight": true,
+   "sources": {
+    "sl": [
+     "381_5465",
+     "381_5466",
+     "382_5465",
+     "382_5466"
+    ],
+    "rlp": [],
+    "rlpCells": 0,
+    "rlpBiasMeasured_m": null
+   },
+   "created": "2026-11-02T22:38:42Z",
+   "timings_s": {
+    "sample": 0.4,
+    "buildings": 0.0,
+    "simplify": 9.0,
+    "mesh": 0.4,
+    "write": 0.9
+   }
+  },
+  {
+   "id": "E381.5_N5463.5",
+   "grid": {
+    "col": 763,
+    "row": 10927
+   },
+   "bboxUTM": [
+    381500,
+    5463500,
+    382000,
+    5464000
+   ],
+   "wgs84": [
+    7.3694626,
+    49.3127295,
+    7.3764874,
+    49.3173221
+   ],
+   "wgs84Corners": [
+    [
+     7.369611,
+     49.3127295
+    ],
+    [
+     7.3764874,
+     49.3128263
+    ],
+    [
+     7.3763396,
+     49.3173221
+    ],
+    [
+     7.3694626,
+     49.3172252
+    ]
+   ],
+   "files": {
+    "3mf": "E381.5_N5463.5.3mf",
+    "png": "E381.5_N5463.5.png"
+   },
+   "datum_m": 238.0,
+   "z_mm": {
+    "min": 8.533,
+    "max": 27.909,
+    "mean": 19.703
+   },
+   "h_m": {
+    "min": 244.95,
+    "max": 274.66,
+    "mean": 262.08
+   },
+   "clampedVertices": 0,
+   "buildings": {
+    "enabled": true,
+    "count": 0,
+    "kept": 0,
+    "dropped": 0,
+    "vertices": 0,
+    "raisedVertices": 0,
+    "droppedVertices": 0,
+    "loweredVertices": 0,
+    "maxAboveGround_m": 0.0,
+    "minFeature_mm": 0.8,
+    "minFeature_cells": 4,
+    "sources": {
+     "sl": [
+      "381_5463",
+      "381_5464",
+      "382_5463",
+      "382_5464"
+     ],
+     "rlp": [
+      "382_5462",
+      "382_5464"
+     ]
+    },
+    "usedSources": []
+   },
+   "baseAboveRecess_mm": 6.826,
+   "volume_cm3": 928.9,
+   "surface_cm2": 1136.2,
+   "filament_g": {
+    "solid": 1152,
+    "typical": 286,
+    "recommended": 196
+   },
+   "triangles": 344516,
+   "vertices": 172260,
+   "maxError_mm": 0.03,
+   "watertight": true,
+   "sources": {
+    "sl": [
+     "381_5463",
+     "381_5464",
+     "382_5463",
+     "382_5464"
+    ],
+    "rlp": [],
+    "rlpCells": 0,
+    "rlpBiasMeasured_m": null
+   },
+   "created": "2026-11-02T22:39:28Z",
+   "timings_s": {
+    "sample": 0.0,
+    "buildings": 0.0,
+    "simplify": 9.3,
+    "mesh": 0.3,
+    "write": 0.7
+   }
+  },
+  {
+   "id": "E382_N5463.5",
+   "grid": {
+    "col": 764,
+    "row": 10927
+   },
+   "bboxUTM": [
+    382000,
+    5463500,
+    382500,
+    5464000
+   ],
+   "wgs84": [
+    7.3763396,
+    49.3128263,
+    7.3833638,
+    49.3174185
+   ],
+   "wgs84Corners": [
+    [
+     7.3764874,
+     49.3128263
+    ],
+    [
+     7.3833638,
+     49.3129228
+    ],
+    [
+     7.3832166,
+     49.3174185
+    ],
+    [
+     7.3763396,
+     49.3173221
+    ]
+   ],
+   "files": {
+    "3mf": "E382_N5463.5.3mf",
+    "png": "E382_N5463.5.png"
+   },
+   "datum_m": 238.0,
+   "z_mm": {
+    "min": 8.337,
+    "max": 50.557,
+    "mean": 16.074
+   },
+   "h_m": {
+    "min": 244.65,
+    "max": 309.39,
+    "mean": 256.51
+   },
+   "clampedVertices": 0,
+   "buildings": {
+    "enabled": true,
+    "count": 0,
+    "kept": 0,
+    "dropped": 0,
+    "vertices": 0,
+    "raisedVertices": 0,
+    "droppedVertices": 0,
+    "loweredVertices": 0,
+    "maxAboveGround_m": 0.0,
+    "minFeature_mm": 0.8,
+    "minFeature_cells": 4,
+    "sources": {
+     "sl": [
+      "381_5463",
+      "381_5464",
+      "382_5463",
+      "382_5464"
+     ],
+     "rlp": [
+      "382_5462",
+      "382_5464"
+     ]
+    },
+    "usedSources": []
+   },
+   "baseAboveRecess_mm": 6.78,
+   "volume_cm3": 756.9,
+   "surface_cm2": 1167.5,
+   "filament_g": {
+    "solid": 939,
+    "typical": 256,
+    "recommended": 196
+   },
+   "triangles": 383720,
+   "vertices": 191862,
+   "maxError_mm": 0.03,
+   "watertight": true,
+   "sources": {
+    "sl": [
+     "381_5463",
+     "381_5464",
+     "382_5463",
+     "382_5464"
+    ],
+    "rlp": [],
+    "rlpCells": 0,
+    "rlpBiasMeasured_m": null
+   },
+   "created": "2026-11-02T22:39:40Z",
+   "timings_s": {
+    "sample": 0.0,
+    "buildings": 0.0,
+    "simplify": 10.5,
+    "mesh": 0.4,
+    "write": 0.8
+   }
+  },
+  {
+   "id": "E381.5_N5463",
+   "grid": {
+    "col": 763,
+    "row": 10926
+   },
+   "bboxUTM": [
+    381500,
+    5463000,
+    382000,
+    5463500
+   ],
+   "wgs84": [
+    7.369611,
+    49.3082338,
+    7.3766352,
+    49.3128263
+   ],
+   "wgs84Corners": [
+    [
+     7.3697594,
+     49.3082338
+    ],
+    [
+     7.3766352,
+     49.3083306
+    ],
+    [
+     7.3764874,
+     49.3128263
+    ],
+    [
+     7.369611,
+     49.3127295
+    ]
+   ],
+   "files": {
+    "3mf": "E381.5_N5463.3mf",
+    "png": "E381.5_N5463.png"
+   },
+   "datum_m": 238.0,
+   "z_mm": {
+    "min": 7.398,
+    "max": 37.108,
+    "mean": 18.596
+   },
+   "h_m": {
+    "min": 243.21,
+    "max": 288.76,
+    "mean": 259.8
+   },
+   "clampedVertices": 0,
+   "buildings": {
+    "enabled": true,
+    "count": 324,
+    "kept": 323,
+    "dropped": 1,
+    "vertices": 100073,
+    "raisedVertices": 100069,
+    "droppedVertices": 1340,
+    "loweredVertices": 24856,
+    "maxAboveGround_m": 15.06,
+    "minFeature_mm": 0.8,
+    "minFeature_cells": 4,
+    "sources": {
+     "sl": [
+      "381_5462",
+      "381_5463",
+      "382_5462",
+      "382_5463"
+     ],
+     "rlp": [
+      "382_5462"
+     ]
+    },
+    "usedSources": [
+     "sl"
+    ]
+   },
+   "baseAboveRecess_mm": 5.398,
+   "volume_cm3": 876.7,
+   "surface_cm2": 1279.0,
+   "filament_g": {
+    "solid": 1087,
+    "typical": 289,
+    "recommended": 216
+   },
+   "triangles": 384266,
+   "vertices": 192135,
+   "maxError_mm": 0.03,
+   "watertight": true,
+   "sources": {
+    "sl": [
+     "381_5462",
+     "381_5463",
+     "382_5462",
+     "382_5463"
+    ],
+    "rlp": [],
+    "rlpCells": 0,
+    "rlpBiasMeasured_m": null
+   },
+   "created": "2026-11-02T22:39:06Z",
+   "timings_s": {
+    "sample": 0.0,
+    "buildings": 0.0,
+    "simplify": 12.0,
+    "mesh": 0.5,
+    "write": 0.8
+   }
+  },
+  {
+   "id": "E382_N5463",
+   "grid": {
+    "col": 764,
+    "row": 10926
+   },
+   "bboxUTM": [
+    382000,
+    5463000,
+    382500,
+    5463500
+   ],
+   "wgs84": [
+    7.3764874,
+    49.3083306,
+    7.3835109,
+    49.3129228
+   ],
+   "wgs84Corners": [
+    [
+     7.3766352,
+     49.3083306
+    ],
+    [
+     7.3835109,
+     49.308427
+    ],
+    [
+     7.3833638,
+     49.3129228
+    ],
+    [
+     7.3764874,
+     49.3128263
+    ]
+   ],
+   "files": {
+    "3mf": "E382_N5463.3mf",
+    "png": "E382_N5463.png"
+   },
+   "datum_m": 238.0,
+   "z_mm": {
+    "min": 8.291,
+    "max": 56.125,
+    "mean": 26.911
+   },
+   "h_m": {
+    "min": 244.58,
+    "max": 317.93,
+    "mean": 272.87
+   },
+   "clampedVertices": 0,
+   "buildings": {
+    "enabled": true,
+    "count": 134,
+    "kept": 134,
+    "dropped": 0,
+    "vertices": 42819,
+    "raisedVertices": 42819,
+    "droppedVertices": 530,
+    "loweredVertices": 9729,
+    "maxAboveGround_m": 10.76,
+    "minFeature_mm": 0.8,
+    "minFeature_cells": 4,
+    "sources": {
+     "sl": [
+      "381_5462",
+      "381_5463",
+      "382_5462",
+      "382_5463"
+     ],
+     "rlp": [
+      "382_5462"
+     ]
+    },
+    "usedSources": [
+     "sl"
+    ]
+   },
+   "baseAboveRecess_mm": 6.696,
+   "volume_cm3": 1269.5,
+   "surface_cm2": 1291.0,
+   "filament_g": {
+    "solid": 1574,
+    "typical": 366,
+    "recommended": 228
+   },
+   "triangles": 369008,
+   "vertices": 184506,
+   "maxError_mm": 0.03,
+   "watertight": true,
+   "sources": {
+    "sl": [
+     "381_5462",
+     "381_5463",
+     "382_5462",
+     "382_5463"
+    ],
+    "rlp": [],
+    "rlpCells": 0,
+    "rlpBiasMeasured_m": null
+   },
+   "created": "2026-11-02T22:39:18Z",
+   "timings_s": {
+    "sample": 0.0,
+    "buildings": 0.0,
+    "simplify": 10.6,
+    "mesh": 0.5,
+    "write": 0.8
+   }
+  }
+ ],
+ "slicer": {
+  "base": "0.20mm Standard @BBL X1C",
+  "settings": {
+   "sparse_infill_pattern": "lightning",
+   "sparse_infill_density": "10%",
+   "wall_loops": 3,
+   "top_shell_layers": 6,
+   "top_shell_thickness": 1.2
+  },
+  "savingPct": [
+   24,
+   55
+  ],
+  "timeSavingPct": [
+   -3,
+   22
+  ],
+  "estimate": {
+   "shell_mm": 1.25,
+   "infill": 0.02
+  },
+  "inFile": false,
+  "note_de": "Filament sparen: in Bambu Studio unter Prozess → Stärke Füllmuster „Blitz“, Fülldichte 10 %, Wandlinien 3, Obere Schalenschichten 6 (Dicke der oberen Schale 1,2 mm) – spart ≈ 24–55 % Filament (dicke Kacheln am meisten), Druckzeit etwa gleich bis ≈ 22 % kürzer als mit dem Standardprozess. Das Modell bleibt gleich; die 3MF kann diese Einstellungen nicht mitbringen – einmal als eigenes Prozessprofil speichern."
+ },
+ "setDatum_m": {
+  "karlsberg": 274.0,
+  "merburg": 238.0
+ }
+}

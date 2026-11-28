@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#14181c" />
+    <link rel="icon" type="image/svg+xml" href="/saar-lidar-3d-print/favicon.svg" />
+    <title>Druckvorschau</title>
+    <script type="module" crossorigin src="/saar-lidar-3d-print/assets/print-BvyL_VVa.js"></script>
+    <link rel="modulepreload" crossorigin href="/saar-lidar-3d-print/assets/printData-y2FKeENh.js">
+    <link rel="stylesheet" crossorigin href="/saar-lidar-3d-print/assets/print-BK9kHcwV.css">
+  </head>
+  <body>
+    <div id="pv-app">
+      <aside id="pv-side" aria-label="Druckvorschau">
+        <header class="pv-head">
+          <h1>Druckvorschau</h1>
+          <a href="https://open-kirrberg.github.io/saar-lidar-explorer/" class="pv-back" title="Saar LiDAR Explorer">Explorer</a>
+        </header>
+        <select id="pv-series" aria-label="Druckserie"></select>
+        <p id="pv-status" class="pv-status" role="status" hidden></p>
+        <p id="pv-warn" class="pv-warn" hidden></p>
+        <section id="pv-info" class="pv-sec pv-info"></section>
+        <section class="pv-sec">
+          <h2>Lageplan <span class="pv-dim">(Spalten A–… West→Ost, Zeilen Nord→Süd)</span></h2>
+          <div id="pv-grid" class="pv-grid"></div>
+          <p class="pv-dim pv-small">Haken = gedruckt (wird in diesem Browser gespeichert).</p>
+        </section>
+        <section class="pv-sec">
+          <h2>Auswahl</h2>
+          <div id="pv-detail" class="pv-detail"></div>
+        </section>
+        <section class="pv-sec">
+          <h2>Gebäude suchen</h2>
+          <input id="pv-search" type="search" placeholder="z. B. Orangerie" autocomplete="off" aria-label="Gebäude suchen" />
+          <ul id="pv-results" class="pv-results"></ul>
+        </section>
+        <p id="pv-attr" class="pv-dim pv-small"></p>
+      </aside>
+      <main id="pv-main">
+        <div id="pv-summary" class="pv-summary" aria-live="polite"></div>
+        <div id="pv-viewport">
+          <div id="pv-card" class="pv-card" hidden></div>
+        </div>
+        <div class="pv-toolbar">
+          <div class="pv-group">
+            <button type="button" class="pv-btn" id="pv-top" title="Draufsicht (T)">Draufsicht</button>
+            <button type="button" class="pv-btn" id="pv-oblique" title="Schrägansicht (S)">Schräg</button>
+            <button type="button" class="pv-btn" id="pv-fit" title="Modell einpassen (F)">Einpassen</button>
+          </div>
+          <label class="pv-group" title="Kacheln auseinanderziehen, um Fugen und Schlüssel zu sehen">Auseinander
+            <input id="pv-explode" type="range" min="0" max="120" step="2" value="0" />
+            <span id="pv-explode-val" class="pv-val"></span></label>
+          <label class="pv-group" title="Lichtrichtung (Azimut)">Licht
+            <input id="pv-sun" type="range" min="0" max="360" step="5" value="315" /></label>
+          <label class="pv-group"><input id="pv-labels" type="checkbox" checked /> Beschriftung (L)</label>
+          <label class="pv-group" title="Umgebungsverdeckung (Ambient Occlusion) – Relief plastischer"><input id="pv-ao" type="checkbox" checked /> AO</label>
+          <span id="pv-progress" class="pv-progress"></span>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>

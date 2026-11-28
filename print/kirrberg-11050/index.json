@@ -1,0 +1,277 @@
+{
+ "format": "sle-print3d-v1",
+ "series": {
+  "key": "kirrberg-11050",
+  "name_de": "Kirrberg 1:11050",
+  "scale": 11050,
+  "tile_m": 2400,
+  "tile_mm": 217.1945701357466,
+  "vertices": 1001,
+  "cell_m": 2.4,
+  "cell_mm": 0.2171945701357466,
+  "exag": 1.5,
+  "datum_m": null,
+  "datumMode": "set",
+  "datumMargin_m": 5.0,
+  "base_mm": 4.0,
+  "origin": [
+   380300,
+   5461250
+  ],
+  "rlpOffset_m": -0.07,
+  "role": "single",
+  "printer": "stock",
+  "placement_mm": [
+   19.4027,
+   19.4027
+  ],
+  "zFormula": "z_mm = base_mm + (max(h, datum_m) − datum_m) / scale · 1000 · exag (datum_m of the tile)",
+  "sampling": "area mean of the 1 m DGM (PixelIsArea) over a cell_m square centred on each vertex; vertices on the tile edges (shared edges bit-identical)",
+  "frame": "mm, X = east, Y = north, Z up, origin = tile lower-left corner at z = 0",
+  "maxError_mm": 0.03,
+  "maxTriangles": 900000,
+  "buildings": {
+   "default": true,
+   "source": "LoD2 CityGML (LVGL-SL 1 km, GeoBasis-RLP 2 km)",
+   "minFeature_mm": 0.8,
+   "minFeature_cells": 4,
+   "sampling": "vertex inside the top view of a LoD2 building (closed triangles of its non-vertical surfaces) → highest surface there; grey-scale opened with a disk of minFeature_cells cells (parts narrower than minFeature_mm removed or cut down at every height level)",
+   "zRule": "h = max(DGM sample, LoD2 surface) at kept vertices, then zFormula (same datum, scale, exag)"
+  },
+  "text": {
+   "engraved": true,
+   "depth_mm": 0.6,
+   "mirrored": true,
+   "title": "Kirrberg",
+   "note_de": "Unterseite: gespiegelt graviert, lesbar nach Wenden um die Nord-Süd-Achse"
+  },
+  "connectors": {
+   "enabled": false,
+   "type": "bowtie",
+   "positions": [
+    0.25,
+    0.75
+   ],
+   "depth_mm": 2.0,
+   "length_mm": 10.0,
+   "waist_mm": 8.0,
+   "end_mm": 14.0,
+   "clearance_mm": 0.15,
+   "keyThickness_mm": 1.85,
+   "key": null
+  }
+ },
+ "crs": "EPSG:25832",
+ "heightDatum": "DHHN2016",
+ "units": "mm",
+ "printer": "Bambu Lab P1S 0.4 (Druckfläche 256 × 256 mm, Höhe max. 250 mm) mit Standarddruckerprofil „Bambu Lab P1S 0.4 nozzle“",
+ "printerProfile": {
+  "mode": "stock",
+  "name": "Bambu Lab P1S 0.4 nozzle",
+  "inherits": null,
+  "file": null,
+  "bambuProfilesVersion": "02.08.00.05",
+  "plate_mm": [
+   256.0,
+   256.0
+  ],
+  "printableHeight_mm": 250.0,
+  "placement_mm": [
+   19.4027,
+   19.4027
+  ],
+  "bedExcludeArea": [
+   "0x0",
+   "18x0",
+   "18x28",
+   "0x28"
+  ],
+  "loadLine": "G-code X 18–240, Y 1.0–1.5 plus a stroke to Y 11 at X 240; plate Y = G-code Y + 2 (≤ 13.5 mm incl. line width)",
+  "note_de": "Standardprofil „Bambu Lab P1S 0.4 nozzle“ – kein eigenes Druckerprofil nötig. 3MF einfach öffnen: Bambu Studio setzt die Kachel in die Plattenmitte (X und Y 19.4–236.6 mm), frei vom Sperrbereich vorne links (18 × 28 mm) und von der Ladelinie. Nicht nach vorne links verschieben."
+ },
+ "filament": {
+  "material": "PLA",
+  "density_g_cm3": 1.24,
+  "shell_mm": 0.9,
+  "infill": 0.155,
+  "formula": "solid = V·ρ; typical = ρ·(S + infill·(V − S)) with S = min(V, A·shell_mm) (A = mesh surface; shell_mm / infill fitted to Bambu Studio slices with the stock process); recommended = same with slicer.estimate shell_mm / infill; ±10 %"
+ },
+ "layout": "layout.png",
+ "sets": {
+  "kirrberg": [
+   "E380.3_N5461.25"
+  ]
+ },
+ "keysNeeded": 0,
+ "attribution": "© GeoBasis-DE/LVGL-SL (2026), dl-de/by-2-0, Daten bearbeitet; © GeoBasis-DE/LVGL-SL (2026), dl-de/by-2-0, Daten bearbeitet (LoD2); © GeoBasis-DE/LVermGeoRP (2026), dl-de/by-2-0, www.lvermgeo.rlp.de, Daten bearbeitet (LoD2)",
+ "disclaimer_de": "Geländemodell zum Anschauen (Hypothesen, keine Befunde). Schauen, nicht graben.",
+ "updated": "2026-11-02T23:09:58Z",
+ "tiles": [
+  {
+   "id": "E380.3_N5461.25",
+   "grid": {
+    "col": 0,
+    "row": 0
+   },
+   "bboxUTM": [
+    380300,
+    5461250,
+    382700,
+    5463650
+   ],
+   "wgs84": [
+    7.3530629,
+    49.2922647,
+    7.3867751,
+    49.3143099
+   ],
+   "wgs84Corners": [
+    [
+     7.3537821,
+     49.2922647
+    ],
+    [
+     7.3867751,
+     49.2927302
+    ],
+    [
+     7.3860703,
+     49.3143099
+    ],
+    [
+     7.3530629,
+     49.3138442
+    ]
+   ],
+   "files": {
+    "3mf": "E380.3_N5461.25.3mf",
+    "png": "E380.3_N5461.25.png"
+   },
+   "datum_m": 230.0,
+   "z_mm": {
+    "min": 4.807,
+    "max": 22.657,
+    "mean": 11.786
+   },
+   "h_m": {
+    "min": 235.94,
+    "max": 367.44,
+    "mean": 287.24
+   },
+   "clampedVertices": 0,
+   "buildings": {
+    "enabled": true,
+    "count": 2297,
+    "kept": 1311,
+    "dropped": 986,
+    "vertices": 20072,
+    "raisedVertices": 20039,
+    "droppedVertices": 11165,
+    "loweredVertices": 15018,
+    "maxAboveGround_m": 14.19,
+    "minFeature_mm": 0.8,
+    "minFeature_cells": 4,
+    "sources": {
+     "sl": [
+      "379_5460",
+      "379_5461",
+      "379_5462",
+      "379_5463",
+      "379_5464",
+      "380_5460",
+      "380_5461",
+      "380_5462",
+      "380_5463",
+      "380_5464",
+      "381_5460",
+      "381_5461",
+      "381_5462",
+      "381_5463",
+      "381_5464",
+      "382_5460",
+      "382_5461",
+      "382_5462",
+      "382_5463",
+      "382_5464",
+      "383_5463",
+      "383_5464"
+     ],
+     "rlp": [
+      "378_5460",
+      "380_5460",
+      "382_5460",
+      "382_5462",
+      "382_5464"
+     ]
+    },
+    "usedSources": [
+     "rlp",
+     "sl"
+    ]
+   },
+   "baseAboveRecess_mm": null,
+   "volume_cm3": 555.0,
+   "surface_cm2": 1128.6,
+   "filament_g": {
+    "solid": 688,
+    "typical": 213,
+    "recommended": 185
+   },
+   "triangles": 378592,
+   "vertices": 189298,
+   "maxError_mm": 0.03,
+   "watertight": true,
+   "sources": {
+    "sl": [
+     "380_5461",
+     "380_5462",
+     "380_5463",
+     "381_5461",
+     "381_5462",
+     "381_5463",
+     "382_5461",
+     "382_5462",
+     "382_5463"
+    ],
+    "rlp": [],
+    "rlpCells": 0,
+    "rlpBiasMeasured_m": null
+   },
+   "created": "2026-11-02T23:07:59Z",
+   "timings_s": {
+    "sample": 0.0,
+    "buildings": 0.0,
+    "simplify": 9.0,
+    "mesh": 0.3,
+    "write": 0.7
+   }
+  }
+ ],
+ "slicer": {
+  "base": "0.20mm Standard @BBL X1C",
+  "settings": {
+   "sparse_infill_pattern": "lightning",
+   "sparse_infill_density": "10%",
+   "wall_loops": 3,
+   "top_shell_layers": 6,
+   "top_shell_thickness": 1.2
+  },
+  "savingPct": [
+   12,
+   12
+  ],
+  "timeSavingPct": [
+   -9,
+   -9
+  ],
+  "estimate": {
+   "shell_mm": 1.25,
+   "infill": 0.02
+  },
+  "inFile": false,
+  "note_de": "Filament sparen: in Bambu Studio unter Prozess → Stärke Füllmuster „Blitz“, Fülldichte 10 %, Wandlinien 3, Obere Schalenschichten 6 (Dicke der oberen Schale 1,2 mm) – spart ≈ 12 % Filament, ≈ 9 % längere Druckzeit als mit dem Standardprozess. Das Modell bleibt gleich; die 3MF kann diese Einstellungen nicht mitbringen – einmal als eigenes Prozessprofil speichern."
+ },
+ "setDatum_m": {
+  "kirrberg": 230.0
+ }
+}

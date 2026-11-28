@@ -1,0 +1,404 @@
+{
+ "format": "sle-print3d-showpiece-v2",
+ "series": {
+  "key": "karlsberg-5400",
+  "name_de": "Schloss Karlsberg 1:5400",
+  "scale": 5400,
+  "tile_m": 930,
+  "tile_mm": 172.22222222222223,
+  "vertices": 931,
+  "cell_m": 1.0,
+  "cell_mm": 0.1851851851851852,
+  "exag": 1.5,
+  "datum_m": null,
+  "datumMode": "set",
+  "datumMargin_m": 5.0,
+  "base_mm": 4.0,
+  "origin": [
+   381440,
+   5465670
+  ],
+  "rlpOffset_m": -0.07,
+  "role": "single",
+  "printer": "stock",
+  "placement_mm": [
+   41.8889,
+   41.8889
+  ],
+  "zFormula": "z_mm = base_mm + (max(h, datum_m) − datum_m) / scale · 1000 · exag (datum_m of the tile)",
+  "sampling": "area mean of the 1 m DGM (PixelIsArea) over a cell_m square centred on each vertex; vertices on the tile edges (shared edges bit-identical)",
+  "frame": "mm, X = east, Y = north, Z up, origin = tile lower-left corner at z = 0",
+  "maxError_mm": 0.03,
+  "maxTriangles": 900000,
+  "buildings": {
+   "default": false,
+   "source": "LoD2 CityGML (LVGL-SL 1 km, GeoBasis-RLP 2 km)",
+   "minFeature_mm": 0.8,
+   "minFeature_cells": 5,
+   "sampling": "vertex inside the top view of a LoD2 building (closed triangles of its non-vertical surfaces) → highest surface there; grey-scale opened with a disk of minFeature_cells cells (parts narrower than minFeature_mm removed or cut down at every height level)",
+   "zRule": "h = max(DGM sample, LoD2 surface) at kept vertices, then zFormula (same datum, scale, exag)"
+  },
+  "text": {
+   "engraved": true,
+   "depth_mm": 0.6,
+   "mirrored": true,
+   "title": "KARLSBERG",
+   "note_de": "Unterseite: gespiegelt graviert, lesbar nach Wenden um die Nord-Süd-Achse"
+  },
+  "connectors": {
+   "enabled": false,
+   "type": "bowtie",
+   "positions": [
+    0.25,
+    0.75
+   ],
+   "depth_mm": 2.0,
+   "length_mm": 10.0,
+   "waist_mm": 8.0,
+   "end_mm": 14.0,
+   "clearance_mm": 0.15,
+   "keyThickness_mm": 1.85,
+   "key": null
+  }
+ },
+ "id": "E381.44_N5465.67",
+ "window_m": [
+  930.0,
+  1190.0
+ ],
+ "size_mm": [
+  172.22,
+  220.37
+ ],
+ "plate_mm": [
+  41.89,
+  17.81
+ ],
+ "bboxUTM": [
+  381440,
+  5465670,
+  382370.0,
+  5466860.0
+ ],
+ "wgs84Corners": [
+  [
+   7.3681411,
+   49.3322293
+  ],
+  [
+   7.3809362,
+   49.3324093
+  ],
+  [
+   7.3805851,
+   49.3431092
+  ],
+  [
+   7.3677872,
+   49.3429291
+  ]
+ ],
+ "datum_m": 244.0,
+ "z_mm": {
+  "min": 5.44,
+  "max": 39.09
+ },
+ "h_m": {
+  "min": 249.17,
+  "max": 358.53
+ },
+ "terrain": "DGM 1 m (LVGL-SL ALS 2025), area mean per vertex; no buildings of today",
+ "clampedVertices": 0,
+ "castle": {
+  "cell_m": 0.4,
+  "kinds": [
+   "building"
+  ],
+  "nodes": 70,
+  "kept": 66,
+  "dropped": [
+   "KB-B23",
+   "KB-B27",
+   "KB-B39",
+   "KB-B90"
+  ],
+  "keptIds": [
+   "KB-B01",
+   "KB-B02",
+   "KB-B02a",
+   "KB-B03",
+   "KB-B04",
+   "KB-B05",
+   "KB-B06",
+   "KB-B06a",
+   "KB-B07",
+   "KB-B10",
+   "KB-B11",
+   "KB-B12",
+   "KB-B12a",
+   "KB-B20",
+   "KB-B21",
+   "KB-B22",
+   "KB-B24",
+   "KB-B25",
+   "KB-B26",
+   "KB-B29",
+   "KB-B30",
+   "KB-B30b",
+   "KB-B30c",
+   "KB-B30d",
+   "KB-B31",
+   "KB-B32",
+   "KB-B33",
+   "KB-B34",
+   "KB-B35",
+   "KB-B36",
+   "KB-B37",
+   "KB-B38",
+   "KB-B40",
+   "KB-B41",
+   "KB-B42",
+   "KB-B43",
+   "KB-B44",
+   "KB-B45",
+   "KB-B46",
+   "KB-B47",
+   "KB-B48",
+   "KB-B49",
+   "KB-B50",
+   "KB-B51",
+   "KB-B52",
+   "KB-B53",
+   "KB-B54",
+   "KB-B55",
+   "KB-B56",
+   "KB-B63",
+   "KB-B64",
+   "KB-B65",
+   "KB-B66",
+   "KB-B67",
+   "KB-B68",
+   "KB-B69",
+   "KB-B70",
+   "KB-B71",
+   "KB-B72",
+   "KB-B76",
+   "KB-B79",
+   "KB-B81",
+   "KB-B82",
+   "KB-B87",
+   "KB-B89",
+   "KB-B91"
+  ],
+  "cells": 192118,
+  "maxAboveGround_m": 23.5,
+  "minFeature_mm": 0.8,
+  "groups": [
+   {
+    "angle_deg": -1.17,
+    "nodes": 16,
+    "cells": 76786
+   },
+   {
+    "angle_deg": 2.79,
+    "nodes": 13,
+    "cells": 13848
+   },
+   {
+    "angle_deg": 9.56,
+    "nodes": 9,
+    "cells": 43617
+   },
+   {
+    "angle_deg": 5.34,
+    "nodes": 9,
+    "cells": 8118
+   },
+   {
+    "angle_deg": 12.37,
+    "nodes": 4,
+    "cells": 14850
+   },
+   {
+    "angle_deg": 0.33,
+    "nodes": 3,
+    "cells": 9418
+   },
+   {
+    "angle_deg": 10.92,
+    "nodes": 2,
+    "cells": 434
+   },
+   {
+    "angle_deg": 4.34,
+    "nodes": 2,
+    "cells": 6605
+   },
+   {
+    "angle_deg": 1.61,
+    "nodes": 2,
+    "cells": 5995
+   },
+   {
+    "angle_deg": 18.01,
+    "nodes": 1,
+    "cells": 6222
+   },
+   {
+    "angle_deg": 20.03,
+    "nodes": 1,
+    "cells": 647
+   },
+   {
+    "angle_deg": -19.45,
+    "nodes": 1,
+    "cells": 3905
+   },
+   {
+    "angle_deg": -16.43,
+    "nodes": 1,
+    "cells": 996
+   },
+   {
+    "angle_deg": 14.04,
+    "nodes": 1,
+    "cells": 436
+   },
+   {
+    "angle_deg": -22.11,
+    "nodes": 1,
+    "cells": 176
+   }
+  ],
+  "angleTol_deg": 0.75
+ },
+ "roads": {
+  "track": 44,
+  "tertiary": 4
+ },
+ "parts": {
+  "Gelaende": {
+   "slot": 1,
+   "triangles": 238692,
+   "volume_cm3": 745.3,
+   "maxError_mm": 0.03
+  },
+  "Strassen": {
+   "slot": 3,
+   "cells": 32452,
+   "triangles": 163876,
+   "volume_cm3": 0.89,
+   "solid_g": 1.1
+  },
+  "Wasser": {
+   "slot": 4,
+   "cells": 3055,
+   "triangles": 15544,
+   "volume_cm3": 0.08,
+   "solid_g": 0.1
+  },
+  "Schloss 1789": {
+   "slot": 2,
+   "triangles": 633752,
+   "volume_cm3": 3.16
+  },
+  "Schloss 1789 (2)": {
+   "slot": 2,
+   "triangles": 139100,
+   "volume_cm3": 0.5
+  },
+  "Schloss 1789 (3)": {
+   "slot": 2,
+   "triangles": 25476,
+   "volume_cm3": 0.09
+  }
+ },
+ "colours": [
+  "#5E7F45",
+  "#E9E3D3",
+  "#B9A27D",
+  "#3F7FBF"
+ ],
+ "files": {
+  "3mf": "karlsberg-5400.3mf",
+  "png": "karlsberg-5400.png"
+ },
+ "attribution": [
+  "© GeoBasis-DE/LVGL-SL (2026), dl-de/by-2-0, Daten bearbeitet",
+  "Rekonstruktion Schloss Karlsberg 1789 (Hypothese): Saar LiDAR Explorer, Zone schloss-karlsberg, Katalog v2",
+  "© OpenStreetMap-Mitwirkende (ODbL)"
+ ],
+ "disclaimer_de": "Geländemodell zum Anschauen (Hypothesen, keine Befunde). Schauen, nicht graben. Schloss 1789 = Rekonstruktion (Hypothese).",
+ "created": "2026-11-16T22:40:41Z",
+ "bambuSlice": {
+  "time_h": 14.67,
+  "grams_per_slot": [
+   167.49,
+   28.75,
+   35.57,
+   7.39
+  ],
+  "filamentChanges": 315,
+  "warning": "",
+  "gcode": {
+   "perSlot_g": {
+    "1": {
+     "Custom": 0.42,
+     "Outer wall": 32.95,
+     "Inner wall": 28.04,
+     "Gap infill": 31.36,
+     "Bottom surface": 8.22,
+     "Internal solid infill": 30.82,
+     "Sparse infill": 27.19,
+     "Bridge": 19.07,
+     "Floating vertical shell": 17.35,
+     "Top surface": 15.68
+    },
+    "4": {
+     "Sparse infill": 2.86,
+     "Outer wall": 3.15,
+     "Gap infill": 2.54,
+     "Top surface": 0.36,
+     "Floating vertical shell": 0.36
+    },
+    "3": {
+     "Sparse infill": 11.54,
+     "Outer wall": 9.51,
+     "Gap infill": 19.92,
+     "Top surface": 0.44,
+     "Internal solid infill": 2.16,
+     "Floating vertical shell": 1.71,
+     "Bridge": 0.43
+    },
+    "2": {
+     "Gap infill": 15.97,
+     "Outer wall": 16.71,
+     "Inner wall": 2.64,
+     "Internal solid infill": 0.43,
+     "Sparse infill": 1.18,
+     "Top surface": 0.61,
+     "Floating vertical shell": 0.01
+    }
+   },
+   "toolChanges": 315,
+   "layerChanges": 191,
+   "relative": true
+  },
+  "slice_s": 12,
+  "thumbnail": "karlsberg-5400_bambu.png",
+  "ready": {
+   "file": "karlsberg-5400_P1S_ready.3mf",
+   "changedFromStock": [
+    "enable_prime_tower",
+    "sparse_infill_density",
+    "sparse_infill_pattern",
+    "top_shell_layers",
+    "top_shell_thickness",
+    "wall_loops"
+   ],
+   "bed": "Textured PEI Plate",
+   "printer": "Bambu Lab P1S 0.4 nozzle",
+   "process": "0.20mm Standard @BBL X1C"
+  }
+ }
+}
