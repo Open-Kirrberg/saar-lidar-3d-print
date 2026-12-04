@@ -180,8 +180,9 @@
    "files": {
     "3mf": "E381_N5467.3mf",
     "png": "E381_N5467.png",
-    "ready3mf": "E381_N5467_P1S_ready.3mf",
-    "preview": "preview/E381_N5467.glb"
+    "ready3mf": "E381_N5467_H2S_ready.3mf",
+    "preview": "preview/E381_N5467.glb",
+    "ready3mf_p1s": "E381_N5467_P1S_ready.3mf"
    },
    "datum_m": 231.0,
    "z_mm": {
@@ -227,10 +228,11 @@
    },
    "buildings": [],
    "print": {
-    "time_h": 8.82,
-    "filament_g": 198.16,
+    "time_h": 8.66,
+    "filament_g": 197.97,
     "layers": 159,
-    "keys": 2
+    "keys": 2,
+    "printer": "Bambu Lab H2S 0.4 nozzle"
    },
    "keys": 2,
    "previewTriangles": 109996,
@@ -284,6 +286,12 @@
     },
     "filament": "Bambu PETG Basic @BBL X1C",
     "sliced": "2026-11-17T22:50:29Z"
+   },
+   "print_p1s": {
+    "time_h": 8.82,
+    "filament_g": 198.16,
+    "layers": 159,
+    "keys": 2
    }
   },
   {
@@ -328,8 +336,9 @@
    "files": {
     "3mf": "E381.5_N5467.3mf",
     "png": "E381.5_N5467.png",
-    "ready3mf": "E381.5_N5467_P1S_ready.3mf",
-    "preview": "preview/E381.5_N5467.glb"
+    "ready3mf": "E381.5_N5467_H2S_ready.3mf",
+    "preview": "preview/E381.5_N5467.glb",
+    "ready3mf_p1s": "E381.5_N5467_P1S_ready.3mf"
    },
    "datum_m": 231.0,
    "z_mm": {
@@ -375,10 +384,11 @@
    },
    "buildings": [],
    "print": {
-    "time_h": 10.98,
-    "filament_g": 241.34,
+    "time_h": 10.79,
+    "filament_g": 241.1,
     "layers": 339,
-    "keys": 2
+    "keys": 2,
+    "printer": "Bambu Lab H2S 0.4 nozzle"
    },
    "keys": 2,
    "previewTriangles": 87384,
@@ -432,6 +442,12 @@
     },
     "filament": "Bambu PETG Basic @BBL X1C",
     "sliced": "2026-11-17T22:50:45Z"
+   },
+   "print_p1s": {
+    "time_h": 10.98,
+    "filament_g": 241.34,
+    "layers": 339,
+    "keys": 2
    }
   },
   {
@@ -476,8 +492,9 @@
    "files": {
     "3mf": "E382_N5467.3mf",
     "png": "E382_N5467.png",
-    "ready3mf": "E382_N5467_P1S_ready.3mf",
-    "preview": "preview/E382_N5467.glb"
+    "ready3mf": "E382_N5467_H2S_ready.3mf",
+    "preview": "preview/E382_N5467.glb",
+    "ready3mf_p1s": "E382_N5467_P1S_ready.3mf"
    },
    "datum_m": 231.0,
    "z_mm": {
@@ -536,10 +553,11 @@
     }
    ],
    "print": {
-    "time_h": 12.7,
-    "filament_g": 272.85,
+    "time_h": 12.52,
+    "filament_g": 273.23,
     "layers": 414,
-    "keys": 2
+    "keys": 2,
+    "printer": "Bambu Lab H2S 0.4 nozzle"
    },
    "keys": 2,
    "previewTriangles": 80266,
@@ -593,6 +611,12 @@
     },
     "filament": "Bambu PETG Basic @BBL X1C",
     "sliced": "2026-11-17T22:51:07Z"
+   },
+   "print_p1s": {
+    "time_h": 12.7,
+    "filament_g": 272.85,
+    "layers": 414,
+    "keys": 2
    }
   },
   {
@@ -637,8 +661,9 @@
    "files": {
     "3mf": "E382.5_N5467.3mf",
     "png": "E382.5_N5467.png",
-    "ready3mf": "E382.5_N5467_P1S_ready.3mf",
-    "preview": "preview/E382.5_N5467.glb"
+    "ready3mf": "E382.5_N5467_H2S_ready.3mf",
+    "preview": "preview/E382.5_N5467.glb",
+    "ready3mf_p1s": "E382.5_N5467_P1S_ready.3mf"
    },
    "datum_m": 231.0,
    "z_mm": {
@@ -704,10 +729,11 @@
     }
    ],
    "print": {
-    "time_h": 11.68,
-    "filament_g": 262.11,
+    "time_h": 11.53,
+    "filament_g": 262.94,
     "layers": 430,
-    "keys": 2
+    "keys": 2,
+    "printer": "Bambu Lab H2S 0.4 nozzle"
    },
    "keys": 2,
    "previewTriangles": 80624,
@@ -761,6 +787,12 @@
     },
     "filament": "Bambu PETG Basic @BBL X1C",
     "sliced": "2026-11-17T22:51:26Z"
+   },
+   "print_p1s": {
+    "time_h": 11.68,
+    "filament_g": 262.11,
+    "layers": 430,
+    "keys": 2
    }
   },
   {
@@ -805,8 +837,9 @@
    "files": {
     "3mf": "E383_N5467.3mf",
     "png": "E383_N5467.png",
-    "ready3mf": "E383_N5467_P1S_ready.3mf",
-    "preview": "preview/E383_N5467.glb"
+    "ready3mf": "E383_N5467_H2S_ready.3mf",
+    "preview": "preview/E383_N5467.glb",
+    "ready3mf_p1s": "E383_N5467_P1S_ready.3mf"
    },
    "datum_m": 231.0,
    "z_mm": {
@@ -852,10 +885,11 @@
    },
    "buildings": [],
    "print": {
-    "time_h": 11.83,
-    "filament_g": 262.78,
+    "time_h": 11.58,
+    "filament_g": 262.0,
     "layers": 359,
-    "keys": 0
+    "keys": 0,
+    "printer": "Bambu Lab H2S 0.4 nozzle"
    },
    "keys": 0,
    "previewTriangles": 81266,
@@ -909,6 +943,12 @@
     },
     "filament": "Bambu PETG Basic @BBL X1C",
     "sliced": "2026-11-17T22:51:44Z"
+   },
+   "print_p1s": {
+    "time_h": 11.83,
+    "filament_g": 262.78,
+    "layers": 359,
+    "keys": 0
    }
   },
   {
@@ -953,8 +993,9 @@
    "files": {
     "3mf": "E381_N5466.5.3mf",
     "png": "E381_N5466.5.png",
-    "ready3mf": "E381_N5466.5_P1S_ready.3mf",
-    "preview": "preview/E381_N5466.5.glb"
+    "ready3mf": "E381_N5466.5_H2S_ready.3mf",
+    "preview": "preview/E381_N5466.5.glb",
+    "ready3mf_p1s": "E381_N5466.5_P1S_ready.3mf"
    },
    "datum_m": 231.0,
    "z_mm": {
@@ -1020,10 +1061,11 @@
     }
    ],
    "print": {
-    "time_h": 9.13,
-    "filament_g": 201.01,
+    "time_h": 8.97,
+    "filament_g": 200.83,
     "layers": 159,
-    "keys": 4
+    "keys": 4,
+    "printer": "Bambu Lab H2S 0.4 nozzle"
    },
    "keys": 4,
    "previewTriangles": 102726,
@@ -1077,6 +1119,12 @@
     },
     "filament": "Bambu PETG Basic @BBL X1C",
     "sliced": "2026-11-17T22:51:59Z"
+   },
+   "print_p1s": {
+    "time_h": 9.13,
+    "filament_g": 201.01,
+    "layers": 159,
+    "keys": 4
    }
   },
   {
@@ -1121,8 +1169,9 @@
    "files": {
     "3mf": "E381.5_N5466.5.3mf",
     "png": "E381.5_N5466.5.png",
-    "ready3mf": "E381.5_N5466.5_P1S_ready.3mf",
-    "preview": "preview/E381.5_N5466.5.glb"
+    "ready3mf": "E381.5_N5466.5_H2S_ready.3mf",
+    "preview": "preview/E381.5_N5466.5.glb",
+    "ready3mf_p1s": "E381.5_N5466.5_P1S_ready.3mf"
    },
    "datum_m": 231.0,
    "z_mm": {
@@ -1181,10 +1230,11 @@
     }
    ],
    "print": {
-    "time_h": 11.44,
-    "filament_g": 243.56,
+    "time_h": 11.29,
+    "filament_g": 243.51,
     "layers": 316,
-    "keys": 4
+    "keys": 4,
+    "printer": "Bambu Lab H2S 0.4 nozzle"
    },
    "keys": 4,
    "previewTriangles": 107163,
@@ -1238,6 +1288,12 @@
     },
     "filament": "Bambu PETG Basic @BBL X1C",
     "sliced": "2026-11-17T22:52:17Z"
+   },
+   "print_p1s": {
+    "time_h": 11.44,
+    "filament_g": 243.56,
+    "layers": 316,
+    "keys": 4
    }
   },
   {
@@ -1282,8 +1338,9 @@
    "files": {
     "3mf": "E382_N5466.5.3mf",
     "png": "E382_N5466.5.png",
-    "ready3mf": "E382_N5466.5_P1S_ready.3mf",
-    "preview": "preview/E382_N5466.5.glb"
+    "ready3mf": "E382_N5466.5_H2S_ready.3mf",
+    "preview": "preview/E382_N5466.5.glb",
+    "ready3mf_p1s": "E382_N5466.5_P1S_ready.3mf"
    },
    "datum_m": 231.0,
    "z_mm": {
@@ -1473,10 +1530,11 @@
     }
    ],
    "print": {
-    "time_h": 13.32,
-    "filament_g": 297.52,
+    "time_h": 13.0,
+    "filament_g": 296.45,
     "layers": 435,
-    "keys": 4
+    "keys": 4,
+    "printer": "Bambu Lab H2S 0.4 nozzle"
    },
    "keys": 4,
    "previewTriangles": 94177,
@@ -1530,6 +1588,12 @@
     },
     "filament": "Bambu PETG Basic @BBL X1C",
     "sliced": "2026-11-17T22:52:37Z"
+   },
+   "print_p1s": {
+    "time_h": 13.32,
+    "filament_g": 297.52,
+    "layers": 435,
+    "keys": 4
    }
   },
   {
@@ -1574,8 +1638,9 @@
    "files": {
     "3mf": "E382.5_N5466.5.3mf",
     "png": "E382.5_N5466.5.png",
-    "ready3mf": "E382.5_N5466.5_P1S_ready.3mf",
-    "preview": "preview/E382.5_N5466.5.glb"
+    "ready3mf": "E382.5_N5466.5_H2S_ready.3mf",
+    "preview": "preview/E382.5_N5466.5.glb",
+    "ready3mf_p1s": "E382.5_N5466.5_P1S_ready.3mf"
    },
    "datum_m": 231.0,
    "z_mm": {
@@ -1648,10 +1713,11 @@
     }
    ],
    "print": {
-    "time_h": 12.64,
-    "filament_g": 295.3,
+    "time_h": 12.49,
+    "filament_g": 294.65,
     "layers": 449,
-    "keys": 4
+    "keys": 4,
+    "printer": "Bambu Lab H2S 0.4 nozzle"
    },
    "keys": 4,
    "previewTriangles": 70526,
@@ -1705,6 +1771,12 @@
     },
     "filament": "Bambu PETG Basic @BBL X1C",
     "sliced": "2026-11-17T22:52:56Z"
+   },
+   "print_p1s": {
+    "time_h": 12.64,
+    "filament_g": 295.3,
+    "layers": 449,
+    "keys": 4
    }
   },
   {
@@ -1749,8 +1821,9 @@
    "files": {
     "3mf": "E383_N5466.5.3mf",
     "png": "E383_N5466.5.png",
-    "ready3mf": "E383_N5466.5_P1S_ready.3mf",
-    "preview": "preview/E383_N5466.5.glb"
+    "ready3mf": "E383_N5466.5_H2S_ready.3mf",
+    "preview": "preview/E383_N5466.5.glb",
+    "ready3mf_p1s": "E383_N5466.5_P1S_ready.3mf"
    },
    "datum_m": 231.0,
    "z_mm": {
@@ -1796,10 +1869,11 @@
    },
    "buildings": [],
    "print": {
-    "time_h": 12.53,
-    "filament_g": 282.89,
+    "time_h": 12.37,
+    "filament_g": 282.18,
     "layers": 444,
-    "keys": 2
+    "keys": 2,
+    "printer": "Bambu Lab H2S 0.4 nozzle"
    },
    "keys": 2,
    "previewTriangles": 75286,
@@ -1853,6 +1927,12 @@
     },
     "filament": "Bambu PETG Basic @BBL X1C",
     "sliced": "2026-11-17T22:53:15Z"
+   },
+   "print_p1s": {
+    "time_h": 12.53,
+    "filament_g": 282.89,
+    "layers": 444,
+    "keys": 2
    }
   },
   {
@@ -1897,8 +1977,9 @@
    "files": {
     "3mf": "E381_N5466.3mf",
     "png": "E381_N5466.png",
-    "ready3mf": "E381_N5466_P1S_ready.3mf",
-    "preview": "preview/E381_N5466.glb"
+    "ready3mf": "E381_N5466_H2S_ready.3mf",
+    "preview": "preview/E381_N5466.glb",
+    "ready3mf_p1s": "E381_N5466_P1S_ready.3mf"
    },
    "datum_m": 231.0,
    "z_mm": {
@@ -1971,10 +2052,11 @@
     }
    ],
    "print": {
-    "time_h": 8.26,
-    "filament_g": 184.3,
+    "time_h": 8.11,
+    "filament_g": 183.83,
     "layers": 165,
-    "keys": 4
+    "keys": 4,
+    "printer": "Bambu Lab H2S 0.4 nozzle"
    },
    "keys": 4,
    "previewTriangles": 79164,
@@ -2028,6 +2110,12 @@
     },
     "filament": "Bambu PETG Basic @BBL X1C",
     "sliced": "2026-11-17T22:53:27Z"
+   },
+   "print_p1s": {
+    "time_h": 8.26,
+    "filament_g": 184.3,
+    "layers": 165,
+    "keys": 4
    }
   },
   {
@@ -2072,8 +2160,9 @@
    "files": {
     "3mf": "E381.5_N5466.3mf",
     "png": "E381.5_N5466.png",
-    "ready3mf": "E381.5_N5466_P1S_ready.3mf",
-    "preview": "preview/E381.5_N5466.glb"
+    "ready3mf": "E381.5_N5466_H2S_ready.3mf",
+    "preview": "preview/E381.5_N5466.glb",
+    "ready3mf_p1s": "E381.5_N5466_P1S_ready.3mf"
    },
    "datum_m": 231.0,
    "z_mm": {
@@ -2186,10 +2275,11 @@
     }
    ],
    "print": {
-    "time_h": 12.44,
-    "filament_g": 253.24,
+    "time_h": 12.2,
+    "filament_g": 253.41,
     "layers": 317,
-    "keys": 4
+    "keys": 4,
+    "printer": "Bambu Lab H2S 0.4 nozzle"
    },
    "keys": 4,
    "previewTriangles": 102285,
@@ -2243,6 +2333,12 @@
     },
     "filament": "Bambu PETG Basic @BBL X1C",
     "sliced": "2026-11-17T22:53:46Z"
+   },
+   "print_p1s": {
+    "time_h": 12.44,
+    "filament_g": 253.24,
+    "layers": 317,
+    "keys": 4
    }
   },
   {
@@ -2287,8 +2383,9 @@
    "files": {
     "3mf": "E382_N5466.3mf",
     "png": "E382_N5466.png",
-    "ready3mf": "E382_N5466_P1S_ready.3mf",
-    "preview": "preview/E382_N5466.glb"
+    "ready3mf": "E382_N5466_H2S_ready.3mf",
+    "preview": "preview/E382_N5466.glb",
+    "ready3mf_p1s": "E382_N5466_P1S_ready.3mf"
    },
    "datum_m": 231.0,
    "z_mm": {
@@ -2527,10 +2624,11 @@
     }
    ],
    "print": {
-    "time_h": 11.62,
-    "filament_g": 293.11,
+    "time_h": 11.29,
+    "filament_g": 292.63,
     "layers": 469,
-    "keys": 4
+    "keys": 4,
+    "printer": "Bambu Lab H2S 0.4 nozzle"
    },
    "keys": 4,
    "previewTriangles": 103976,
@@ -2584,6 +2682,12 @@
     },
     "filament": "Bambu PETG Basic @BBL X1C",
     "sliced": "2026-11-17T22:54:19Z"
+   },
+   "print_p1s": {
+    "time_h": 11.62,
+    "filament_g": 293.11,
+    "layers": 469,
+    "keys": 4
    }
   },
   {
@@ -2628,8 +2732,9 @@
    "files": {
     "3mf": "E382.5_N5466.3mf",
     "png": "E382.5_N5466.png",
-    "ready3mf": "E382.5_N5466_P1S_ready.3mf",
-    "preview": "preview/E382.5_N5466.glb"
+    "ready3mf": "E382.5_N5466_H2S_ready.3mf",
+    "preview": "preview/E382.5_N5466.glb",
+    "ready3mf_p1s": "E382.5_N5466_P1S_ready.3mf"
    },
    "datum_m": 231.0,
    "z_mm": {
@@ -2714,10 +2819,11 @@
     }
    ],
    "print": {
-    "time_h": 11.66,
-    "filament_g": 288.48,
+    "time_h": 11.35,
+    "filament_g": 288.61,
     "layers": 464,
-    "keys": 4
+    "keys": 4,
+    "printer": "Bambu Lab H2S 0.4 nozzle"
    },
    "keys": 4,
    "previewTriangles": 84837,
@@ -2771,6 +2877,12 @@
     },
     "filament": "Bambu PETG Basic @BBL X1C",
     "sliced": "2026-11-17T22:54:46Z"
+   },
+   "print_p1s": {
+    "time_h": 11.66,
+    "filament_g": 288.48,
+    "layers": 464,
+    "keys": 4
    }
   },
   {
@@ -2815,8 +2927,9 @@
    "files": {
     "3mf": "E383_N5466.3mf",
     "png": "E383_N5466.png",
-    "ready3mf": "E383_N5466_P1S_ready.3mf",
-    "preview": "preview/E383_N5466.glb"
+    "ready3mf": "E383_N5466_H2S_ready.3mf",
+    "preview": "preview/E383_N5466.glb",
+    "ready3mf_p1s": "E383_N5466_P1S_ready.3mf"
    },
    "datum_m": 231.0,
    "z_mm": {
@@ -2862,10 +2975,11 @@
    },
    "buildings": [],
    "print": {
-    "time_h": 12.19,
-    "filament_g": 304.38,
+    "time_h": 11.89,
+    "filament_g": 306.3,
     "layers": 447,
-    "keys": 2
+    "keys": 2,
+    "printer": "Bambu Lab H2S 0.4 nozzle"
    },
    "keys": 2,
    "previewTriangles": 76876,
@@ -2919,6 +3033,12 @@
     },
     "filament": "Bambu PETG Basic @BBL X1C",
     "sliced": "2026-11-17T22:55:04Z"
+   },
+   "print_p1s": {
+    "time_h": 12.19,
+    "filament_g": 304.38,
+    "layers": 447,
+    "keys": 2
    }
   },
   {
@@ -2963,8 +3083,9 @@
    "files": {
     "3mf": "E381_N5465.5.3mf",
     "png": "E381_N5465.5.png",
-    "ready3mf": "E381_N5465.5_P1S_ready.3mf",
-    "preview": "preview/E381_N5465.5.glb"
+    "ready3mf": "E381_N5465.5_H2S_ready.3mf",
+    "preview": "preview/E381_N5465.5.glb",
+    "ready3mf_p1s": "E381_N5465.5_P1S_ready.3mf"
    },
    "datum_m": 231.0,
    "z_mm": {
@@ -3030,10 +3151,11 @@
     }
    ],
    "print": {
-    "time_h": 7.65,
-    "filament_g": 172.99,
+    "time_h": 7.52,
+    "filament_g": 173.33,
     "layers": 159,
-    "keys": 4
+    "keys": 4,
+    "printer": "Bambu Lab H2S 0.4 nozzle"
    },
    "keys": 4,
    "previewTriangles": 70761,
@@ -3087,6 +3209,12 @@
     },
     "filament": "Bambu PETG Basic @BBL X1C",
     "sliced": "2026-11-17T22:55:21Z"
+   },
+   "print_p1s": {
+    "time_h": 7.65,
+    "filament_g": 172.99,
+    "layers": 159,
+    "keys": 4
    }
   },
   {
@@ -3131,8 +3259,9 @@
    "files": {
     "3mf": "E381.5_N5465.5.3mf",
     "png": "E381.5_N5465.5.png",
-    "ready3mf": "E381.5_N5465.5_P1S_ready.3mf",
-    "preview": "preview/E381.5_N5465.5.glb"
+    "ready3mf": "E381.5_N5465.5_H2S_ready.3mf",
+    "preview": "preview/E381.5_N5465.5.glb",
+    "ready3mf_p1s": "E381.5_N5465.5_P1S_ready.3mf"
    },
    "datum_m": 231.0,
    "z_mm": {
@@ -3226,10 +3355,11 @@
     }
    ],
    "print": {
-    "time_h": 11.87,
-    "filament_g": 244.95,
+    "time_h": 11.76,
+    "filament_g": 246.04,
     "layers": 323,
-    "keys": 4
+    "keys": 4,
+    "printer": "Bambu Lab H2S 0.4 nozzle"
    },
    "keys": 4,
    "previewTriangles": 98559,
@@ -3283,6 +3413,12 @@
     },
     "filament": "Bambu PETG Basic @BBL X1C",
     "sliced": "2026-11-17T22:55:49Z"
+   },
+   "print_p1s": {
+    "time_h": 11.87,
+    "filament_g": 244.95,
+    "layers": 323,
+    "keys": 4
    }
   },
   {
@@ -3327,8 +3463,9 @@
    "files": {
     "3mf": "E382_N5465.5.3mf",
     "png": "E382_N5465.5.png",
-    "ready3mf": "E382_N5465.5_P1S_ready.3mf",
-    "preview": "preview/E382_N5465.5.glb"
+    "ready3mf": "E382_N5465.5_H2S_ready.3mf",
+    "preview": "preview/E382_N5465.5.glb",
+    "ready3mf_p1s": "E382_N5465.5_P1S_ready.3mf"
    },
    "datum_m": 231.0,
    "z_mm": {
@@ -3429,10 +3566,11 @@
     }
    ],
    "print": {
-    "time_h": 12.48,
-    "filament_g": 300.27,
+    "time_h": 12.22,
+    "filament_g": 300.51,
     "layers": 461,
-    "keys": 4
+    "keys": 4,
+    "printer": "Bambu Lab H2S 0.4 nozzle"
    },
    "keys": 4,
    "previewTriangles": 96236,
@@ -3486,6 +3624,12 @@
     },
     "filament": "Bambu PETG Basic @BBL X1C",
     "sliced": "2026-11-17T22:56:10Z"
+   },
+   "print_p1s": {
+    "time_h": 12.48,
+    "filament_g": 300.27,
+    "layers": 461,
+    "keys": 4
    }
   },
   {
@@ -3530,8 +3674,9 @@
    "files": {
     "3mf": "E382.5_N5465.5.3mf",
     "png": "E382.5_N5465.5.png",
-    "ready3mf": "E382.5_N5465.5_P1S_ready.3mf",
-    "preview": "preview/E382.5_N5465.5.glb"
+    "ready3mf": "E382.5_N5465.5_H2S_ready.3mf",
+    "preview": "preview/E382.5_N5465.5.glb",
+    "ready3mf_p1s": "E382.5_N5465.5_P1S_ready.3mf"
    },
    "datum_m": 231.0,
    "z_mm": {
@@ -3590,10 +3735,11 @@
     }
    ],
    "print": {
-    "time_h": 11.62,
-    "filament_g": 284.93,
+    "time_h": 11.43,
+    "filament_g": 285.49,
     "layers": 459,
-    "keys": 4
+    "keys": 4,
+    "printer": "Bambu Lab H2S 0.4 nozzle"
    },
    "keys": 4,
    "previewTriangles": 89638,
@@ -3647,6 +3793,12 @@
     },
     "filament": "Bambu PETG Basic @BBL X1C",
     "sliced": "2026-11-17T22:56:29Z"
+   },
+   "print_p1s": {
+    "time_h": 11.62,
+    "filament_g": 284.93,
+    "layers": 459,
+    "keys": 4
    }
   },
   {
@@ -3691,8 +3843,9 @@
    "files": {
     "3mf": "E383_N5465.5.3mf",
     "png": "E383_N5465.5.png",
-    "ready3mf": "E383_N5465.5_P1S_ready.3mf",
-    "preview": "preview/E383_N5465.5.glb"
+    "ready3mf": "E383_N5465.5_H2S_ready.3mf",
+    "preview": "preview/E383_N5465.5.glb",
+    "ready3mf_p1s": "E383_N5465.5_P1S_ready.3mf"
    },
    "datum_m": 231.0,
    "z_mm": {
@@ -3738,10 +3891,11 @@
    },
    "buildings": [],
    "print": {
-    "time_h": 11.9,
-    "filament_g": 267.02,
+    "time_h": 11.79,
+    "filament_g": 267.41,
     "layers": 391,
-    "keys": 2
+    "keys": 2,
+    "printer": "Bambu Lab H2S 0.4 nozzle"
    },
    "keys": 2,
    "previewTriangles": 100774,
@@ -3795,6 +3949,12 @@
     },
     "filament": "Bambu PETG Basic @BBL X1C",
     "sliced": "2026-11-17T22:57:07Z"
+   },
+   "print_p1s": {
+    "time_h": 11.9,
+    "filament_g": 267.02,
+    "layers": 391,
+    "keys": 2
    }
   },
   {
@@ -3839,8 +3999,9 @@
    "files": {
     "3mf": "E381_N5465.3mf",
     "png": "E381_N5465.png",
-    "ready3mf": "E381_N5465_P1S_ready.3mf",
-    "preview": "preview/E381_N5465.glb"
+    "ready3mf": "E381_N5465_H2S_ready.3mf",
+    "preview": "preview/E381_N5465.glb",
+    "ready3mf_p1s": "E381_N5465_P1S_ready.3mf"
    },
    "datum_m": 231.0,
    "z_mm": {
@@ -3886,10 +4047,11 @@
    },
    "buildings": [],
    "print": {
-    "time_h": 10.51,
-    "filament_g": 216.1,
+    "time_h": 10.37,
+    "filament_g": 215.54,
     "layers": 279,
-    "keys": 4
+    "keys": 4,
+    "printer": "Bambu Lab H2S 0.4 nozzle"
    },
    "keys": 4,
    "previewTriangles": 84612,
@@ -3943,6 +4105,12 @@
     },
     "filament": "Bambu PETG Basic @BBL X1C",
     "sliced": "2026-11-17T22:57:23Z"
+   },
+   "print_p1s": {
+    "time_h": 10.51,
+    "filament_g": 216.1,
+    "layers": 279,
+    "keys": 4
    }
   },
   {
@@ -3987,8 +4155,9 @@
    "files": {
     "3mf": "E381.5_N5465.3mf",
     "png": "E381.5_N5465.png",
-    "ready3mf": "E381.5_N5465_P1S_ready.3mf",
-    "preview": "preview/E381.5_N5465.glb"
+    "ready3mf": "E381.5_N5465_H2S_ready.3mf",
+    "preview": "preview/E381.5_N5465.glb",
+    "ready3mf_p1s": "E381.5_N5465_P1S_ready.3mf"
    },
    "datum_m": 231.0,
    "z_mm": {
@@ -4034,10 +4203,11 @@
    },
    "buildings": [],
    "print": {
-    "time_h": 11.82,
-    "filament_g": 251.89,
+    "time_h": 11.59,
+    "filament_g": 251.68,
     "layers": 306,
-    "keys": 4
+    "keys": 4,
+    "printer": "Bambu Lab H2S 0.4 nozzle"
    },
    "keys": 4,
    "previewTriangles": 93014,
@@ -4091,6 +4261,12 @@
     },
     "filament": "Bambu PETG Basic @BBL X1C",
     "sliced": "2026-11-17T22:57:41Z"
+   },
+   "print_p1s": {
+    "time_h": 11.82,
+    "filament_g": 251.89,
+    "layers": 306,
+    "keys": 4
    }
   },
   {
@@ -4135,8 +4311,9 @@
    "files": {
     "3mf": "E382_N5465.3mf",
     "png": "E382_N5465.png",
-    "ready3mf": "E382_N5465_P1S_ready.3mf",
-    "preview": "preview/E382_N5465.glb"
+    "ready3mf": "E382_N5465_H2S_ready.3mf",
+    "preview": "preview/E382_N5465.glb",
+    "ready3mf_p1s": "E382_N5465_P1S_ready.3mf"
    },
    "datum_m": 231.0,
    "z_mm": {
@@ -4182,10 +4359,11 @@
    },
    "buildings": [],
    "print": {
-    "time_h": 12.26,
-    "filament_g": 286.8,
+    "time_h": 12.06,
+    "filament_g": 287.2,
     "layers": 456,
-    "keys": 4
+    "keys": 4,
+    "printer": "Bambu Lab H2S 0.4 nozzle"
    },
    "keys": 4,
    "previewTriangles": 78474,
@@ -4239,6 +4417,12 @@
     },
     "filament": "Bambu PETG Basic @BBL X1C",
     "sliced": "2026-11-17T22:57:58Z"
+   },
+   "print_p1s": {
+    "time_h": 12.26,
+    "filament_g": 286.8,
+    "layers": 456,
+    "keys": 4
    }
   },
   {
@@ -4283,8 +4467,9 @@
    "files": {
     "3mf": "E382.5_N5465.3mf",
     "png": "E382.5_N5465.png",
-    "ready3mf": "E382.5_N5465_P1S_ready.3mf",
-    "preview": "preview/E382.5_N5465.glb"
+    "ready3mf": "E382.5_N5465_H2S_ready.3mf",
+    "preview": "preview/E382.5_N5465.glb",
+    "ready3mf_p1s": "E382.5_N5465_P1S_ready.3mf"
    },
    "datum_m": 231.0,
    "z_mm": {
@@ -4364,10 +4549,11 @@
     }
    ],
    "print": {
-    "time_h": 12.01,
-    "filament_g": 288.08,
+    "time_h": 11.79,
+    "filament_g": 288.74,
     "layers": 475,
-    "keys": 4
+    "keys": 4,
+    "printer": "Bambu Lab H2S 0.4 nozzle"
    },
    "keys": 4,
    "previewTriangles": 88135,
@@ -4421,6 +4607,12 @@
     },
     "filament": "Bambu PETG Basic @BBL X1C",
     "sliced": "2026-11-17T22:58:16Z"
+   },
+   "print_p1s": {
+    "time_h": 12.01,
+    "filament_g": 288.08,
+    "layers": 475,
+    "keys": 4
    }
   },
   {
@@ -4465,8 +4657,9 @@
    "files": {
     "3mf": "E383_N5465.3mf",
     "png": "E383_N5465.png",
-    "ready3mf": "E383_N5465_P1S_ready.3mf",
-    "preview": "preview/E383_N5465.glb"
+    "ready3mf": "E383_N5465_H2S_ready.3mf",
+    "preview": "preview/E383_N5465.glb",
+    "ready3mf_p1s": "E383_N5465_P1S_ready.3mf"
    },
    "datum_m": 231.0,
    "z_mm": {
@@ -4512,10 +4705,11 @@
    },
    "buildings": [],
    "print": {
-    "time_h": 12.23,
-    "filament_g": 257.58,
+    "time_h": 12.14,
+    "filament_g": 257.47,
     "layers": 397,
-    "keys": 2
+    "keys": 2,
+    "printer": "Bambu Lab H2S 0.4 nozzle"
    },
    "keys": 2,
    "previewTriangles": 93456,
@@ -4569,6 +4763,12 @@
     },
     "filament": "Bambu PETG Basic @BBL X1C",
     "sliced": "2026-11-17T22:58:36Z"
+   },
+   "print_p1s": {
+    "time_h": 12.23,
+    "filament_g": 257.58,
+    "layers": 397,
+    "keys": 2
    }
   },
   {
@@ -4613,8 +4813,9 @@
    "files": {
     "3mf": "E381_N5464.5.3mf",
     "png": "E381_N5464.5.png",
-    "ready3mf": "E381_N5464.5_P1S_ready.3mf",
-    "preview": "preview/E381_N5464.5.glb"
+    "ready3mf": "E381_N5464.5_H2S_ready.3mf",
+    "preview": "preview/E381_N5464.5.glb",
+    "ready3mf_p1s": "E381_N5464.5_P1S_ready.3mf"
    },
    "datum_m": 231.0,
    "z_mm": {
@@ -4660,10 +4861,11 @@
    },
    "buildings": [],
    "print": {
-    "time_h": 11.1,
-    "filament_g": 249.46,
+    "time_h": 10.94,
+    "filament_g": 249.42,
     "layers": 360,
-    "keys": 4
+    "keys": 4,
+    "printer": "Bambu Lab H2S 0.4 nozzle"
    },
    "keys": 4,
    "previewTriangles": 85224,
@@ -4717,6 +4919,12 @@
     },
     "filament": "Bambu PETG Basic @BBL X1C",
     "sliced": "2026-11-17T22:59:00Z"
+   },
+   "print_p1s": {
+    "time_h": 11.1,
+    "filament_g": 249.46,
+    "layers": 360,
+    "keys": 4
    }
   },
   {
@@ -4761,8 +4969,9 @@
    "files": {
     "3mf": "E381.5_N5464.5.3mf",
     "png": "E381.5_N5464.5.png",
-    "ready3mf": "E381.5_N5464.5_P1S_ready.3mf",
-    "preview": "preview/E381.5_N5464.5.glb"
+    "ready3mf": "E381.5_N5464.5_H2S_ready.3mf",
+    "preview": "preview/E381.5_N5464.5.glb",
+    "ready3mf_p1s": "E381.5_N5464.5_P1S_ready.3mf"
    },
    "datum_m": 231.0,
    "z_mm": {
@@ -4808,10 +5017,11 @@
    },
    "buildings": [],
    "print": {
-    "time_h": 12.41,
-    "filament_g": 259.32,
+    "time_h": 12.22,
+    "filament_g": 259.53,
     "layers": 384,
-    "keys": 4
+    "keys": 4,
+    "printer": "Bambu Lab H2S 0.4 nozzle"
    },
    "keys": 4,
    "previewTriangles": 93622,
@@ -4865,6 +5075,12 @@
     },
     "filament": "Bambu PETG Basic @BBL X1C",
     "sliced": "2026-11-17T22:59:31Z"
+   },
+   "print_p1s": {
+    "time_h": 12.41,
+    "filament_g": 259.32,
+    "layers": 384,
+    "keys": 4
    }
   },
   {
@@ -4909,8 +5125,9 @@
    "files": {
     "3mf": "E382_N5464.5.3mf",
     "png": "E382_N5464.5.png",
-    "ready3mf": "E382_N5464.5_P1S_ready.3mf",
-    "preview": "preview/E382_N5464.5.glb"
+    "ready3mf": "E382_N5464.5_H2S_ready.3mf",
+    "preview": "preview/E382_N5464.5.glb",
+    "ready3mf_p1s": "E382_N5464.5_P1S_ready.3mf"
    },
    "datum_m": 231.0,
    "z_mm": {
@@ -4956,10 +5173,11 @@
    },
    "buildings": [],
    "print": {
-    "time_h": 11.1,
-    "filament_g": 254.12,
+    "time_h": 10.95,
+    "filament_g": 254.48,
     "layers": 423,
-    "keys": 4
+    "keys": 4,
+    "printer": "Bambu Lab H2S 0.4 nozzle"
    },
    "keys": 4,
    "previewTriangles": 78668,
@@ -5013,6 +5231,12 @@
     },
     "filament": "Bambu PETG Basic @BBL X1C",
     "sliced": "2026-11-17T22:59:49Z"
+   },
+   "print_p1s": {
+    "time_h": 11.1,
+    "filament_g": 254.12,
+    "layers": 423,
+    "keys": 4
    }
   },
   {
@@ -5057,8 +5281,9 @@
    "files": {
     "3mf": "E382.5_N5464.5.3mf",
     "png": "E382.5_N5464.5.png",
-    "ready3mf": "E382.5_N5464.5_P1S_ready.3mf",
-    "preview": "preview/E382.5_N5464.5.glb"
+    "ready3mf": "E382.5_N5464.5_H2S_ready.3mf",
+    "preview": "preview/E382.5_N5464.5.glb",
+    "ready3mf_p1s": "E382.5_N5464.5_P1S_ready.3mf"
    },
    "datum_m": 231.0,
    "z_mm": {
@@ -5194,10 +5419,11 @@
     }
    ],
    "print": {
-    "time_h": 12.54,
-    "filament_g": 259.67,
+    "time_h": 12.53,
+    "filament_g": 260.83,
     "layers": 395,
-    "keys": 4
+    "keys": 4,
+    "printer": "Bambu Lab H2S 0.4 nozzle"
    },
    "keys": 4,
    "previewTriangles": 103904,
@@ -5251,6 +5477,12 @@
     },
     "filament": "Bambu PETG Basic @BBL X1C",
     "sliced": "2026-11-17T23:00:20Z"
+   },
+   "print_p1s": {
+    "time_h": 12.54,
+    "filament_g": 259.67,
+    "layers": 395,
+    "keys": 4
    }
   },
   {
@@ -5295,8 +5527,9 @@
    "files": {
     "3mf": "E383_N5464.5.3mf",
     "png": "E383_N5464.5.png",
-    "ready3mf": "E383_N5464.5_P1S_ready.3mf",
-    "preview": "preview/E383_N5464.5.glb"
+    "ready3mf": "E383_N5464.5_H2S_ready.3mf",
+    "preview": "preview/E383_N5464.5.glb",
+    "ready3mf_p1s": "E383_N5464.5_P1S_ready.3mf"
    },
    "datum_m": 231.0,
    "z_mm": {
@@ -5362,10 +5595,11 @@
     }
    ],
    "print": {
-    "time_h": 11.04,
-    "filament_g": 231.93,
+    "time_h": 10.9,
+    "filament_g": 231.39,
     "layers": 285,
-    "keys": 2
+    "keys": 2,
+    "printer": "Bambu Lab H2S 0.4 nozzle"
    },
    "keys": 2,
    "previewTriangles": 98847,
@@ -5419,6 +5653,12 @@
     },
     "filament": "Bambu PETG Basic @BBL X1C",
     "sliced": "2026-11-17T23:01:15Z"
+   },
+   "print_p1s": {
+    "time_h": 11.04,
+    "filament_g": 231.93,
+    "layers": 285,
+    "keys": 2
    }
   }
  ],
@@ -5452,10 +5692,19 @@
  "totals": {
   "tiles": 30,
   "sliced": 30,
-  "time_h": 343.78,
-  "filament_g": 7706.1,
+  "time_h": 338.25,
+  "filament_g": 7708.7,
   "keys": 98,
-  "note": "sums of the real Bambu Studio CLI slices (null until every tile is sliced)"
+  "printer": "Bambu Lab H2S 0.4 nozzle",
+  "note": "sums of the Bambu Studio CLI slices for the Bambu Lab H2S (tools/make_h2s_ready.py)",
+  "keysPlate": {
+   "file": "keys/bowtie_keys_108x_H2S_ready.3mf",
+   "time_h": 1.78,
+   "filament_g": [
+    48.48
+   ],
+   "count": 108
+  }
  },
  "layoutUTM": {
   "origin": [
@@ -5488,22 +5737,11 @@
   "normals": "none — compute them (flat shading recommended for buildings)"
  },
  "bambu": {
-  "printer": "Bambu Lab P1S 0.4 nozzle",
-  "process": "0.20mm Standard @BBL X1C",
-  "filament": "Bambu PETG Basic @BBL X1C",
-  "colour": "#FFFFFF",
+  "printer": "Bambu Lab H2S 0.4 nozzle",
+  "process": "0.20mm Standard @BBL H2S",
+  "filament": "Bambu PETG Basic @BBL H2S",
   "bed": "Textured PEI Plate",
-  "overrides": {
-   "sparse_infill_pattern": "lightning",
-   "sparse_infill_density": "10%",
-   "wall_loops": "3",
-   "top_shell_layers": "6",
-   "top_shell_thickness": "1.2",
-   "enable_prime_tower": "0",
-   "enable_support": "0",
-   "brim_type": "no_brim"
-  },
-  "file": "<id>_P1S_ready.3mf (Bambu Studio project, every setting inside)"
+  "file": "<id>_H2S_ready.3mf (Bambu Studio project, every setting inside)"
  },
  "recon": {
   "source": "Rekonstruktion Schloss Karlsberg 1789 (Hypothese): Saar LiDAR Explorer, Zone schloss-karlsberg, Katalog v2",
@@ -5525,5 +5763,31 @@
   "withoutPrintGeometry": [],
   "clusters": 31,
   "turnedGrids": 54
+ },
+ "totals_p1s": {
+  "tiles": 30,
+  "sliced": 30,
+  "time_h": 343.78,
+  "filament_g": 7706.1,
+  "keys": 98,
+  "note": "sums of the real Bambu Studio CLI slices (null until every tile is sliced)"
+ },
+ "bambu_p1s": {
+  "printer": "Bambu Lab P1S 0.4 nozzle",
+  "process": "0.20mm Standard @BBL X1C",
+  "filament": "Bambu PETG Basic @BBL X1C",
+  "colour": "#FFFFFF",
+  "bed": "Textured PEI Plate",
+  "overrides": {
+   "sparse_infill_pattern": "lightning",
+   "sparse_infill_density": "10%",
+   "wall_loops": "3",
+   "top_shell_layers": "6",
+   "top_shell_thickness": "1.2",
+   "enable_prime_tower": "0",
+   "enable_support": "0",
+   "brim_type": "no_brim"
+  },
+  "file": "<id>_P1S_ready.3mf (Bambu Studio project, every setting inside)"
  }
 }

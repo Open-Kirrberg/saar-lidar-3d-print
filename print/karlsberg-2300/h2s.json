@@ -18,7 +18,7 @@
       ],
       "time_h": 11.29,
       "filament_g": [
-        292.73
+        292.63
       ],
       "layers": 469,
       "filament_changes": 0,
@@ -38,7 +38,7 @@
         "top_shell_thickness",
         "wall_loops"
       ],
-      "sliced": "2026-12-04T13:11:44Z"
+      "sliced": "2026-12-04T13:46:01Z"
     },
     "E381.5_N5464.5": {
       "file": "E381.5_N5464.5_H2S_ready.3mf",
@@ -1112,7 +1112,46 @@
         "wall_loops"
       ],
       "sliced": "2026-12-04T13:13:06Z"
+    },
+    "keys": {
+      "file": "keys/bowtie_keys_108x_H2S_ready.3mf",
+      "size_mm": [
+        276.7,
+        190.0,
+        1.9
+      ],
+      "plate_xy_mm": [
+        31.65,
+        65.02,
+        308.35,
+        254.98
+      ],
+      "count": 108,
+      "time_h": 1.78,
+      "filament_g": [
+        48.48
+      ],
+      "layers": 9,
+      "filament_changes": 0,
+      "warning": "",
+      "slice_s": 1,
+      "filaments": [
+        "Bambu PETG Basic @BBL H2S"
+      ],
+      "colours": [
+        "#FFFFFF"
+      ],
+      "changedFromStock": [
+        "enable_prime_tower",
+        "sparse_infill_density",
+        "sparse_infill_pattern",
+        "top_shell_layers",
+        "top_shell_thickness",
+        "wall_loops"
+      ],
+      "sliced": "2026-12-04T13:46:03Z"
     }
   },
-  "bambuStudio": "02.08.02.61"
+  "bambuStudio": "02.08.02.61",
+  "filament": "Bambu PETG Basic @BBL H2S"
 }

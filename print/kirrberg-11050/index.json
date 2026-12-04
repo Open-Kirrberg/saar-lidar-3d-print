@@ -145,7 +145,8 @@
    ],
    "files": {
     "3mf": "E380.3_N5461.25.3mf",
-    "png": "E380.3_N5461.25.png"
+    "png": "E380.3_N5461.25.png",
+    "ready3mf": "E380.3_N5461.25_H2S_ready.3mf"
    },
    "datum_m": 230.0,
    "z_mm": {
@@ -244,6 +245,13 @@
     "simplify": 9.0,
     "mesh": 0.3,
     "write": 0.7
+   },
+   "print": {
+    "time_h": 8.12,
+    "filament_g": 194.1,
+    "layers": 113,
+    "keys": null,
+    "printer": "Bambu Lab H2S 0.4 nozzle"
    }
   }
  ],
@@ -273,5 +281,21 @@
  },
  "setDatum_m": {
   "kirrberg": 230.0
+ },
+ "totals": {
+  "tiles": 1,
+  "sliced": 1,
+  "time_h": 8.12,
+  "filament_g": 194.1,
+  "keys": 0,
+  "printer": "Bambu Lab H2S 0.4 nozzle",
+  "note": "sums of the Bambu Studio CLI slices for the Bambu Lab H2S (tools/make_h2s_ready.py)"
+ },
+ "bambu": {
+  "printer": "Bambu Lab H2S 0.4 nozzle",
+  "process": "0.20mm Standard @BBL H2S",
+  "filament": "Bambu PLA Basic @BBL H2S",
+  "bed": "Textured PEI Plate",
+  "file": "<id>_H2S_ready.3mf (Bambu Studio project, every setting inside)"
  }
 }

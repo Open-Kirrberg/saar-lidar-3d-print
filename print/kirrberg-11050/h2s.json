@@ -1,0 +1,46 @@
+{
+  "printer": "Bambu Lab H2S 0.4 nozzle",
+  "process": "0.20mm Standard @BBL H2S",
+  "bed": "Textured PEI Plate",
+  "files": {
+    "E380.3_N5461.25": {
+      "file": "E380.3_N5461.25_H2S_ready.3mf",
+      "size_mm": [
+        217.2,
+        217.2,
+        22.7
+      ],
+      "plate_xy_mm": [
+        61.4,
+        51.4,
+        278.6,
+        268.6
+      ],
+      "time_h": 8.12,
+      "filament_g": [
+        194.1
+      ],
+      "layers": 113,
+      "filament_changes": 0,
+      "warning": "",
+      "slice_s": 13,
+      "filaments": [
+        "Bambu PLA Basic @BBL H2S"
+      ],
+      "colours": [
+        "#FFFFFF"
+      ],
+      "changedFromStock": [
+        "enable_prime_tower",
+        "sparse_infill_density",
+        "sparse_infill_pattern",
+        "top_shell_layers",
+        "top_shell_thickness",
+        "wall_loops"
+      ],
+      "sliced": "2026-12-04T13:46:18Z"
+    }
+  },
+  "filament": "Bambu PLA Basic @BBL H2S",
+  "bambuStudio": "02.08.02.61"
+}

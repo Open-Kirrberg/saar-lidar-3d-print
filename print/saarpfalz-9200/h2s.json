@@ -1,0 +1,528 @@
+{
+  "printer": "Bambu Lab H2S 0.4 nozzle",
+  "process": "0.20mm Standard @BBL H2S",
+  "bed": "Textured PEI Plate",
+  "files": {
+    "E382_N5466": {
+      "file": "E382_N5466_H2S_ready.3mf",
+      "size_mm": [
+        217.4,
+        217.4,
+        43.7
+      ],
+      "plate_xy_mm": [
+        61.3,
+        51.3,
+        278.7,
+        268.7
+      ],
+      "time_h": 9.0,
+      "filament_g": [
+        237.31
+      ],
+      "layers": 218,
+      "filament_changes": 0,
+      "warning": "",
+      "slice_s": 12,
+      "filaments": [
+        "Bambu PLA Basic @BBL H2S"
+      ],
+      "colours": [
+        "#FFFFFF"
+      ],
+      "changedFromStock": [
+        "enable_prime_tower",
+        "sparse_infill_density",
+        "sparse_infill_pattern",
+        "top_shell_layers",
+        "top_shell_thickness",
+        "wall_loops"
+      ],
+      "sliced": "2026-12-04T13:46:33Z"
+    },
+    "keys": {
+      "file": "keys/bowtie_keys_40x_H2S_ready.3mf",
+      "size_mm": [
+        276.7,
+        72.4,
+        1.9
+      ],
+      "plate_xy_mm": [
+        31.65,
+        123.81,
+        308.35,
+        196.19
+      ],
+      "count": 40,
+      "time_h": 0.71,
+      "filament_g": [
+        18.71
+      ],
+      "layers": 9,
+      "filament_changes": 0,
+      "warning": "",
+      "slice_s": 1,
+      "filaments": [
+        "Bambu PLA Basic @BBL H2S"
+      ],
+      "colours": [
+        "#FFFFFF"
+      ],
+      "changedFromStock": [
+        "enable_prime_tower",
+        "sparse_infill_density",
+        "sparse_infill_pattern",
+        "top_shell_layers",
+        "top_shell_thickness",
+        "wall_loops"
+      ],
+      "sliced": "2026-12-04T13:46:34Z"
+    },
+    "E378_N5466": {
+      "file": "E378_N5466_H2S_ready.3mf",
+      "size_mm": [
+        217.4,
+        217.4,
+        29.8
+      ],
+      "plate_xy_mm": [
+        61.3,
+        51.3,
+        278.7,
+        268.7
+      ],
+      "time_h": 7.84,
+      "filament_g": [
+        199.58
+      ],
+      "layers": 149,
+      "filament_changes": 0,
+      "warning": "",
+      "slice_s": 13,
+      "filaments": [
+        "Bambu PLA Basic @BBL H2S"
+      ],
+      "colours": [
+        "#FFFFFF"
+      ],
+      "changedFromStock": [
+        "enable_prime_tower",
+        "sparse_infill_density",
+        "sparse_infill_pattern",
+        "top_shell_layers",
+        "top_shell_thickness",
+        "wall_loops"
+      ],
+      "sliced": "2026-12-04T13:47:53Z"
+    },
+    "E380_N5466": {
+      "file": "E380_N5466_H2S_ready.3mf",
+      "size_mm": [
+        217.4,
+        217.4,
+        36.4
+      ],
+      "plate_xy_mm": [
+        61.3,
+        51.3,
+        278.7,
+        268.7
+      ],
+      "time_h": 7.92,
+      "filament_g": [
+        207.07
+      ],
+      "layers": 181,
+      "filament_changes": 0,
+      "warning": "",
+      "slice_s": 10,
+      "filaments": [
+        "Bambu PLA Basic @BBL H2S"
+      ],
+      "colours": [
+        "#FFFFFF"
+      ],
+      "changedFromStock": [
+        "enable_prime_tower",
+        "sparse_infill_density",
+        "sparse_infill_pattern",
+        "top_shell_layers",
+        "top_shell_thickness",
+        "wall_loops"
+      ],
+      "sliced": "2026-12-04T13:48:05Z"
+    },
+    "E378_N5464": {
+      "file": "E378_N5464_H2S_ready.3mf",
+      "size_mm": [
+        217.4,
+        217.4,
+        41.7
+      ],
+      "plate_xy_mm": [
+        61.3,
+        51.3,
+        278.7,
+        268.7
+      ],
+      "time_h": 8.93,
+      "filament_g": [
+        205.41
+      ],
+      "layers": 209,
+      "filament_changes": 0,
+      "warning": "",
+      "slice_s": 15,
+      "filaments": [
+        "Bambu PLA Basic @BBL H2S"
+      ],
+      "colours": [
+        "#FFFFFF"
+      ],
+      "changedFromStock": [
+        "enable_prime_tower",
+        "sparse_infill_density",
+        "sparse_infill_pattern",
+        "top_shell_layers",
+        "top_shell_thickness",
+        "wall_loops"
+      ],
+      "sliced": "2026-12-04T13:48:24Z"
+    },
+    "E380_N5464": {
+      "file": "E380_N5464_H2S_ready.3mf",
+      "size_mm": [
+        217.4,
+        217.4,
+        39.4
+      ],
+      "plate_xy_mm": [
+        61.3,
+        51.3,
+        278.7,
+        268.7
+      ],
+      "time_h": 8.09,
+      "filament_g": [
+        214.77
+      ],
+      "layers": 196,
+      "filament_changes": 0,
+      "warning": "",
+      "slice_s": 10,
+      "filaments": [
+        "Bambu PLA Basic @BBL H2S"
+      ],
+      "colours": [
+        "#FFFFFF"
+      ],
+      "changedFromStock": [
+        "enable_prime_tower",
+        "sparse_infill_density",
+        "sparse_infill_pattern",
+        "top_shell_layers",
+        "top_shell_thickness",
+        "wall_loops"
+      ],
+      "sliced": "2026-12-04T13:48:36Z"
+    },
+    "E382_N5464": {
+      "file": "E382_N5464_H2S_ready.3mf",
+      "size_mm": [
+        217.4,
+        217.4,
+        44.6
+      ],
+      "plate_xy_mm": [
+        61.3,
+        51.3,
+        278.7,
+        268.7
+      ],
+      "time_h": 8.66,
+      "filament_g": [
+        233.45
+      ],
+      "layers": 223,
+      "filament_changes": 0,
+      "warning": "",
+      "slice_s": 11,
+      "filaments": [
+        "Bambu PLA Basic @BBL H2S"
+      ],
+      "colours": [
+        "#FFFFFF"
+      ],
+      "changedFromStock": [
+        "enable_prime_tower",
+        "sparse_infill_density",
+        "sparse_infill_pattern",
+        "top_shell_layers",
+        "top_shell_thickness",
+        "wall_loops"
+      ],
+      "sliced": "2026-12-04T13:48:49Z"
+    },
+    "E376_N5462": {
+      "file": "E376_N5462_H2S_ready.3mf",
+      "size_mm": [
+        217.4,
+        217.4,
+        20.9
+      ],
+      "plate_xy_mm": [
+        61.3,
+        51.3,
+        278.7,
+        268.7
+      ],
+      "time_h": 6.1,
+      "filament_g": [
+        178.57
+      ],
+      "layers": 104,
+      "filament_changes": 0,
+      "warning": "",
+      "slice_s": 8,
+      "filaments": [
+        "Bambu PLA Basic @BBL H2S"
+      ],
+      "colours": [
+        "#FFFFFF"
+      ],
+      "changedFromStock": [
+        "enable_prime_tower",
+        "sparse_infill_density",
+        "sparse_infill_pattern",
+        "top_shell_layers",
+        "top_shell_thickness",
+        "wall_loops"
+      ],
+      "sliced": "2026-12-04T13:49:00Z"
+    },
+    "E378_N5462": {
+      "file": "E378_N5462_H2S_ready.3mf",
+      "size_mm": [
+        217.4,
+        217.4,
+        40.5
+      ],
+      "plate_xy_mm": [
+        61.3,
+        51.3,
+        278.7,
+        268.7
+      ],
+      "time_h": 8.65,
+      "filament_g": [
+        208.93
+      ],
+      "layers": 202,
+      "filament_changes": 0,
+      "warning": "",
+      "slice_s": 13,
+      "filaments": [
+        "Bambu PLA Basic @BBL H2S"
+      ],
+      "colours": [
+        "#FFFFFF"
+      ],
+      "changedFromStock": [
+        "enable_prime_tower",
+        "sparse_infill_density",
+        "sparse_infill_pattern",
+        "top_shell_layers",
+        "top_shell_thickness",
+        "wall_loops"
+      ],
+      "sliced": "2026-12-04T13:49:16Z"
+    },
+    "E380_N5462": {
+      "file": "E380_N5462_H2S_ready.3mf",
+      "size_mm": [
+        217.4,
+        217.4,
+        40.0
+      ],
+      "plate_xy_mm": [
+        61.3,
+        51.3,
+        278.7,
+        268.7
+      ],
+      "time_h": 9.22,
+      "filament_g": [
+        223.59
+      ],
+      "layers": 200,
+      "filament_changes": 0,
+      "warning": "",
+      "slice_s": 15,
+      "filaments": [
+        "Bambu PLA Basic @BBL H2S"
+      ],
+      "colours": [
+        "#FFFFFF"
+      ],
+      "changedFromStock": [
+        "enable_prime_tower",
+        "sparse_infill_density",
+        "sparse_infill_pattern",
+        "top_shell_layers",
+        "top_shell_thickness",
+        "wall_loops"
+      ],
+      "sliced": "2026-12-04T13:49:34Z"
+    },
+    "E382_N5462": {
+      "file": "E382_N5462_H2S_ready.3mf",
+      "size_mm": [
+        217.4,
+        217.4,
+        48.8
+      ],
+      "plate_xy_mm": [
+        61.3,
+        51.3,
+        278.7,
+        268.7
+      ],
+      "time_h": 9.01,
+      "filament_g": [
+        235.34
+      ],
+      "layers": 244,
+      "filament_changes": 0,
+      "warning": "",
+      "slice_s": 11,
+      "filaments": [
+        "Bambu PLA Basic @BBL H2S"
+      ],
+      "colours": [
+        "#FFFFFF"
+      ],
+      "changedFromStock": [
+        "enable_prime_tower",
+        "sparse_infill_density",
+        "sparse_infill_pattern",
+        "top_shell_layers",
+        "top_shell_thickness",
+        "wall_loops"
+      ],
+      "sliced": "2026-12-04T13:49:47Z"
+    },
+    "E378_N5460": {
+      "file": "E378_N5460_H2S_ready.3mf",
+      "size_mm": [
+        217.4,
+        217.4,
+        43.8
+      ],
+      "plate_xy_mm": [
+        61.3,
+        51.3,
+        278.7,
+        268.7
+      ],
+      "time_h": 8.77,
+      "filament_g": [
+        227.22
+      ],
+      "layers": 219,
+      "filament_changes": 0,
+      "warning": "",
+      "slice_s": 13,
+      "filaments": [
+        "Bambu PLA Basic @BBL H2S"
+      ],
+      "colours": [
+        "#FFFFFF"
+      ],
+      "changedFromStock": [
+        "enable_prime_tower",
+        "sparse_infill_density",
+        "sparse_infill_pattern",
+        "top_shell_layers",
+        "top_shell_thickness",
+        "wall_loops"
+      ],
+      "sliced": "2026-12-04T13:50:03Z"
+    },
+    "E380_N5460": {
+      "file": "E380_N5460_H2S_ready.3mf",
+      "size_mm": [
+        217.4,
+        217.4,
+        47.7
+      ],
+      "plate_xy_mm": [
+        61.3,
+        51.3,
+        278.7,
+        268.7
+      ],
+      "time_h": 8.94,
+      "filament_g": [
+        238.62
+      ],
+      "layers": 238,
+      "filament_changes": 0,
+      "warning": "",
+      "slice_s": 13,
+      "filaments": [
+        "Bambu PLA Basic @BBL H2S"
+      ],
+      "colours": [
+        "#FFFFFF"
+      ],
+      "changedFromStock": [
+        "enable_prime_tower",
+        "sparse_infill_density",
+        "sparse_infill_pattern",
+        "top_shell_layers",
+        "top_shell_thickness",
+        "wall_loops"
+      ],
+      "sliced": "2026-12-04T13:50:18Z"
+    },
+    "E382_N5460": {
+      "file": "E382_N5460_H2S_ready.3mf",
+      "size_mm": [
+        217.4,
+        217.4,
+        47.3
+      ],
+      "plate_xy_mm": [
+        61.3,
+        51.3,
+        278.7,
+        268.7
+      ],
+      "time_h": 9.0,
+      "filament_g": [
+        242.64
+      ],
+      "layers": 237,
+      "filament_changes": 0,
+      "warning": "",
+      "slice_s": 11,
+      "filaments": [
+        "Bambu PLA Basic @BBL H2S"
+      ],
+      "colours": [
+        "#FFFFFF"
+      ],
+      "changedFromStock": [
+        "enable_prime_tower",
+        "sparse_infill_density",
+        "sparse_infill_pattern",
+        "top_shell_layers",
+        "top_shell_thickness",
+        "wall_loops"
+      ],
+      "sliced": "2026-12-04T13:50:31Z"
+    }
+  },
+  "filament": "Bambu PLA Basic @BBL H2S",
+  "bambuStudio": "02.08.02.61"
+}

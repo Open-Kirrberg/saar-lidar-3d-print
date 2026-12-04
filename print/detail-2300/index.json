@@ -151,7 +151,8 @@
    ],
    "files": {
     "3mf": "E382_N5466.3mf",
-    "png": "E382_N5466.png"
+    "png": "E382_N5466.png",
+    "ready3mf": "E382_N5466_H2S_ready.3mf"
    },
    "datum_m": 274.0,
    "z_mm": {
@@ -221,6 +222,13 @@
     "simplify": 7.5,
     "mesh": 0.3,
     "write": 0.6
+   },
+   "print": {
+    "time_h": 8.17,
+    "filament_g": 251.42,
+    "layers": 290,
+    "keys": null,
+    "printer": "Bambu Lab H2S 0.4 nozzle"
    }
   },
   {
@@ -261,7 +269,8 @@
    ],
    "files": {
     "3mf": "E382_N5465.5.3mf",
-    "png": "E382_N5465.5.png"
+    "png": "E382_N5465.5.png",
+    "ready3mf": "E382_N5465.5_H2S_ready.3mf"
    },
    "datum_m": 274.0,
    "z_mm": {
@@ -331,6 +340,13 @@
     "simplify": 9.0,
     "mesh": 0.4,
     "write": 0.9
+   },
+   "print": {
+    "time_h": 9.07,
+    "filament_g": 263.17,
+    "layers": 320,
+    "keys": null,
+    "printer": "Bambu Lab H2S 0.4 nozzle"
    }
   },
   {
@@ -371,7 +387,8 @@
    ],
    "files": {
     "3mf": "E381.5_N5463.5.3mf",
-    "png": "E381.5_N5463.5.png"
+    "png": "E381.5_N5463.5.png",
+    "ready3mf": "E381.5_N5463.5_H2S_ready.3mf"
    },
    "datum_m": 238.0,
    "z_mm": {
@@ -441,6 +458,13 @@
     "simplify": 9.3,
     "mesh": 0.3,
     "write": 0.7
+   },
+   "print": {
+    "time_h": 6.39,
+    "filament_g": 189.15,
+    "layers": 139,
+    "keys": null,
+    "printer": "Bambu Lab H2S 0.4 nozzle"
    }
   },
   {
@@ -481,7 +505,8 @@
    ],
    "files": {
     "3mf": "E382_N5463.5.3mf",
-    "png": "E382_N5463.5.png"
+    "png": "E382_N5463.5.png",
+    "ready3mf": "E382_N5463.5_H2S_ready.3mf"
    },
    "datum_m": 238.0,
    "z_mm": {
@@ -551,6 +576,13 @@
     "simplify": 10.5,
     "mesh": 0.4,
     "write": 0.8
+   },
+   "print": {
+    "time_h": 7.38,
+    "filament_g": 197.5,
+    "layers": 252,
+    "keys": null,
+    "printer": "Bambu Lab H2S 0.4 nozzle"
    }
   },
   {
@@ -591,7 +623,8 @@
    ],
    "files": {
     "3mf": "E381.5_N5463.3mf",
-    "png": "E381.5_N5463.png"
+    "png": "E381.5_N5463.png",
+    "ready3mf": "E381.5_N5463_H2S_ready.3mf"
    },
    "datum_m": 238.0,
    "z_mm": {
@@ -662,6 +695,13 @@
     "simplify": 12.0,
     "mesh": 0.5,
     "write": 0.8
+   },
+   "print": {
+    "time_h": 9.63,
+    "filament_g": 220.5,
+    "layers": 185,
+    "keys": null,
+    "printer": "Bambu Lab H2S 0.4 nozzle"
    }
   },
   {
@@ -702,7 +742,8 @@
    ],
    "files": {
     "3mf": "E382_N5463.3mf",
-    "png": "E382_N5463.png"
+    "png": "E382_N5463.png",
+    "ready3mf": "E382_N5463_H2S_ready.3mf"
    },
    "datum_m": 238.0,
    "z_mm": {
@@ -773,6 +814,13 @@
     "simplify": 10.6,
     "mesh": 0.5,
     "write": 0.8
+   },
+   "print": {
+    "time_h": 9.13,
+    "filament_g": 230.05,
+    "layers": 280,
+    "keys": null,
+    "printer": "Bambu Lab H2S 0.4 nozzle"
    }
   }
  ],
@@ -803,5 +851,29 @@
  "setDatum_m": {
   "karlsberg": 274.0,
   "merburg": 238.0
+ },
+ "totals": {
+  "tiles": 6,
+  "sliced": 6,
+  "time_h": 49.77,
+  "filament_g": 1351.8,
+  "keys": 10,
+  "printer": "Bambu Lab H2S 0.4 nozzle",
+  "note": "sums of the Bambu Studio CLI slices for the Bambu Lab H2S (tools/make_h2s_ready.py)",
+  "keysPlate": {
+   "file": "keys/bowtie_keys_14x_H2S_ready.3mf",
+   "time_h": 0.31,
+   "filament_g": [
+    6.59
+   ],
+   "count": 14
+  }
+ },
+ "bambu": {
+  "printer": "Bambu Lab H2S 0.4 nozzle",
+  "process": "0.20mm Standard @BBL H2S",
+  "filament": "Bambu PLA Basic @BBL H2S",
+  "bed": "Textured PEI Plate",
+  "file": "<id>_H2S_ready.3mf (Bambu Studio project, every setting inside)"
  }
 }

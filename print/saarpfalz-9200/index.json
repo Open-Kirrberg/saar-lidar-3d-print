@@ -158,7 +158,8 @@
    ],
    "files": {
     "3mf": "E378_N5466.3mf",
-    "png": "E378_N5466.png"
+    "png": "E378_N5466.png",
+    "ready3mf": "E378_N5466_H2S_ready.3mf"
    },
    "datum_m": 180.0,
    "z_mm": {
@@ -253,6 +254,13 @@
     "simplify": 14.2,
     "mesh": 0.5,
     "write": 1.0
+   },
+   "print": {
+    "time_h": 7.84,
+    "filament_g": 199.58,
+    "layers": 149,
+    "keys": null,
+    "printer": "Bambu Lab H2S 0.4 nozzle"
    }
   },
   {
@@ -293,7 +301,8 @@
    ],
    "files": {
     "3mf": "E380_N5466.3mf",
-    "png": "E380_N5466.png"
+    "png": "E380_N5466.png",
+    "ready3mf": "E380_N5466_H2S_ready.3mf"
    },
    "datum_m": 180.0,
    "z_mm": {
@@ -391,6 +400,13 @@
     "simplify": 12.8,
     "mesh": 0.4,
     "write": 0.9
+   },
+   "print": {
+    "time_h": 7.92,
+    "filament_g": 207.07,
+    "layers": 181,
+    "keys": null,
+    "printer": "Bambu Lab H2S 0.4 nozzle"
    }
   },
   {
@@ -431,7 +447,8 @@
    ],
    "files": {
     "3mf": "E382_N5466.3mf",
-    "png": "E382_N5466.png"
+    "png": "E382_N5466.png",
+    "ready3mf": "E382_N5466_H2S_ready.3mf"
    },
    "datum_m": 180.0,
    "z_mm": {
@@ -533,6 +550,13 @@
     "simplify": 12.1,
     "mesh": 0.4,
     "write": 0.9
+   },
+   "print": {
+    "time_h": 9.0,
+    "filament_g": 237.31,
+    "layers": 218,
+    "keys": null,
+    "printer": "Bambu Lab H2S 0.4 nozzle"
    }
   },
   {
@@ -573,7 +597,8 @@
    ],
    "files": {
     "3mf": "E378_N5464.3mf",
-    "png": "E378_N5464.png"
+    "png": "E378_N5464.png",
+    "ready3mf": "E378_N5464_H2S_ready.3mf"
    },
    "datum_m": 180.0,
    "z_mm": {
@@ -666,6 +691,13 @@
     "simplify": 18.6,
     "mesh": 0.6,
     "write": 1.0
+   },
+   "print": {
+    "time_h": 8.93,
+    "filament_g": 205.41,
+    "layers": 209,
+    "keys": null,
+    "printer": "Bambu Lab H2S 0.4 nozzle"
    }
   },
   {
@@ -706,7 +738,8 @@
    ],
    "files": {
     "3mf": "E380_N5464.3mf",
-    "png": "E380_N5464.png"
+    "png": "E380_N5464.png",
+    "ready3mf": "E380_N5464_H2S_ready.3mf"
    },
    "datum_m": 180.0,
    "z_mm": {
@@ -803,6 +836,13 @@
     "simplify": 12.9,
     "mesh": 0.4,
     "write": 0.8
+   },
+   "print": {
+    "time_h": 8.09,
+    "filament_g": 214.77,
+    "layers": 196,
+    "keys": null,
+    "printer": "Bambu Lab H2S 0.4 nozzle"
    }
   },
   {
@@ -843,7 +883,8 @@
    ],
    "files": {
     "3mf": "E382_N5464.3mf",
-    "png": "E382_N5464.png"
+    "png": "E382_N5464.png",
+    "ready3mf": "E382_N5464_H2S_ready.3mf"
    },
    "datum_m": 180.0,
    "z_mm": {
@@ -941,6 +982,13 @@
     "simplify": 12.5,
     "mesh": 0.4,
     "write": 0.8
+   },
+   "print": {
+    "time_h": 8.66,
+    "filament_g": 233.45,
+    "layers": 223,
+    "keys": null,
+    "printer": "Bambu Lab H2S 0.4 nozzle"
    }
   },
   {
@@ -981,7 +1029,8 @@
    ],
    "files": {
     "3mf": "E376_N5462.3mf",
-    "png": "E376_N5462.png"
+    "png": "E376_N5462.png",
+    "ready3mf": "E376_N5462_H2S_ready.3mf"
    },
    "datum_m": 180.0,
    "z_mm": {
@@ -1076,6 +1125,13 @@
     "simplify": 10.0,
     "mesh": 0.3,
     "write": 0.8
+   },
+   "print": {
+    "time_h": 6.1,
+    "filament_g": 178.57,
+    "layers": 104,
+    "keys": null,
+    "printer": "Bambu Lab H2S 0.4 nozzle"
    }
   },
   {
@@ -1116,7 +1172,8 @@
    ],
    "files": {
     "3mf": "E378_N5462.3mf",
-    "png": "E378_N5462.png"
+    "png": "E378_N5462.png",
+    "ready3mf": "E378_N5462_H2S_ready.3mf"
    },
    "datum_m": 180.0,
    "z_mm": {
@@ -1212,6 +1269,13 @@
     "simplify": 19.0,
     "mesh": 0.6,
     "write": 1.1
+   },
+   "print": {
+    "time_h": 8.65,
+    "filament_g": 208.93,
+    "layers": 202,
+    "keys": null,
+    "printer": "Bambu Lab H2S 0.4 nozzle"
    }
   },
   {
@@ -1252,7 +1316,8 @@
    ],
    "files": {
     "3mf": "E380_N5462.3mf",
-    "png": "E380_N5462.png"
+    "png": "E380_N5462.png",
+    "ready3mf": "E380_N5462_H2S_ready.3mf"
    },
    "datum_m": 180.0,
    "z_mm": {
@@ -1351,6 +1416,13 @@
     "simplify": 18.9,
     "mesh": 0.6,
     "write": 1.2
+   },
+   "print": {
+    "time_h": 9.22,
+    "filament_g": 223.59,
+    "layers": 200,
+    "keys": null,
+    "printer": "Bambu Lab H2S 0.4 nozzle"
    }
   },
   {
@@ -1391,7 +1463,8 @@
    ],
    "files": {
     "3mf": "E382_N5462.3mf",
-    "png": "E382_N5462.png"
+    "png": "E382_N5462.png",
+    "ready3mf": "E382_N5462_H2S_ready.3mf"
    },
    "datum_m": 180.0,
    "z_mm": {
@@ -1488,6 +1561,13 @@
     "simplify": 16.0,
     "mesh": 0.5,
     "write": 1.1
+   },
+   "print": {
+    "time_h": 9.01,
+    "filament_g": 235.34,
+    "layers": 244,
+    "keys": null,
+    "printer": "Bambu Lab H2S 0.4 nozzle"
    }
   },
   {
@@ -1528,7 +1608,8 @@
    ],
    "files": {
     "3mf": "E378_N5460.3mf",
-    "png": "E378_N5460.png"
+    "png": "E378_N5460.png",
+    "ready3mf": "E378_N5460_H2S_ready.3mf"
    },
    "datum_m": 180.0,
    "z_mm": {
@@ -1626,6 +1707,13 @@
     "simplify": 13.2,
     "mesh": 0.5,
     "write": 0.9
+   },
+   "print": {
+    "time_h": 8.77,
+    "filament_g": 227.22,
+    "layers": 219,
+    "keys": null,
+    "printer": "Bambu Lab H2S 0.4 nozzle"
    }
   },
   {
@@ -1666,7 +1754,8 @@
    ],
    "files": {
     "3mf": "E380_N5460.3mf",
-    "png": "E380_N5460.png"
+    "png": "E380_N5460.png",
+    "ready3mf": "E380_N5460_H2S_ready.3mf"
    },
    "datum_m": 180.0,
    "z_mm": {
@@ -1767,6 +1856,13 @@
     "simplify": 11.3,
     "mesh": 0.4,
     "write": 0.8
+   },
+   "print": {
+    "time_h": 8.94,
+    "filament_g": 238.62,
+    "layers": 238,
+    "keys": null,
+    "printer": "Bambu Lab H2S 0.4 nozzle"
    }
   },
   {
@@ -1807,7 +1903,8 @@
    ],
    "files": {
     "3mf": "E382_N5460.3mf",
-    "png": "E382_N5460.png"
+    "png": "E382_N5460.png",
+    "ready3mf": "E382_N5460_H2S_ready.3mf"
    },
    "datum_m": 180.0,
    "z_mm": {
@@ -1901,6 +1998,13 @@
     "simplify": 10.7,
     "mesh": 0.6,
     "write": 0.9
+   },
+   "print": {
+    "time_h": 9.0,
+    "filament_g": 242.64,
+    "layers": 237,
+    "keys": null,
+    "printer": "Bambu Lab H2S 0.4 nozzle"
    }
   }
  ],
@@ -1927,5 +2031,29 @@
   },
   "inFile": false,
   "note_de": "Filament sparen: in Bambu Studio unter Prozess → Stärke Füllmuster „Blitz“, Fülldichte 10 %, Wandlinien 3, Obere Schalenschichten 6 (Dicke der oberen Schale 1,2 mm) – spart ≈ 24–55 % Filament (dicke Kacheln am meisten), Druckzeit etwa gleich bis ≈ 22 % kürzer als mit dem Standardprozess. Das Modell bleibt gleich; die 3MF kann diese Einstellungen nicht mitbringen – einmal als eigenes Prozessprofil speichern."
+ },
+ "totals": {
+  "tiles": 13,
+  "sliced": 13,
+  "time_h": 110.13,
+  "filament_g": 2852.5,
+  "keys": 36,
+  "printer": "Bambu Lab H2S 0.4 nozzle",
+  "note": "sums of the Bambu Studio CLI slices for the Bambu Lab H2S (tools/make_h2s_ready.py)",
+  "keysPlate": {
+   "file": "keys/bowtie_keys_40x_H2S_ready.3mf",
+   "time_h": 0.71,
+   "filament_g": [
+    18.71
+   ],
+   "count": 40
+  }
+ },
+ "bambu": {
+  "printer": "Bambu Lab H2S 0.4 nozzle",
+  "process": "0.20mm Standard @BBL H2S",
+  "filament": "Bambu PLA Basic @BBL H2S",
+  "bed": "Textured PEI Plate",
+  "file": "<id>_H2S_ready.3mf (Bambu Studio project, every setting inside)"
  }
 }

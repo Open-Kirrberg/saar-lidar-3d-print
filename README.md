@@ -1,5 +1,9 @@
 # Saar LiDAR – 3D print files (Schloss Karlsberg and surroundings)
 
+> **🖨️ Print Factory (Bambu Lab H2S): start here → [DRUCKANLEITUNG_H2S.md](DRUCKANLEITUNG_H2S.md)**
+> Was gedruckt wird, in welcher Reihenfolge, welche Datei, wie lange und wie viel Filament, und der Zusammenbau.
+> Every file to print is a ready `*_H2S_ready.3mf` Bambu Studio project in [`print/`](print).
+
 Terrain models of the Saarpfalz near Homburg (Saar), made from the 2025 LiDAR elevation model. The main job is
 **Schloss Karlsberg**: the castle as it may have looked in 1789 (a reconstruction), on today's terrain.
 
@@ -92,8 +96,10 @@ Inside the ready files. Use these for the mesh-only files or another slicer:
 
 ## Bambu Lab H2S
 
-Series 1 and 2 also come as H2S projects: `<id>_H2S_ready.3mf`, one next to every `_P1S_ready.3mf`. Same mesh and
-same settings as the P1S files, re-sliced with the Bambu Studio 02.08 CLI:
+Every series comes as H2S projects: `<id>_H2S_ready.3mf` for every tile (series 1 and 2: same mesh and settings as
+the `_P1S_ready.3mf` files; series 3–5: the settings below in PLA), plus one ready plate of bowtie keys per tiled
+series (`keys/bowtie_keys_<n>x_H2S_ready.3mf`, 10 % spares). The preview site shows the H2S files and times. All
+re-sliced with the Bambu Studio 02.08 CLI:
 
 | Setting | Value |
 |---|---|
@@ -108,6 +114,9 @@ same settings as the P1S files, re-sliced with the Bambu Studio 02.08 CLI:
 | Karlsberg 1:5400, 1 colour PLA | 7.0 h, 176 g | **6.7 h, 176 g** |
 | Karlsberg 1:5400, 1 colour PETG | 8.5 h, 169 g | **8.1 h, 169 g** |
 | Karlsberg 1:5400, 4 colours (AMS) | 14.7 h, 239 g | **13.5 h, 271 g** (more purge per colour change) |
+| Saarpfalz 1:9200, 13 tiles | not sliced | **110.1 h, 2.85 kg PLA** |
+| Detail 1:2300, 6 tiles | not sliced | **49.8 h, 1.35 kg PLA** (Merburg only: 32.5 h, 0.84 kg) |
+| Kirrberg 1:11050, 1 tile | not sliced | **8.1 h, 194 g PLA** |
 
 The time saved is small: the volumetric flow of the filament limits these prints, not the printer's speed. The two
 one-colour 1:5400 files use the *monotonic* top surface pattern instead of the stock *monotonic line*, because Bambu
@@ -144,6 +153,7 @@ print/
     <id>.png                   top-view render of the tile
     layout.png                 tile layout of the series
     keys/bowtie_key.stl        connector key (same file in every series)
+    keys/bowtie_keys_<n>x_H2S_ready.3mf   one H2S plate with all keys of the series (+10 % spares)
     index.json                 metadata (coordinates, heights, buildings, slice results)
     preview/<id>.glb           light 3D preview for the website
 tools/make_h2s_ready.py        builds the _H2S_ready files from the mesh-only 3MFs
