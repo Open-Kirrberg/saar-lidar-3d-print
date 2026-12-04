@@ -9,6 +9,9 @@
 
 Both are Bambu Studio projects with every setting inside. Open one, click *Druckplatte slicen*, then *Drucken*.
 
+**Bambu Lab H2S:** use the `_H2S_ready.3mf` file of the same name instead (stock H2S 0.4 profile, model centred on
+the 340 × 320 mm plate). See *H2S* below.
+
 ## What it shows
 
 - **Window:** 930 × 1190 m (E 381440–382370, N 5465670–5466860). It covers exactly the Karlsberger Hof in the valley
@@ -56,6 +59,22 @@ forest tracks run today. Today's road stops at them.
 
 **Keep the part order** (Gelaende, Strassen, Wasser, Schloss): in Bambu Studio the later part wins where parts
 overlap.
+
+## H2S
+
+Same mesh and settings, stock *Bambu Lab H2S 0.4 nozzle* + *0.20mm Standard @BBL H2S*, the H2S filament presets,
+Textured PEI, model at plate X 83.9–256.1, Y 49.8–270.2 (Bambu Studio 02.08 CLI):
+
+| File | Colours | Material | Time | Filament |
+|---|---|---|---|---|
+| `karlsberg-5400_1farbig_PETG_H2S_ready.3mf` | 1 | PETG | 8.1 h | 169 g |
+| `karlsberg-5400_1farbig_H2S_ready.3mf` | 1 | PLA | 6.7 h | 176 g |
+| `karlsberg-5400_H2S_ready.3mf` | 4 (AMS) | PLA | 13.5 h | 271 g (178 / 35 / 48 / 10 g), 315 changes |
+
+- The 4-colour print uses ≈ 30 g more than on the P1S: the H2S purges more filament at each colour change.
+- The two one-colour files use the **monotonic** top surface pattern. With the stock *monotonic line*, Bambu Studio
+  02.08 fails to slice this model on the H2S plate ("Infill failed").
+- Rebuild: `python3 tools/make_h2s_ready.py --only karlsberg-5400 karlsberg-5400_1farbig karlsberg-5400_1farbig_PETG`.
 
 ## Rebuild
 

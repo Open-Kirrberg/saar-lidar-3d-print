@@ -1,0 +1,130 @@
+{
+  "printer": "Bambu Lab H2S 0.4 nozzle",
+  "process": "0.20mm Standard @BBL H2S",
+  "bed": "Textured PEI Plate",
+  "files": {
+    "karlsberg-5400_1farbig": {
+      "file": "karlsberg-5400_1farbig_H2S_ready.3mf",
+      "size_mm": [
+        172.2,
+        220.4,
+        39.1
+      ],
+      "plate_xy_mm": [
+        83.89,
+        49.81,
+        256.11,
+        270.19
+      ],
+      "time_h": 6.67,
+      "filament_g": [
+        176.47
+      ],
+      "layers": 191,
+      "filament_changes": 0,
+      "warning": "",
+      "slice_s": 9,
+      "filaments": [
+        "Bambu PLA Basic @BBL H2S"
+      ],
+      "colours": [
+        "#E9E3D3"
+      ],
+      "changedFromStock": [
+        "enable_prime_tower",
+        "sparse_infill_density",
+        "sparse_infill_pattern",
+        "top_shell_layers",
+        "top_shell_thickness",
+        "top_surface_pattern",
+        "wall_loops"
+      ],
+      "sliced": "2026-12-04T13:19:26Z"
+    },
+    "karlsberg-5400_1farbig_PETG": {
+      "file": "karlsberg-5400_1farbig_PETG_H2S_ready.3mf",
+      "size_mm": [
+        172.2,
+        220.4,
+        39.1
+      ],
+      "plate_xy_mm": [
+        83.89,
+        49.81,
+        256.11,
+        270.19
+      ],
+      "time_h": 8.1,
+      "filament_g": [
+        169.33
+      ],
+      "layers": 191,
+      "filament_changes": 0,
+      "warning": "",
+      "slice_s": 9,
+      "filaments": [
+        "Bambu PETG Basic @BBL H2S"
+      ],
+      "colours": [
+        "#E9E3D3"
+      ],
+      "changedFromStock": [
+        "enable_prime_tower",
+        "sparse_infill_density",
+        "sparse_infill_pattern",
+        "top_shell_layers",
+        "top_shell_thickness",
+        "top_surface_pattern",
+        "wall_loops"
+      ],
+      "sliced": "2026-12-04T13:19:45Z"
+    },
+    "karlsberg-5400": {
+      "file": "karlsberg-5400_H2S_ready.3mf",
+      "size_mm": [
+        172.2,
+        220.4,
+        39.1
+      ],
+      "plate_xy_mm": [
+        83.89,
+        49.81,
+        256.11,
+        270.19
+      ],
+      "time_h": 13.54,
+      "filament_g": [
+        178.35,
+        34.83,
+        48.02,
+        9.82
+      ],
+      "layers": 191,
+      "filament_changes": 315,
+      "warning": "",
+      "slice_s": 11,
+      "filaments": [
+        "Bambu PLA Basic @BBL H2S",
+        "Bambu PLA Basic @BBL H2S",
+        "Bambu PLA Basic @BBL H2S",
+        "Bambu PLA Basic @BBL H2S"
+      ],
+      "colours": [
+        "#5E7F45",
+        "#E9E3D3",
+        "#B9A27D",
+        "#3F7FBF"
+      ],
+      "changedFromStock": [
+        "enable_prime_tower",
+        "sparse_infill_density",
+        "sparse_infill_pattern",
+        "top_shell_layers",
+        "top_shell_thickness",
+        "wall_loops"
+      ],
+      "sliced": "2026-12-04T13:20:01Z"
+    }
+  },
+  "bambuStudio": "02.08.02.61"
+}

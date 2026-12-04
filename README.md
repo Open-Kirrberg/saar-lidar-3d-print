@@ -20,6 +20,9 @@ saved in your browser.)
 5. After all tiles of a series are printed, print the **bowtie keys** (`keys/bowtie_key.stl`) and join the tiles
    (see *Assembly*).
 
+**Bambu Lab H2S?** Use the `*_H2S_ready.3mf` file next to each P1S file instead (stock *Bambu Lab H2S 0.4 nozzle*
+profile, same settings, model centred on the 340 × 320 mm plate). See *Bambu Lab H2S* below.
+
 If you use another slicer (PrusaSlicer, OrcaSlicer, Cura) or another printer: use the plain `<id>.3mf` (mesh only,
 no settings) with the settings in *Print settings* below. Each tile is 217.4 × 217.4 mm, so the bed must be at least
 about **220 × 220 mm**.
@@ -87,6 +90,30 @@ Inside the ready files. Use these for the mesh-only files or another slicer:
 | Prime tower | off |
 | Placement | centred on the plate (X/Y ≈ 19.3–236.7 mm); keep clear of the front-left exclusion zone |
 
+## Bambu Lab H2S
+
+Series 1 and 2 also come as H2S projects: `<id>_H2S_ready.3mf`, one next to every `_P1S_ready.3mf`. Same mesh and
+same settings as the P1S files, re-sliced with the Bambu Studio 02.08 CLI:
+
+| Setting | Value |
+|---|---|
+| Printer | Bambu Lab **H2S**, 0.4 mm nozzle, stock profile (*Bambu Lab H2S 0.4 nozzle*) |
+| Process | *0.20mm Standard @BBL H2S* + the changes in *Print settings* (lightning 10 %, 3 walls, 6 top layers) |
+| Filament | *Bambu PETG Basic @BBL H2S* / *Bambu PLA Basic @BBL H2S* (the H2S variants of the P1S presets) |
+| Plate | Textured PEI, model centred on the 340 × 320 mm plate (the H2S has no front-left exclusion zone) |
+
+| Series | P1S | H2S |
+|---|---|---|
+| Karlsberg 1:2300, 30 tiles | 343.8 h, 7.71 kg | **338.2 h, 7.71 kg** |
+| Karlsberg 1:5400, 1 colour PLA | 7.0 h, 176 g | **6.7 h, 176 g** |
+| Karlsberg 1:5400, 1 colour PETG | 8.5 h, 169 g | **8.1 h, 169 g** |
+| Karlsberg 1:5400, 4 colours (AMS) | 14.7 h, 239 g | **13.5 h, 271 g** (more purge per colour change) |
+
+The time saved is small: the volumetric flow of the filament limits these prints, not the printer's speed. The two
+one-colour 1:5400 files use the *monotonic* top surface pattern instead of the stock *monotonic line*, because Bambu
+Studio 02.08 fails to slice that model with *monotonic line* on the H2S plate. Per-file numbers are in
+`print/<series>/h2s.json`. To rebuild: `python3 tools/make_h2s_ready.py` (needs Bambu Studio 2.x).
+
 ## Assembly (tiled series)
 
 1. Lay all tiles **upside down**, sorted by the label engraved on the bottom (A1 at the north-west corner). Upside
@@ -110,13 +137,16 @@ print/
   series.json                  list of the series (read by the preview site)
   <series>/
     PRINTING.md                detailed guide (series 1 and 2)
-    <id>_P1S_ready.3mf         Bambu Studio project, all settings inside   ← print this
+    <id>_P1S_ready.3mf         Bambu Studio project, all settings inside   ← print this (P1S)
+    <id>_H2S_ready.3mf         the same for the Bambu Lab H2S              ← print this (H2S)
+    h2s.json                   H2S slice results (time, grams, layers per file)
     <id>.3mf                   mesh only, no settings (other slicers)
     <id>.png                   top-view render of the tile
     layout.png                 tile layout of the series
     keys/bowtie_key.stl        connector key (same file in every series)
     index.json                 metadata (coordinates, heights, buildings, slice results)
     preview/<id>.glb           light 3D preview for the website
+tools/make_h2s_ready.py        builds the _H2S_ready files from the mesh-only 3MFs
 index.html, assets/            the 3D preview site (GitHub Pages)
 ```
 

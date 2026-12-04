@@ -81,6 +81,47 @@ See also `layout.png`. Columns A–E run west to east and rows 1–6 north to so
 - **Terrain-only tiles (13):** A1, B1, A5, B5, C5, A6, B6, C6 and E1–E5 have no reconstruction building (only
   terrain, roads, streams). A1–A4 are the low Bruchhof / Homburg side (≈ 32 mm tall).
 
+## Bambu Lab H2S
+
+For an H2S, print `<id>_H2S_ready.3mf` instead: same mesh and settings, stock *Bambu Lab H2S 0.4 nozzle* profile,
+*0.20mm Standard @BBL H2S* + the changes below, *Bambu PETG Basic @BBL H2S*, Textured PEI, tile centred on the
+340 × 320 mm plate (X 61.3–278.7, Y 51.3–268.7). All 30 tiles: **338.2 h, 7.71 kg** (P1S: 343.8 h). The PETG flow
+rate, not the printer, limits the speed. Numbers per tile (Bambu Studio 02.08 CLI) are also in `h2s.json`.
+
+| Tile | File | Time | PETG |
+|---|---|---|---|
+| A1 | `E381_N5467_H2S_ready.3mf` | 8.7 h | 198 g |
+| B1 | `E381.5_N5467_H2S_ready.3mf` | 10.8 h | 241 g |
+| C1 | `E382_N5467_H2S_ready.3mf` | 12.5 h | 273 g |
+| D1 | `E382.5_N5467_H2S_ready.3mf` | 11.5 h | 263 g |
+| E1 | `E383_N5467_H2S_ready.3mf` | 11.6 h | 262 g |
+| A2 | `E381_N5466.5_H2S_ready.3mf` | 9.0 h | 201 g |
+| B2 | `E381.5_N5466.5_H2S_ready.3mf` | 11.3 h | 244 g |
+| C2 | `E382_N5466.5_H2S_ready.3mf` | 13.0 h | 296 g |
+| D2 | `E382.5_N5466.5_H2S_ready.3mf` | 12.5 h | 295 g |
+| E2 | `E383_N5466.5_H2S_ready.3mf` | 12.4 h | 282 g |
+| A3 | `E381_N5466_H2S_ready.3mf` | 8.1 h | 184 g |
+| B3 | `E381.5_N5466_H2S_ready.3mf` | 12.2 h | 253 g |
+| C3 | `E382_N5466_H2S_ready.3mf` | 11.3 h | 293 g |
+| D3 | `E382.5_N5466_H2S_ready.3mf` | 11.3 h | 289 g |
+| E3 | `E383_N5466_H2S_ready.3mf` | 11.9 h | 306 g |
+| A4 | `E381_N5465.5_H2S_ready.3mf` | 7.5 h | 173 g |
+| B4 | `E381.5_N5465.5_H2S_ready.3mf` | 11.8 h | 246 g |
+| C4 | `E382_N5465.5_H2S_ready.3mf` | 12.2 h | 301 g |
+| D4 | `E382.5_N5465.5_H2S_ready.3mf` | 11.4 h | 285 g |
+| E4 | `E383_N5465.5_H2S_ready.3mf` | 11.8 h | 267 g |
+| A5 | `E381_N5465_H2S_ready.3mf` | 10.4 h | 216 g |
+| B5 | `E381.5_N5465_H2S_ready.3mf` | 11.6 h | 252 g |
+| C5 | `E382_N5465_H2S_ready.3mf` | 12.1 h | 287 g |
+| D5 | `E382.5_N5465_H2S_ready.3mf` | 11.8 h | 289 g |
+| E5 | `E383_N5465_H2S_ready.3mf` | 12.1 h | 257 g |
+| A6 | `E381_N5464.5_H2S_ready.3mf` | 10.9 h | 249 g |
+| B6 | `E381.5_N5464.5_H2S_ready.3mf` | 12.2 h | 260 g |
+| C6 | `E382_N5464.5_H2S_ready.3mf` | 10.9 h | 254 g |
+| D6 | `E382.5_N5464.5_H2S_ready.3mf` | 12.5 h | 261 g |
+| E6 | `E383_N5464.5_H2S_ready.3mf` | 10.9 h | 231 g |
+| **Σ** | | **338.2 h** | **7.71 kg** |
+
 ## Assembly
 
 - **Recesses:** every tile has bowtie recesses on the bottom, 2 per **inner** edge, at ¼ and ¾ of the edge. The
